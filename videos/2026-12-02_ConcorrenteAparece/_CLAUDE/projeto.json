@@ -17,10 +17,22 @@
   "cortes": "nao_precisa",
   "legendas": "nao_precisa",
   "motion_mapa": "concluido",
-  "motion_render": "em_andamento",
+  "motion_render": "concluido",
   "camera": "nao_precisa",
-  "sfx": "pendente",
-  "final": "pendente"
+  "sfx": "concluido",
+  "final": "aguardando_aprovacao"
  },
- "pendencias": []
+ "pendencias": [],
+ "ferramentas": {
+  "hyperframes": "0.9.46"
+ },
+ "final": {
+  "versao": 1,
+  "arquivos": [
+   "Renders/ConcorrenteAparece_vertical_9x16_v01.mp4",
+   "Renders/ConcorrenteAparece_horizontal_16x9_v01.mp4"
+  ],
+  "duracao": 34,
+  "loudness": "-22 LUFS (só efeitos, para narrar por cima)"
+ }
 }
