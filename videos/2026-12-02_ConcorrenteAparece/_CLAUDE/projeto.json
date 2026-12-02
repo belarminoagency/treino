@@ -1,0 +1,26 @@
+{
+ "projeto": "2026-12-02_ConcorrenteAparece",
+ "perfil": "principal",
+ "tipo": "motion_para_narrar",
+ "formato": "vertical+horizontal",
+ "espelhar": false,
+ "marca": {
+  "nome": "Belarmino Agency",
+  "arroba": "@belarminoagency",
+  "logo": "edicao/marca/belarmino_b.png"
+ },
+ "obs": "Animação feita a partir do roteiro; a pessoa narra por cima depois, seguindo o vídeo. Dois formatos: 1080x1920 (Reels/TikTok/Shorts) e 1920x1080 (YouTube).",
+ "brutos": [],
+ "etapas": {
+  "iniciar": "concluido",
+  "preparar": "nao_precisa",
+  "cortes": "nao_precisa",
+  "legendas": "nao_precisa",
+  "motion_mapa": "concluido",
+  "motion_render": "em_andamento",
+  "camera": "nao_precisa",
+  "sfx": "pendente",
+  "final": "pendente"
+ },
+ "pendencias": []
+}

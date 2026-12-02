@@ -1,0 +1,262 @@
+<!doctype html>
+<html lang="pt-BR" data-resolution="portrait">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=1080, height=1920" />
+<script src="vendor/gsap.min.js"></script>
+<style>
+  /* Belarmino Agency — "Seu concorrente aparece" (animação para narrar por cima). Formato: v (v = 1080x1920, h = 1920x1080) */
+  @font-face { font-family: "InterApoio"; src: url("fonts/Inter-SemiBold.otf"); font-weight: 600; }
+  @font-face { font-family: "InterChave"; src: url("fonts/InterDisplay-Black.otf"); font-weight: 900; }
+  :root { --branco:#FFFFFF; --azul:#2F5BFF; --azulc:#6E8BFF; --fundo:#0B0B0F; --card:#15151D; --borda:rgba(255,255,255,.12); --cinza:rgba(255,255,255,.55); }
+  * { margin:0; padding:0; box-sizing:border-box; }
+  html, body { width:1080px; height:1920px; overflow:hidden; background:var(--fundo); }
+  #root { position:relative; width:1080px; height:1920px; overflow:hidden; font-family:"InterApoio"; color:var(--branco); background:var(--fundo); }
+  #luz { position:absolute; left:-25%; top:5%; width:150%; height:120%; border-radius:50%;
+         background:radial-gradient(closest-side, rgba(47,91,255,.20), rgba(47,91,255,0)); }
+  .chave { font-family:"InterChave"; font-weight:900; letter-spacing:-0.03em; }
+  .azul { color:var(--azul); } .cinza { color:var(--cinza); }
+  svg.ic { width:1em; height:1em; fill:none; stroke:currentColor; stroke-width:2.2; stroke-linecap:round; stroke-linejoin:round; flex:none; }
+  .card { background:var(--card); border:2px solid var(--borda); border-radius:30px; box-shadow:0 24px 60px rgba(0,0,0,.5); }
+
+  /* palco: em pé = coluna (texto em cima, visual embaixo); deitado = linha (texto à esquerda, visual à direita) */
+  .cena { position:absolute; inset:0; visibility:hidden; display:flex; align-items:center; justify-content:center; }
+  .fmt-v .cena { flex-direction:column; gap:70px; padding:0 100px; }
+  .fmt-h .cena { flex-direction:row; gap:110px; padding:0 140px; }
+  .txt { display:flex; flex-direction:column; gap:18px; }
+  .fmt-v .txt { width:880px; } .fmt-h .txt { width:800px; }
+  .vis { position:relative; }
+  .fmt-v .vis { width:880px; } .fmt-h .vis { width:760px; }
+  .t1 { font-size:46px; line-height:1.2; }
+  .t2 { font-size:92px; line-height:1.02; }
+  .fmt-h .t2 { font-size:84px; }
+  .t3 { font-size:60px; line-height:1.1; }
+
+  /* cena 1: busca */
+  #tela1 { padding:34px; display:flex; flex-direction:column; gap:22px; }
+  .busca { display:flex; align-items:center; gap:18px; height:96px; padding:0 30px; border-radius:50px; background:#22222C; font-size:38px; }
+  .busca svg { font-size:40px; color:var(--azulc); }
+  .cur { width:3px; height:44px; background:#fff; }
+  .res { display:flex; align-items:center; gap:22px; padding:24px; border-radius:24px; background:#1C1C26; }
+  .av { width:84px; height:84px; border-radius:50%; flex:none; display:flex; align-items:center; justify-content:center; font-family:"InterChave"; font-size:40px; }
+  .res .nome { font-size:36px; font-family:"InterChave"; }
+  .res .sub { font-size:28px; color:var(--cinza); margin-top:4px; }
+  .selo { margin-left:auto; display:flex; align-items:center; gap:10px; padding:12px 20px; border-radius:40px; background:var(--azul); font-family:"InterChave"; font-size:30px; white-space:nowrap; }
+  .selo svg { font-size:32px; stroke-width:3; }
+
+  /* cena 2: comparação */
+  #comp { display:flex; gap:28px; }
+  .perfil { flex:1; padding:30px; display:flex; flex-direction:column; align-items:center; gap:16px; text-align:center; position:relative; }
+  .perfil .av { width:120px; height:120px; font-size:56px; }
+  .perfil .nome { font-family:"InterChave"; font-size:40px; }
+  .estrelas { display:flex; gap:6px; font-size:34px; color:#FFC83D; }
+  .estrelas svg { fill:currentColor; stroke:none; }
+  .estrelas .off { color:rgba(255,255,255,.18); }
+  .perfil .prod { font-size:30px; color:var(--cinza); }
+  .views { display:flex; align-items:center; gap:12px; font-family:"InterChave"; font-size:46px; margin-top:10px; }
+  .views svg { font-size:46px; }
+  #vEle { color:var(--azulc); } #vVoce { color:rgba(255,255,255,.35); }
+  .bolha { position:absolute; padding:10px 18px; border-radius:30px; background:var(--azul); font-family:"InterChave"; font-size:26px; white-space:nowrap; box-shadow:0 8px 24px rgba(47,91,255,.5); }
+
+  /* cena 3: solução */
+  #logoTop { width:110px; }
+  .item { display:flex; align-items:center; gap:28px; padding:28px 32px; margin-bottom:24px; }
+  .item .ico { width:110px; height:110px; border-radius:28px; background:rgba(47,91,255,.16); color:var(--azulc); display:flex; align-items:center; justify-content:center; font-size:62px; flex:none; }
+  .item .tx { font-size:40px; line-height:1.15; }
+  .item .tx b { font-family:"InterChave"; display:block; font-size:46px; margin-bottom:4px; }
+  .barras { display:flex; align-items:flex-end; gap:8px; height:62px; }
+  .barras i { display:block; width:16px; background:var(--azulc); border-radius:4px; transform-origin:50% 100%; }
+
+  /* cena 4: direct */
+  #dm { padding:0 0 30px; overflow:hidden; }
+  #dm .topo { display:flex; align-items:center; gap:18px; padding:26px 30px; border-bottom:2px solid var(--borda); }
+  #dm .topo img { width:64px; height:64px; border-radius:50%; background:#0E0E8C; padding:10px; }
+  #dm .topo b { font-family:"InterChave"; font-size:34px; }
+  .msgs { display:flex; flex-direction:column; gap:20px; padding:34px 30px 0; min-height:380px; }
+  .m { max-width:78%; padding:22px 28px; border-radius:30px; font-size:36px; line-height:1.2; }
+  .m.eu { align-self:flex-end; background:var(--azul); font-family:"InterChave"; font-size:52px; letter-spacing:.02em; }
+  .m.ela { align-self:flex-start; background:#262632; }
+  .digitando { align-self:flex-start; display:flex; gap:10px; padding:26px 30px; border-radius:30px; background:#262632; }
+  .digitando i { width:14px; height:14px; border-radius:50%; background:rgba(255,255,255,.6); display:block; }
+
+  /* cena 5: assinatura */
+  #c5 { flex-direction:column !important; gap:34px !important; }
+  #logoFim { width:300px; filter:drop-shadow(0 0 40px rgba(47,91,255,.55)); }
+  #arroba { font-size:72px; }
+  #cta5 { font-size:46px; color:var(--cinza); }
+  #cta5 b { color:var(--azulc); font-family:"InterChave"; }
+
+  /* estado inicial: tudo que entra começa escondido */
+  .e { opacity:0; }
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute">
+  <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></symbol>
+  <symbol id="i-cart" viewBox="0 0 24 24"><circle cx="8" cy="21" r="1"/><circle cx="19" cy="21" r="1"/><path d="M2.05 2.05h2l2.66 12.42a2 2 0 0 0 2 1.58h9.78a2 2 0 0 0 1.95-1.57l1.65-7.43H5.12"/></symbol>
+  <symbol id="i-star" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></symbol>
+  <symbol id="i-eye" viewBox="0 0 24 24"><path d="M2 12s3-7 10-7 10 7 10 7-3 7-10 7-10-7-10-7Z"/><circle cx="12" cy="12" r="3"/></symbol>
+  <symbol id="i-eyeoff" viewBox="0 0 24 24"><path d="M9.88 9.88a3 3 0 1 0 4.24 4.24"/><path d="M10.73 5.08A10.43 10.43 0 0 1 12 5c7 0 10 7 10 7a13.16 13.16 0 0 1-1.67 2.68"/><path d="M6.61 6.61A13.526 13.526 0 0 0 2 12s3 7 10 7a9.74 9.74 0 0 0 5.39-1.61"/><line x1="2" y1="2" x2="22" y2="22"/></symbol>
+  <symbol id="i-mega" viewBox="0 0 24 24"><path d="m3 11 18-5v12L3 14v-3z"/><path d="M11.6 16.8a3 3 0 1 1-5.8-1.6"/></symbol>
+  <symbol id="i-grid" viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/></symbol>
+  <symbol id="i-chart" viewBox="0 0 24 24"><path d="M3 3v18h18"/><path d="M18 17V9"/><path d="M13 17V5"/><path d="M8 17v-3"/></symbol>
+</svg>
+<div id="root" class="clip fmt-v" data-composition-id="main" data-start="0" data-duration="33.9833" data-width="1080" data-height="1920">
+  <div id="luz" data-layout-ignore></div>
+
+  <!-- 1: gancho (0–5) -->
+  <div class="cena" id="c1">
+    <div class="txt">
+      <div class="t1 cinza e" id="c1a">Agora mesmo, alguém em Petrópolis está procurando</div>
+      <div class="t2 chave e" id="c1b">o que você vende…</div>
+      <div class="t2 chave azul e" id="c1c">e comprando do seu concorrente.</div>
+    </div>
+    <div class="vis"><div class="card e" id="tela1">
+      <div class="busca"><svg class="ic"><use href="#i-search"/></svg><span id="dig1"></span><div class="cur" id="cur1"></div></div>
+      <div class="res e" id="r1"><div class="av" style="background:#2F5BFF">C</div><div><div class="nome">Concorrente</div><div class="sub">aparece primeiro</div></div>
+        <div class="selo e" id="comprou"><svg class="ic"><use href="#i-cart"/></svg>Comprou</div></div>
+      <div class="res e" id="r2"><div class="av" style="background:#3A3A48">V</div><div><div class="nome">Seu negócio</div><div class="sub">lá embaixo…</div></div></div>
+    </div></div>
+  </div>
+
+  <!-- 2: dor (5–11) -->
+  <div class="cena" id="c2">
+    <div class="txt">
+      <div class="t3 e" id="c2a">Não é porque ele é melhor que você.</div>
+      <div class="t2 chave e" id="c2b">É porque ele aparece.</div>
+      <div class="t2 chave azul e" id="c2c">E você não.</div>
+    </div>
+    <div class="vis"><div id="comp">
+      <div class="perfil card e" id="pVoce"><div class="av" style="background:#3A3A48">V</div><div class="nome">Você</div>
+        <div class="estrelas"><svg class="ic"><use href="#i-star"/></svg><svg class="ic"><use href="#i-star"/></svg><svg class="ic"><use href="#i-star"/></svg><svg class="ic"><use href="#i-star"/></svg><svg class="ic"><use href="#i-star"/></svg></div>
+        <div class="prod">produto excelente</div>
+        <div class="views e" id="vVoce"><svg class="ic"><use href="#i-eyeoff"/></svg>0</div></div>
+      <div class="perfil card e" id="pEle"><div class="av" style="background:#2F5BFF">C</div><div class="nome">Concorrente</div>
+        <div class="estrelas"><svg class="ic"><use href="#i-star"/></svg><svg class="ic"><use href="#i-star"/></svg><svg class="ic"><use href="#i-star"/></svg><svg class="ic off"><use href="#i-star"/></svg><svg class="ic off"><use href="#i-star"/></svg></div>
+        <div class="prod">produto comum</div>
+        <div class="views e" id="vEle"><svg class="ic"><use href="#i-eye"/></svg><span id="num">0</span></div>
+        <div class="bolha e" id="b1" style="left:-20px;top:-26px">+1 seguidor</div>
+        <div class="bolha e" id="b2" style="right:-24px;top:90px">+12 curtidas</div>
+        <div class="bolha e" id="b3" style="right:-30px;bottom:-22px">nova mensagem</div>
+      </div>
+    </div></div>
+  </div>
+
+  <!-- 3: solução (11–23) -->
+  <div class="cena" id="c3">
+    <div class="txt">
+      <img id="logoTop" class="e" src="assets/belarmino_b.png" alt="Belarmino Agency" />
+      <div class="t3 chave e" id="c3a">A Belarmino Agency coloca o seu negócio <span class="azul">na frente de quem quer comprar.</span></div>
+    </div>
+    <div class="vis">
+      <div class="item card e" id="it1"><div class="ico"><svg class="ic"><use href="#i-mega"/></svg></div><div class="tx"><b>Anúncios</b>que trazem cliente</div></div>
+      <div class="item card e" id="it2"><div class="ico"><svg class="ic"><use href="#i-grid"/></svg></div><div class="tx"><b>Conteúdo</b>que faz lembrarem de você</div></div>
+      <div class="item card e" id="it3"><div class="ico"><div class="barras"><i style="height:30%"></i><i style="height:55%"></i><i style="height:75%"></i><i style="height:100%"></i></div></div><div class="tx"><b>Relatório toda semana</b>mostrando o resultado</div></div>
+    </div>
+  </div>
+
+  <!-- 4: chamada (23–30,5) -->
+  <div class="cena" id="c4">
+    <div class="txt">
+      <div class="t3 cinza e" id="c4a">Seu concorrente já começou.</div>
+      <div class="t2 chave e" id="c4b">Manda <span class="azul">QUERO</span> no direct</div>
+      <div class="t3 e" id="c4c">e a gente analisa o seu perfil <span class="azul chave">de graça.</span></div>
+    </div>
+    <div class="vis"><div class="card e" id="dm">
+      <div class="topo"><img src="assets/belarmino_b.png" alt="" /><b>@belarminoagency</b></div>
+      <div class="msgs">
+        <div class="m eu e" id="mQuero"><span id="dig4"></span></div>
+        <div class="digitando e" id="dots"><i></i><i></i><i></i></div>
+        <div class="m ela e" id="mResp">Oba! Vamos analisar o seu perfil de graça.</div>
+      </div>
+    </div></div>
+  </div>
+
+  <!-- 5: assinatura (30,5–fim) -->
+  <div class="cena" id="c5">
+    <img id="logoFim" class="e" src="assets/belarmino_b.png" alt="Belarmino Agency" />
+    <div id="arroba" class="chave e">@belarminoagency</div>
+    <div id="cta5" class="e">Manda <b>QUERO</b> no direct</div>
+  </div>
+</div>
+<script>
+  window.__timelines = window.__timelines || {};
+  const tl = gsap.timeline({ paused: true });
+  window.__timelines["main"] = tl;
+  const FIM = 33.9833;
+  const F = (o) => Object.assign({ immediateRender: false, lazy: false }, o);
+  const mostra = (id, a, b) => { tl.set("#" + id, { visibility: "visible" }, a); tl.set("#" + id, { visibility: "hidden" }, b); };
+  const entra = (sel, t, de, dur) => tl.fromTo(sel, Object.assign({ opacity: 0, y: 40, filter: "blur(12px)" }, de || {}),
+                   F({ opacity: 1, x: 0, y: 0, scale: 1, filter: "blur(0px)", duration: dur || 0.45, ease: "expo.out" }), t);
+  const sai = (sel, t) => tl.fromTo(sel, { opacity: 1, filter: "blur(0px)" }, F({ opacity: 0, filter: "blur(14px)", duration: 0.3, ease: "power3.in" }), t);
+  const digita = (el, txt, t, cps) => { for (let i = 0; i <= txt.length; i++) tl.set(el, { textContent: txt.slice(0, i) }, t + i / (cps || 20)); };
+
+  function montar() {
+    // 1 — gancho
+    mostra("c1", 0, 5.0);
+    entra("#tela1", 0.1, { y: 60, scale: 0.94 }, 0.55);
+    digita("#dig1", "doceria em Petrópolis", 0.45, 22);
+    entra("#c1a", 0.3); entra("#c1b", 1.4, { y: 50 });
+    entra("#r1", 1.55, { x: 40, y: 0 }); entra("#r2", 1.75, { x: 40, y: 0 });
+    tl.fromTo("#cur1", { opacity: 1 }, F({ opacity: 0, duration: 0.01, repeat: 5, yoyo: true, repeatDelay: 0.25, ease: "none" }), 1.5);
+    entra("#c1c", 2.9, { y: 50 });
+    tl.set("#comprou", { transformOrigin: "50% 50%" }, 3.1);
+    tl.fromTo("#comprou", { opacity: 0, scale: 0.4 }, F({ opacity: 1, scale: 1, duration: 0.4, ease: "back.out(2.4)" }), 3.1);
+    tl.fromTo("#r2", { opacity: 1 }, F({ opacity: 0.35, duration: 0.4, ease: "power1.inOut" }), 3.3);
+    sai(["#c1 .txt", "#tela1"], 4.7);
+
+    // 2 — dor
+    mostra("c2", 5.0, 11.0);
+    entra("#pVoce", 5.1, { y: 60 }); entra("#pEle", 5.25, { y: 60 });
+    entra("#c2a", 5.3);
+    entra("#c2b", 7.6, { y: 50 });
+    entra("#vEle", 7.7, { y: 20 });
+    const num = document.getElementById("num"); const cont = { v: 0 };
+    tl.fromTo(cont, { v: 0 }, F({ v: 1240, duration: 1.6, ease: "power2.out", onUpdate: () => { num.textContent = Math.round(cont.v).toLocaleString("pt-BR"); } }), 7.7);
+    ["#b1", "#b2", "#b3"].forEach((b, i) => tl.fromTo(b, { opacity: 0, scale: 0.4 }, F({ opacity: 1, scale: 1, duration: 0.35, ease: "back.out(2.2)" }), 7.9 + i * 0.35));
+    entra("#c2c", 9.2, { y: 50 });
+    entra("#vVoce", 9.3, { y: 20 });
+    tl.fromTo("#pVoce", { opacity: 1 }, F({ opacity: 0.45, duration: 0.4, ease: "power1.inOut" }), 9.45);
+    sai(["#c2 .txt", "#comp"], 10.7);
+
+    // 3 — solução
+    mostra("c3", 11.0, 23.0);
+    tl.set("#logoTop", { transformOrigin: "50% 55%" }, 11.1);
+    tl.fromTo("#logoTop", { opacity: 0, scale: 0.4, rotation: -90 }, F({ opacity: 1, scale: 1, rotation: 0, duration: 0.6, ease: "back.out(1.6)" }), 11.1);
+    entra("#c3a", 11.4, { y: 50 }, 0.55);
+    entra("#it1", 14.6, { x: 60, y: 0 }); entra("#it2", 17.0, { x: 60, y: 0 }); entra("#it3", 20.2, { x: 60, y: 0 });
+    tl.fromTo("#it1 .ico svg", { rotation: 0 }, F({ rotation: -12, duration: 0.18, ease: "power2.out", yoyo: true, repeat: 3 }), 15.0);
+    tl.fromTo("#it3 .barras i", { scaleY: 0 }, F({ scaleY: 1, duration: 0.5, ease: "back.out(1.8)", stagger: 0.08 }), 20.45);
+    sai(["#c3 .txt", "#c3 .vis"], 22.7);
+
+    // 4 — chamada
+    mostra("c4", 23.0, 30.5);
+    entra("#c4a", 23.1);
+    entra("#dm", 23.3, { y: 60, scale: 0.95 }, 0.55);
+    entra("#c4b", 24.9, { y: 50 });
+    tl.set("#mQuero", { opacity: 1 }, 25.1);
+    digita("#dig4", "QUERO", 25.1, 10);
+    tl.fromTo("#mQuero", { scale: 1 }, F({ scale: 1.08, duration: 0.15, ease: "power2.out", yoyo: true, repeat: 1, transformOrigin: "100% 50%" }), 25.65);
+    tl.set("#dots", { opacity: 1 }, 26.3);
+    tl.fromTo("#dots i", { y: 0 }, F({ y: -8, duration: 0.2, ease: "sine.inOut", yoyo: true, repeat: 3, stagger: 0.1 }), 26.3);
+    tl.set("#dots", { display: "none" }, 27.45);
+    entra("#mResp", 27.45, { y: 20, scale: 0.9 }, 0.4);
+    entra("#c4c", 27.5, { y: 40 });
+    sai(["#c4 .txt", "#dm"], 30.2);
+
+    // 5 — assinatura
+    mostra("c5", 30.5, FIM);
+    tl.set("#logoFim", { transformOrigin: "50% 55%" }, 30.5);
+    tl.fromTo("#logoFim", { opacity: 0, scale: 0.35, rotation: -120, filter: "blur(14px) drop-shadow(0 0 40px rgba(47,91,255,.55))" },
+      F({ opacity: 1, scale: 1, rotation: 0, filter: "blur(0px) drop-shadow(0 0 40px rgba(47,91,255,.55))", duration: 0.7, ease: "back.out(1.6)" }), 30.55);
+    entra("#arroba", 31.1, { y: 40 }, 0.5); entra("#cta5", 31.5, { y: 30 }, 0.5);
+
+    tl.fromTo("#luz", { x: 0, y: 0 }, F({ x: 120, y: -80, duration: FIM, ease: "none" }), 0);
+    tl.set({}, {}, FIM);
+    tl.seek(0);
+  }
+  document.fonts.ready.then(montar);
+</script>
+</body>
+</html>
