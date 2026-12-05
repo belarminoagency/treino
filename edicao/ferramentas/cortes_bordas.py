@@ -20,6 +20,7 @@ def main(pasta, rascunho):
     pasta = Path(pasta); d = estado.ler(pasta); r = json.loads(Path(rascunho).read_text(encoding="utf-8"))
     fps = d["midia"]["fps"]; pal = json.loads((pasta / d["transcricao"]["palavras"]).read_text(encoding="utf-8"))
     fi, ff = r.get("folga_ini", 0.06), r.get("folga_fim", 0.10)
+    ext = r.get("max_extensao", 0.25)  # quanto a borda pode avançar seguindo a energia (respiração conta como energia)
     cache, segs, avisos = {}, [], []
     durs = {i["arquivo"]: i["duracao_trab"] for i in d["midia"]["itens"]}
     for n, s in enumerate(r["segmentos"], 1):
@@ -32,9 +33,9 @@ def main(pasta, rascunho):
             cache[arq] = energia_db(wav, sr)
         db, j = cache[arq]; piso = np.percentile(db, 10); lim = piso + 0.35*(np.percentile(db, 95)-piso)
         # início: recua da palavra enquanto houver energia (até 0,25 s); fim: avança idem
-        a = int(w0["ini"]/j); lim_a = max(0, a-int(0.25/j))
+        a = int(w0["ini"]/j); lim_a = max(0, a-int(ext/j))
         while a > lim_a and db[a-1] > lim: a -= 1
-        b = min(int(w1["fim"]/j), len(db)-1); lim_b = min(len(db)-1, b+int(0.25/j))
+        b = min(int(w1["fim"]/j), len(db)-1); lim_b = min(len(db)-1, b+int(ext/j))
         while b < lim_b and db[b+1] > lim: b += 1
         ini = max(0.0, a*j - fi); fim = min(durs[arq], (b+1)*j + ff)
         # não invadir a palavra anterior/seguinte que ficou fora do segmento

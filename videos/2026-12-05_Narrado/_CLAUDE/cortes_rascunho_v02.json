@@ -1,0 +1,99 @@
+{
+ "folga_ini": 0.1,
+ "folga_fim": 0.14,
+ "obs": "v2: pedido 'corte as partes de silêncio' — pausas acima de 0,3 s viram ~0,25 s; mantém a 2ª tentativa do final",
+ "segmentos": [
+  {
+   "arquivo": "narracao01.m4a",
+   "de": "Se",
+   "ate": "lugar.",
+   "de_i": 0,
+   "ate_i": 44
+  },
+  {
+   "arquivo": "narracao01.m4a",
+   "de": "E",
+   "ate": "tempo.",
+   "de_i": 45,
+   "ate_i": 58
+  },
+  {
+   "arquivo": "narracao01.m4a",
+   "de": "Você",
+   "ate": "conteúdo,",
+   "de_i": 59,
+   "ate_i": 63
+  },
+  {
+   "arquivo": "narracao01.m4a",
+   "de": "aprender",
+   "ate": "coisas.",
+   "de_i": 64,
+   "ate_i": 74
+  },
+  {
+   "arquivo": "narracao01.m4a",
+   "de": "Mas",
+   "ate": "começar.",
+   "de_i": 75,
+   "ate_i": 89
+  },
+  {
+   "arquivo": "narracao01.m4a",
+   "de": "Escolha",
+   "ate": "prática.",
+   "de_i": 90,
+   "ate_i": 101
+  },
+  {
+   "arquivo": "narracao01.m4a",
+   "de": "Pode",
+   "ate": "digital.",
+   "de_i": 102,
+   "ate_i": 113
+  },
+  {
+   "arquivo": "narracao01.m4a",
+   "de": "No",
+   "ate": "vídeos.",
+   "de_i": 114,
+   "ate_i": 120
+  },
+  {
+   "arquivo": "narracao01.m4a",
+   "de": "Talvez",
+   "ate": "continuar.",
+   "de_i": 121,
+   "ate_i": 137
+  },
+  {
+   "arquivo": "narracao01.m4a",
+   "de": "Porque",
+   "ate": "oportunidade.",
+   "de_i": 138,
+   "ate_i": 163
+  },
+  {
+   "arquivo": "narracao01.m4a",
+   "de": "Então",
+   "ate": "certo.",
+   "de_i": 164,
+   "ate_i": 170
+  },
+  {
+   "arquivo": "narracao01.m4a",
+   "de": "Comece",
+   "ate": "hoje",
+   "de_i": 171,
+   "ate_i": 182
+  },
+  {
+   "arquivo": "narracao01.m4a",
+   "de": "E",
+   "ate": "conversar",
+   "de_i": 189,
+   "ate_i": 221
+  }
+ ],
+ "marcadores": []
+}

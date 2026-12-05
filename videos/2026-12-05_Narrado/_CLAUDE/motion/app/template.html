@@ -315,8 +315,8 @@
 
     // A — feed rolando (0–5)
     tela("aA", 0);
-    tl.fromTo("#feed", { y: 0 }, F({ y: -1300, duration: 4.6, ease: "power1.inOut" }), 0.2);
-    fundo("#fA", T(13) - 0.2, 5.0);
+    tl.fromTo("#feed", { y: 0 }, F({ y: -1300, duration: T(17) - 0.4, ease: "power1.inOut" }), 0.2);
+    fundo("#fA", T(13) - 0.2, T(17) - 0.1);
     tl.fromTo("#aA", { filter: "blur(0px)" }, F({ filter: "blur(4px)", duration: 0.5 }), T(13));
 
     // B — busca (5–8)
@@ -343,8 +343,8 @@
     tl.set("#alertaE", { display: "none" }, T(53)); tl.set("#gradeE", { display: "grid" }, T(53));
     tl.fromTo("#gradeE .mini", { opacity: 0, scale: 0.6 }, F({ opacity: 1, scale: 1, duration: 0.3, ease: "back.out(2)", stagger: 0.12 }), T(53));
     tl.fromTo("#gradeE", { x: 0, rotation: 0 }, F({ x: 8, rotation: 1, duration: 0.07, yoyo: true, repeat: 15, ease: "none" }), T(55));
-    ["#n1","#n2","#n3","#n4"].forEach((n, i) => { pop(n, T(53) + i * 0.3, { x: i % 2 ? 60 : -60, y: 0 }); some(n, 17.95); });
-    fundo("#fE", T(55) - 0.1, 18.0);
+    ["#n1","#n2","#n3","#n4"].forEach((n, i) => { pop(n, T(53) + i * 0.3, { x: i % 2 ? 60 : -60, y: 0 }); some(n, T(59) - 0.2); });
+    fundo("#fE", T(55) - 0.1, T(59) - 0.1);
 
     // F — lista rápida (18–25)
     tela("aF1", T(61) - 0.15); tela("aF2", T(62) - 0.1); tela("aF3", T(64) - 0.1); tela("aF4", T(66) - 0.1);
@@ -365,7 +365,7 @@
     tl.fromTo("#aH .appIco:not(#hap1)", { opacity: 1 }, F({ opacity: 0.3, duration: 0.3 }), T(92) + 0.1);
     pop("#pratH", T(97) - 0.1);
     tl.fromTo("#barH", { scaleX: 0 }, F({ scaleX: 0.7, duration: 1.4, ease: "power2.out" }), T(97));
-    fundo("#fH", T(92) - 0.1, 33.0);
+    fundo("#fH", T(92) - 0.1, T(102) - 0.2);
 
     // I — carrossel das opções (33–37.4)
     tela("aI", T(102) - 0.15); empurra(T(102) - 0.15);
@@ -389,14 +389,14 @@
     tela("aL", T(138) - 0.1); empurra(T(138) - 0.1);
     tl.fromTo("#carL", { opacity: 0, scale: 2.2 }, F({ opacity: 1, scale: 1, duration: 0.28, ease: "power4.in" }), T(148) - 0.1);
     tl.fromTo("#phone", { x: 0 }, F({ x: 10, duration: 0.05, yoyo: true, repeat: 5, ease: "none" }), T(148) + 0.18);
-    fundo("#fL", T(148) - 0.1, 49.4);
+    fundo("#fL", T(148) - 0.1, T(150) - 0.15);
 
     // M — valor → oportunidade (49.5–54.3)
     tela("aM", T(150) - 0.1); empurra(T(150) - 0.1);
     tl.fromTo("#barM", { scaleX: 0.1 }, F({ scaleX: 0.85, duration: 2.6, ease: "power2.inOut" }), T(152));
     tl.set("#nvM", { textContent: "avançado" }, T(161));
     conta(document.getElementById("ganhoM"), 0, 2450, T(163) - 0.1, 1.2, (v) => "R$ " + Math.round(v).toLocaleString("pt-BR"));
-    pop("#n5", T(163) - 0.2, { x: 60, y: 0 }); some("#n5", 54.2);
+    pop("#n5", T(163) - 0.2, { x: 60, y: 0 }); some("#n5", T(164) - 0.15);
 
     // N — pare de esperar (54.3–56.4)
     tela("aN", T(164) - 0.1); empurra(T(164) - 0.1);
@@ -408,7 +408,7 @@
     tl.fromTo("#botO", { scale: 1 }, F({ scale: 0.85, duration: 0.12, yoyo: true, repeat: 1 }), T(171) + 0.2);
     tl.set("#recO", { opacity: 1 }, T(171) + 0.35);
     tl.fromTo("#recO i", { opacity: 1 }, F({ opacity: 0.2, duration: 0.4, yoyo: true, repeat: 7, ease: "none" }), T(171) + 0.4);
-    fundo("#fO", T(171), 60.1);
+    fundo("#fO", T(171), T(183) - 0.15);
 
     // P — até onde poderia chegar (60.2–64)
     tela("aP", T(183) - 0.1); empurra(T(183) - 0.1);

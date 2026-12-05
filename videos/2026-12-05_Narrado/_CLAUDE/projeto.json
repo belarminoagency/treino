@@ -101,42 +101,274 @@
   ]
  },
  "cortes": {
-  "versao": 1,
+  "versao": 6,
   "fps": 30,
   "segmentos": [
    {
     "id": "s001",
     "arquivo": "narracao01.m4a",
-    "ini": 6.0,
-    "fim": 66.0333,
-    "frame_ini": 180,
-    "frame_fim": 1981,
-    "texto": "Se você está tentando ganhar dinheiro pela internet e só está se sentindo perdido, eu te entendo. Talvez você já tenha pesquisado várias formas de ganhar dinheiro, assistido a diversos vídeos e até começado alguma coisa, mas no final parece que nunca sai do lugar. E sabe qual pode ser seu maior erro? Querer fazer tudo ao mesmo tempo. Você tenta vender, criar conteúdo, aprender edição, descobrir estratégias e acaba não dominando nenhuma dessas coisas. Mas deixa eu te falar uma coisa, você não precisa saber fazer tudo para começar. Escolha uma habilidade, aprenda sobre ela e comece a colocar em prática. Pode ser edição de vídeo, criação de conteúdo, vendas ou marketing digital. No começo, talvez ninguém veja seus vídeos. Talvez você não consiga a sua primeira venda. Mas é justamente nessa fase que você precisa continuar. Porque ganhar dinheiro pela internet não é sobre encontrar uma fórmula mágica. É sobre aprender algo que tenha valor e saber transformar esse conhecimento em oportunidade. Então pare de esperar o momento certo. Comece com o que você tem. Com o conhecimento que possui hoje",
-    "obs": "abertura até 'com o conhecimento que possui hoje'"
+    "ini": 6.1333,
+    "fim": 10.1,
+    "frame_ini": 184,
+    "frame_fim": 303,
+    "texto": "Se você está tentando ganhar dinheiro pela internet e só está se sentindo perdido,",
+    "obs": ""
    },
    {
     "id": "s002",
     "arquivo": "narracao01.m4a",
-    "ini": 70.8667,
-    "fim": 81.7333,
-    "frame_ini": 2126,
-    "frame_fim": 2452,
-    "texto": "E lembre-se, quem não começa nunca descobre até onde poderia chegar. Se você quer aprender mais sobre como construir uma renda pela internet Me acompanha é por aqui, ainda temos muito para conversar",
-    "obs": "2ª tentativa do 'E lembre-se…' + fechamento"
+    "ini": 10.0667,
+    "fim": 10.9333,
+    "frame_ini": 302,
+    "frame_fim": 328,
+    "texto": "eu te entendo.",
+    "obs": ""
+   },
+   {
+    "id": "s003",
+    "arquivo": "narracao01.m4a",
+    "ini": 10.9333,
+    "fim": 14.0,
+    "frame_ini": 328,
+    "frame_fim": 420,
+    "texto": "Talvez você já tenha pesquisado várias formas de ganhar dinheiro,",
+    "obs": ""
+   },
+   {
+    "id": "s004",
+    "arquivo": "narracao01.m4a",
+    "ini": 13.9333,
+    "fim": 17.1667,
+    "frame_ini": 418,
+    "frame_fim": 515,
+    "texto": "assistido a diversos vídeos e até começado alguma coisa,",
+    "obs": ""
+   },
+   {
+    "id": "s005",
+    "arquivo": "narracao01.m4a",
+    "ini": 17.0667,
+    "fim": 19.4667,
+    "frame_ini": 512,
+    "frame_fim": 584,
+    "texto": "mas no final parece que nunca sai do lugar.",
+    "obs": ""
+   },
+   {
+    "id": "s006",
+    "arquivo": "narracao01.m4a",
+    "ini": 19.7333,
+    "fim": 21.8667,
+    "frame_ini": 592,
+    "frame_fim": 656,
+    "texto": "E sabe qual pode ser seu maior erro?",
+    "obs": ""
+   },
+   {
+    "id": "s007",
+    "arquivo": "narracao01.m4a",
+    "ini": 21.9,
+    "fim": 23.8667,
+    "frame_ini": 657,
+    "frame_fim": 716,
+    "texto": "Querer fazer tudo ao mesmo tempo.",
+    "obs": ""
+   },
+   {
+    "id": "s008",
+    "arquivo": "narracao01.m4a",
+    "ini": 24.0,
+    "fim": 25.3,
+    "frame_ini": 720,
+    "frame_fim": 759,
+    "texto": "Você tenta vender,",
+    "obs": ""
+   },
+   {
+    "id": "s009",
+    "arquivo": "narracao01.m4a",
+    "ini": 25.2333,
+    "fim": 26.1667,
+    "frame_ini": 757,
+    "frame_fim": 785,
+    "texto": "criar conteúdo,",
+    "obs": ""
+   },
+   {
+    "id": "s010",
+    "arquivo": "narracao01.m4a",
+    "ini": 26.2,
+    "fim": 27.3,
+    "frame_ini": 786,
+    "frame_fim": 819,
+    "texto": "aprender edição,",
+    "obs": ""
+   },
+   {
+    "id": "s011",
+    "arquivo": "narracao01.m4a",
+    "ini": 27.2,
+    "fim": 31.0,
+    "frame_ini": 816,
+    "frame_fim": 930,
+    "texto": "descobrir estratégias e acaba não dominando nenhuma dessas coisas.",
+    "obs": ""
+   },
+   {
+    "id": "s012",
+    "arquivo": "narracao01.m4a",
+    "ini": 31.2333,
+    "fim": 34.9333,
+    "frame_ini": 937,
+    "frame_fim": 1048,
+    "texto": "Mas deixa eu te falar uma coisa, você não precisa saber fazer tudo para começar.",
+    "obs": ""
+   },
+   {
+    "id": "s013",
+    "arquivo": "narracao01.m4a",
+    "ini": 35.4667,
+    "fim": 36.6,
+    "frame_ini": 1064,
+    "frame_fim": 1098,
+    "texto": "Escolha uma habilidade,",
+    "obs": ""
+   },
+   {
+    "id": "s014",
+    "arquivo": "narracao01.m4a",
+    "ini": 36.5,
+    "fim": 38.8667,
+    "frame_ini": 1095,
+    "frame_fim": 1166,
+    "texto": "aprenda sobre ela e comece a colocar em prática.",
+    "obs": ""
+   },
+   {
+    "id": "s015",
+    "arquivo": "narracao01.m4a",
+    "ini": 39.1,
+    "fim": 41.4,
+    "frame_ini": 1173,
+    "frame_fim": 1242,
+    "texto": "Pode ser edição de vídeo, criação de conteúdo,",
+    "obs": ""
+   },
+   {
+    "id": "s016",
+    "arquivo": "narracao01.m4a",
+    "ini": 41.4333,
+    "fim": 43.0333,
+    "frame_ini": 1243,
+    "frame_fim": 1291,
+    "texto": "vendas ou marketing digital.",
+    "obs": ""
+   },
+   {
+    "id": "s017",
+    "arquivo": "narracao01.m4a",
+    "ini": 43.3,
+    "fim": 44.3,
+    "frame_ini": 1299,
+    "frame_fim": 1329,
+    "texto": "No começo,",
+    "obs": ""
+   },
+   {
+    "id": "s018",
+    "arquivo": "narracao01.m4a",
+    "ini": 44.2,
+    "fim": 45.7667,
+    "frame_ini": 1326,
+    "frame_fim": 1373,
+    "texto": "talvez ninguém veja seus vídeos.",
+    "obs": ""
+   },
+   {
+    "id": "s019",
+    "arquivo": "narracao01.m4a",
+    "ini": 45.9667,
+    "fim": 48.4333,
+    "frame_ini": 1379,
+    "frame_fim": 1453,
+    "texto": "Talvez você não consiga a sua primeira venda.",
+    "obs": ""
+   },
+   {
+    "id": "s020",
+    "arquivo": "narracao01.m4a",
+    "ini": 48.4667,
+    "fim": 51.3667,
+    "frame_ini": 1454,
+    "frame_fim": 1541,
+    "texto": "Mas é justamente nessa fase que você precisa continuar.",
+    "obs": ""
+   },
+   {
+    "id": "s021",
+    "arquivo": "narracao01.m4a",
+    "ini": 51.6333,
+    "fim": 55.4333,
+    "frame_ini": 1549,
+    "frame_fim": 1663,
+    "texto": "Porque ganhar dinheiro pela internet não é sobre encontrar uma fórmula mágica.",
+    "obs": ""
+   },
+   {
+    "id": "s022",
+    "arquivo": "narracao01.m4a",
+    "ini": 55.4,
+    "fim": 60.0667,
+    "frame_ini": 1662,
+    "frame_fim": 1802,
+    "texto": "É sobre aprender algo que tenha valor e saber transformar esse conhecimento em oportunidade.",
+    "obs": ""
+   },
+   {
+    "id": "s023",
+    "arquivo": "narracao01.m4a",
+    "ini": 60.3,
+    "fim": 62.0667,
+    "frame_ini": 1809,
+    "frame_fim": 1862,
+    "texto": "Então pare de esperar o momento certo.",
+    "obs": ""
+   },
+   {
+    "id": "s024",
+    "arquivo": "narracao01.m4a",
+    "ini": 62.4,
+    "fim": 66.0333,
+    "frame_ini": 1872,
+    "frame_fim": 1981,
+    "texto": "Comece com o que você tem. Com o conhecimento que possui hoje",
+    "obs": ""
+   },
+   {
+    "id": "s025",
+    "arquivo": "narracao01.m4a",
+    "ini": 71.0,
+    "fim": 72.1667,
+    "frame_ini": 2130,
+    "frame_fim": 2165,
+    "texto": "E lembre-se,",
+    "obs": ""
+   },
+   {
+    "id": "s026",
+    "arquivo": "narracao01.m4a",
+    "ini": 72.1333,
+    "fim": 81.6,
+    "frame_ini": 2164,
+    "frame_fim": 2448,
+    "texto": "quem não começa nunca descobre até onde poderia chegar. Se você quer aprender mais sobre como construir uma renda pela internet Me acompanha é por aqui, ainda temos muito para conversar",
+    "obs": ""
    }
   ],
-  "duracao": 70.9,
-  "duracao_quadros": 2127
+  "duracao": 68.3,
+  "duracao_quadros": 2049
  },
- "marcadores": [
-  {
-   "arquivo": "narracao01.m4a",
-   "tempo": 66.05,
-   "tipo": "nota",
-   "texto": "1ª tentativa de 'E lembre-se…' cortada (pedido da pessoa)",
-   "id": "m001"
-  }
- ],
+ "marcadores": [],
  "ferramentas": {
   "hyperframes": "0.9.46"
  },

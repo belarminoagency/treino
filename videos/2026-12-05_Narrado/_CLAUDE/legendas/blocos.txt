@@ -1,83 +1,83 @@
-lg01 [00:00.19] Se | você | está
-lg02 [00:00.99] tentando | ganhar | dinheiro
-lg03 [00:01.75] pela | internet
-lg04 [00:02.43] e | só | está
-lg05 [00:03.01] se | sentindo | perdido
-lg06 [00:04.13] eu | te | entendo
-lg07 [00:05.01] Talvez | você | já
-lg08 [00:05.85] tenha | pesquisado | várias
-lg09 [00:06.75] formas | de | ganhar
-lg10 [00:07.43] dinheiro
-lg11 [00:08.05] assistido | a | diversos
-lg12 [00:08.93] vídeos | e | até
-lg13 [00:09.77] começado | alguma | coisa
-lg14 [00:11.19] mas | no | final
-lg15 [00:11.95] parece | que | nunca
-lg16 [00:12.71] sai | do | lugar
-lg17 [00:13.83] E | sabe | qual
-lg18 [00:14.63] pode | ser | seu
-lg19 [00:15.21] maior | erro?
-lg20 [00:15.97] Querer | fazer | tudo
-lg21 [00:17.03] ao | mesmo | tempo
-lg22 [00:18.09] Você | tenta | vender
-lg23 [00:19.35] criar | conteúdo
-lg24 [00:20.33] aprender | edição
-lg25 [00:21.31] descobrir | estratégias
-lg26 [00:22.41] e | acaba | não
-lg27 [00:23.39] dominando | nenhuma | dessas
-lg28 [00:24.41] coisas
-lg29 [00:25.29] Mas | deixa | eu
-lg30 [00:25.87] te | falar
-lg31 [00:26.09] uma | coisa
-lg32 [00:26.61] você | não | precisa
-lg33 [00:27.29] saber | fazer | tudo
-lg34 [00:28.31] para | começar
-lg35 [00:29.55] Escolha | uma | habilidade
-lg36 [00:30.63] aprenda | sobre | ela
-lg37 [00:31.49] e | comece
-lg38 [00:31.93] a | colocar
-lg39 [00:32.27] em | prática
-lg40 [00:33.15] Pode | ser | edição
-lg41 [00:33.75] de | vídeo
-lg42 [00:34.43] criação | de | conteúdo
-lg43 [00:35.55] vendas | ou | marketing
-lg44 [00:36.45] digital
-lg45 [00:37.41] No | começo
-lg46 [00:38.31] talvez | ninguém | veja
-lg47 [00:39.13] seus | vídeos
-lg48 [00:40.03] Talvez | você | não
-lg49 [00:41.11] consiga | a | sua
-lg50 [00:41.63] primeira | venda
-lg51 [00:42.53] Mas | é | justamente
-lg52 [00:43.27] nessa | fase
-lg53 [00:43.95] que | você | precisa
-lg54 [00:44.69] continuar
-lg55 [00:45.69] Porque | ganhar | dinheiro
-lg56 [00:46.55] pela | internet | não
-lg57 [00:47.31] é | sobre | encontrar
-lg58 [00:48.29] uma | fórmula | mágica
-lg59 [00:49.51] É | sobre | aprender
-lg60 [00:50.39] algo | que | tenha
-lg61 [00:51.09] valor | e | saber
-lg62 [00:52.13] transformar | esse | conhecimento
-lg63 [00:53.15] em | oportunidade
-lg64 [00:54.35] Então | pare
-lg65 [00:54.87] de | esperar
-lg66 [00:55.21] o | momento | certo
-lg67 [00:56.47] Comece | com
-lg68 [00:57.23] o | que | você
-lg69 [00:57.63] tem
-lg70 [00:57.91] Com | o | conhecimento
-lg71 [00:59.25] que | possui | hoje
-lg72 [01:00.23] E | lembre-se
-lg73 [01:01.37] quem | não | começa
-lg74 [01:02.15] nunca | descobre | até
-lg75 [01:03.07] onde | poderia | chegar
-lg76 [01:03.97] Se | você | quer
-lg77 [01:05.07] aprender | mais | sobre
-lg78 [01:05.87] como | construir
-lg79 [01:06.59] uma | renda | pela
-lg80 [01:07.25] internet | Me | acompanha
-lg81 [01:08.61] é | por | aqui
-lg82 [01:09.19] ainda | temos | muito
-lg83 [01:09.97] para | conversar
+lg01 [00:00.06] Se | você | está
+lg02 [00:00.86] tentando | ganhar | dinheiro
+lg03 [00:01.62] pela | internet
+lg04 [00:02.30] e | só | está
+lg05 [00:02.88] se | sentindo | perdido
+lg06 [00:04.03] eu | te | entendo
+lg07 [00:04.91] Talvez | você | já
+lg08 [00:05.75] tenha | pesquisado | várias
+lg09 [00:06.65] formas | de | ganhar
+lg10 [00:07.33] dinheiro
+lg11 [00:08.02] assistido | a | diversos
+lg12 [00:08.90] vídeos | e | até
+lg13 [00:09.74] começado | alguma | coisa
+lg14 [00:11.26] mas | no | final
+lg15 [00:12.02] parece | que | nunca
+lg16 [00:12.78] sai | do | lugar
+lg17 [00:13.63] E | sabe | qual
+lg18 [00:14.43] pode | ser | seu
+lg19 [00:15.01] maior | erro?
+lg20 [00:15.74] Querer | fazer | tudo
+lg21 [00:16.80] ao | mesmo | tempo
+lg22 [00:17.72] Você | tenta | vender
+lg23 [00:19.05] criar | conteúdo
+lg24 [00:20.00] aprender | edição
+lg25 [00:21.08] descobrir | estratégias
+lg26 [00:22.18] e | acaba | não
+lg27 [00:23.16] dominando | nenhuma | dessas
+lg28 [00:24.18] coisas
+lg29 [00:24.82] Mas | deixa | eu
+lg30 [00:25.40] te | falar
+lg31 [00:25.62] uma | coisa
+lg32 [00:26.14] você | não | precisa
+lg33 [00:26.82] saber | fazer | tudo
+lg34 [00:27.84] para | começar
+lg35 [00:28.55] Escolha | uma | habilidade
+lg36 [00:29.73] aprenda | sobre | ela
+lg37 [00:30.59] e | comece
+lg38 [00:31.03] a | colocar
+lg39 [00:31.37] em | prática
+lg40 [00:32.02] Pode | ser | edição
+lg41 [00:32.62] de | vídeo
+lg42 [00:33.30] criação | de | conteúdo
+lg43 [00:34.38] vendas | ou | marketing
+lg44 [00:35.28] digital
+lg45 [00:35.98] No | começo
+lg46 [00:36.98] talvez | ninguém | veja
+lg47 [00:37.80] seus | vídeos
+lg48 [00:38.50] Talvez | você | não
+lg49 [00:39.58] consiga | a | sua
+lg50 [00:40.10] primeira | venda
+lg51 [00:40.96] Mas | é | justamente
+lg52 [00:41.70] nessa | fase
+lg53 [00:42.38] que | você | precisa
+lg54 [00:43.12] continuar
+lg55 [00:43.86] Porque | ganhar | dinheiro
+lg56 [00:44.72] pela | internet | não
+lg57 [00:45.48] é | sobre | encontrar
+lg58 [00:46.46] uma | fórmula | mágica
+lg59 [00:47.71] É | sobre | aprender
+lg60 [00:48.59] algo | que | tenha
+lg61 [00:49.29] valor | e | saber
+lg62 [00:50.33] transformar | esse | conhecimento
+lg63 [00:51.35] em | oportunidade
+lg64 [00:52.32] Então | pare
+lg65 [00:52.84] de | esperar
+lg66 [00:53.18] o | momento | certo
+lg67 [00:54.10] Comece | com
+lg68 [00:54.86] o | que | você
+lg69 [00:55.26] tem
+lg70 [00:55.54] Com | o | conhecimento
+lg71 [00:56.88] que | possui | hoje
+lg72 [00:57.73] E | lembre-se
+lg73 [00:58.90] quem | não | começa
+lg74 [00:59.68] nunca | descobre | até
+lg75 [01:00.60] onde | poderia | chegar
+lg76 [01:01.50] Se | você | quer
+lg77 [01:02.60] aprender | mais | sobre
+lg78 [01:03.40] como | construir
+lg79 [01:04.12] uma | renda | pela
+lg80 [01:04.78] internet | Me | acompanha
+lg81 [01:06.14] é | por | aqui
+lg82 [01:06.72] ainda | temos | muito
+lg83 [01:07.50] para | conversar

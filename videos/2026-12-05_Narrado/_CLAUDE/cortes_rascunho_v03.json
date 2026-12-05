@@ -1,0 +1,191 @@
+{
+ "folga_ini": 0.06,
+ "folga_fim": 0.09,
+ "obs": "v3: silêncios cortados (pausas > 0,16 s encurtadas); mantém a 2ª tentativa do final",
+ "segmentos": [
+  {
+   "arquivo": "narracao01.m4a",
+   "de": "Se",
+   "ate": "perdido,",
+   "de_i": 0,
+   "ate_i": 13
+  },
+  {
+   "arquivo": "narracao01.m4a",
+   "de": "eu",
+   "ate": "entendo.",
+   "de_i": 14,
+   "ate_i": 16
+  },
+  {
+   "arquivo": "narracao01.m4a",
+   "de": "Talvez",
+   "ate": "dinheiro,",
+   "de_i": 17,
+   "ate_i": 26
+  },
+  {
+   "arquivo": "narracao01.m4a",
+   "de": "assistido",
+   "ate": "coisa,",
+   "de_i": 27,
+   "ate_i": 35
+  },
+  {
+   "arquivo": "narracao01.m4a",
+   "de": "mas",
+   "ate": "lugar.",
+   "de_i": 36,
+   "ate_i": 44
+  },
+  {
+   "arquivo": "narracao01.m4a",
+   "de": "E",
+   "ate": "erro?",
+   "de_i": 45,
+   "ate_i": 52
+  },
+  {
+   "arquivo": "narracao01.m4a",
+   "de": "Querer",
+   "ate": "tempo.",
+   "de_i": 53,
+   "ate_i": 58
+  },
+  {
+   "arquivo": "narracao01.m4a",
+   "de": "Você",
+   "ate": "vender,",
+   "de_i": 59,
+   "ate_i": 61
+  },
+  {
+   "arquivo": "narracao01.m4a",
+   "de": "criar",
+   "ate": "conteúdo,",
+   "de_i": 62,
+   "ate_i": 63
+  },
+  {
+   "arquivo": "narracao01.m4a",
+   "de": "aprender",
+   "ate": "edição,",
+   "de_i": 64,
+   "ate_i": 65
+  },
+  {
+   "arquivo": "narracao01.m4a",
+   "de": "descobrir",
+   "ate": "coisas.",
+   "de_i": 66,
+   "ate_i": 74
+  },
+  {
+   "arquivo": "narracao01.m4a",
+   "de": "Mas",
+   "ate": "começar.",
+   "de_i": 75,
+   "ate_i": 89
+  },
+  {
+   "arquivo": "narracao01.m4a",
+   "de": "Escolha",
+   "ate": "habilidade,",
+   "de_i": 90,
+   "ate_i": 92
+  },
+  {
+   "arquivo": "narracao01.m4a",
+   "de": "aprenda",
+   "ate": "prática.",
+   "de_i": 93,
+   "ate_i": 101
+  },
+  {
+   "arquivo": "narracao01.m4a",
+   "de": "Pode",
+   "ate": "conteúdo,",
+   "de_i": 102,
+   "ate_i": 109
+  },
+  {
+   "arquivo": "narracao01.m4a",
+   "de": "vendas",
+   "ate": "digital.",
+   "de_i": 110,
+   "ate_i": 113
+  },
+  {
+   "arquivo": "narracao01.m4a",
+   "de": "No",
+   "ate": "começo,",
+   "de_i": 114,
+   "ate_i": 115
+  },
+  {
+   "arquivo": "narracao01.m4a",
+   "de": "talvez",
+   "ate": "vídeos.",
+   "de_i": 116,
+   "ate_i": 120
+  },
+  {
+   "arquivo": "narracao01.m4a",
+   "de": "Talvez",
+   "ate": "venda.",
+   "de_i": 121,
+   "ate_i": 128
+  },
+  {
+   "arquivo": "narracao01.m4a",
+   "de": "Mas",
+   "ate": "continuar.",
+   "de_i": 129,
+   "ate_i": 137
+  },
+  {
+   "arquivo": "narracao01.m4a",
+   "de": "Porque",
+   "ate": "mágica.",
+   "de_i": 138,
+   "ate_i": 149
+  },
+  {
+   "arquivo": "narracao01.m4a",
+   "de": "É",
+   "ate": "oportunidade.",
+   "de_i": 150,
+   "ate_i": 163
+  },
+  {
+   "arquivo": "narracao01.m4a",
+   "de": "Então",
+   "ate": "certo.",
+   "de_i": 164,
+   "ate_i": 170
+  },
+  {
+   "arquivo": "narracao01.m4a",
+   "de": "Comece",
+   "ate": "hoje",
+   "de_i": 171,
+   "ate_i": 182
+  },
+  {
+   "arquivo": "narracao01.m4a",
+   "de": "E",
+   "ate": "lembre-se,",
+   "de_i": 189,
+   "ate_i": 190
+  },
+  {
+   "arquivo": "narracao01.m4a",
+   "de": "quem",
+   "ate": "conversar",
+   "de_i": 191,
+   "ate_i": 221
+  }
+ ],
+ "marcadores": [],
+ "max_extensao": 0.06
+}

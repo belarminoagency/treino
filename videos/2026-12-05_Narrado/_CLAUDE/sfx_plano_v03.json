@@ -1,0 +1,589 @@
+{
+ "obs": "gerado por sfx_gerar.py a partir das palavras",
+ "itens": [
+  {
+   "id": "sfx01",
+   "ev": "troca de tela (Talvez)",
+   "arquivo": "whoosh/whoosh_01.wav",
+   "t": 5.06,
+   "alinha": "pico",
+   "db": -18
+  },
+  {
+   "id": "sfx02",
+   "ev": "troca de tela (assistido)",
+   "arquivo": "whoosh/whoosh_04.wav",
+   "t": 8.167,
+   "alinha": "pico",
+   "db": -18
+  },
+  {
+   "id": "sfx03",
+   "ev": "troca de tela (começado)",
+   "arquivo": "whoosh/whoosh_02.wav",
+   "t": 9.887,
+   "alinha": "pico",
+   "db": -18
+  },
+  {
+   "id": "sfx04",
+   "ev": "troca de tela (E)",
+   "arquivo": "whoosh/whoosh_01.wav",
+   "t": 13.78,
+   "alinha": "pico",
+   "db": -18
+  },
+  {
+   "id": "sfx05",
+   "ev": "troca de tela (vender)",
+   "arquivo": "whoosh/whoosh_04.wav",
+   "t": 18.524,
+   "alinha": "pico",
+   "db": -18
+  },
+  {
+   "id": "sfx06",
+   "ev": "troca de tela (criar)",
+   "arquivo": "whoosh/whoosh_02.wav",
+   "t": 19.2,
+   "alinha": "pico",
+   "db": -18
+  },
+  {
+   "id": "sfx07",
+   "ev": "troca de tela (aprender)",
+   "arquivo": "whoosh/whoosh_01.wav",
+   "t": 20.147,
+   "alinha": "pico",
+   "db": -18
+  },
+  {
+   "id": "sfx08",
+   "ev": "troca de tela (descobrir)",
+   "arquivo": "whoosh/whoosh_04.wav",
+   "t": 21.227,
+   "alinha": "pico",
+   "db": -18
+  },
+  {
+   "id": "sfx09",
+   "ev": "troca de tela (não)",
+   "arquivo": "whoosh/whoosh_02.wav",
+   "t": 22.927,
+   "alinha": "pico",
+   "db": -18
+  },
+  {
+   "id": "sfx10",
+   "ev": "troca de tela (Mas)",
+   "arquivo": "whoosh/whoosh_01.wav",
+   "t": 24.974,
+   "alinha": "pico",
+   "db": -18
+  },
+  {
+   "id": "sfx11",
+   "ev": "troca de tela (Escolha)",
+   "arquivo": "whoosh/whoosh_04.wav",
+   "t": 28.7,
+   "alinha": "pico",
+   "db": -18
+  },
+  {
+   "id": "sfx12",
+   "ev": "troca de tela (Pode)",
+   "arquivo": "whoosh/whoosh_02.wav",
+   "t": 32.117,
+   "alinha": "pico",
+   "db": -18
+  },
+  {
+   "id": "sfx13",
+   "ev": "troca de tela (No)",
+   "arquivo": "whoosh/whoosh_01.wav",
+   "t": 36.127,
+   "alinha": "pico",
+   "db": -18
+  },
+  {
+   "id": "sfx14",
+   "ev": "troca de tela (Mas)",
+   "arquivo": "whoosh/whoosh_04.wav",
+   "t": 41.113,
+   "alinha": "pico",
+   "db": -18
+  },
+  {
+   "id": "sfx15",
+   "ev": "troca de tela (Porque)",
+   "arquivo": "whoosh/whoosh_02.wav",
+   "t": 44.007,
+   "alinha": "pico",
+   "db": -18
+  },
+  {
+   "id": "sfx16",
+   "ev": "troca de tela (É)",
+   "arquivo": "whoosh/whoosh_01.wav",
+   "t": 47.86,
+   "alinha": "pico",
+   "db": -18
+  },
+  {
+   "id": "sfx17",
+   "ev": "troca de tela (Então)",
+   "arquivo": "whoosh/whoosh_04.wav",
+   "t": 52.467,
+   "alinha": "pico",
+   "db": -18
+  },
+  {
+   "id": "sfx18",
+   "ev": "troca de tela (Comece)",
+   "arquivo": "whoosh/whoosh_02.wav",
+   "t": 54.254,
+   "alinha": "pico",
+   "db": -18
+  },
+  {
+   "id": "sfx19",
+   "ev": "troca de tela (E)",
+   "arquivo": "whoosh/whoosh_01.wav",
+   "t": 57.877,
+   "alinha": "pico",
+   "db": -18
+  },
+  {
+   "id": "sfx20",
+   "ev": "troca de tela (Se)",
+   "arquivo": "whoosh/whoosh_04.wav",
+   "t": 61.65,
+   "alinha": "pico",
+   "db": -18
+  },
+  {
+   "id": "sfx21",
+   "ev": "digitando",
+   "arquivo": "interface/digitacao_01.wav",
+   "t": 5.21,
+   "alinha": "inicio",
+   "db": -18
+  },
+  {
+   "id": "sfx22",
+   "ev": "digitando",
+   "arquivo": "interface/digitacao_01.wav",
+   "t": 5.86,
+   "alinha": "inicio",
+   "db": -19
+  },
+  {
+   "id": "sfx23",
+   "ev": "resultado",
+   "arquivo": "interface/tic_01.wav",
+   "t": 6.09,
+   "alinha": "inicio",
+   "db": -20
+  },
+  {
+   "id": "sfx24",
+   "ev": "resultado",
+   "arquivo": "interface/tic_02.wav",
+   "t": 6.24,
+   "alinha": "inicio",
+   "db": -20
+  },
+  {
+   "id": "sfx25",
+   "ev": "resultado",
+   "arquivo": "interface/tic_03.wav",
+   "t": 6.39,
+   "alinha": "inicio",
+   "db": -20
+  },
+  {
+   "id": "sfx26",
+   "ev": "resultado",
+   "arquivo": "interface/tic_01.wav",
+   "t": 6.54,
+   "alinha": "inicio",
+   "db": -20
+  },
+  {
+   "id": "sfx27",
+   "ev": "barra volta",
+   "arquivo": "whoosh/descida_02.wav",
+   "t": 12.847,
+   "alinha": "pico",
+   "db": -16
+  },
+  {
+   "id": "sfx28",
+   "ev": "maior erro",
+   "arquivo": "impacto/impacto_02.wav",
+   "t": 15.01,
+   "alinha": "inicio",
+   "db": -15
+  },
+  {
+   "id": "sfx29",
+   "ev": "notificação",
+   "arquivo": "pop/pop_01.wav",
+   "t": 15.737,
+   "alinha": "inicio",
+   "db": -17
+  },
+  {
+   "id": "sfx30",
+   "ev": "notificação",
+   "arquivo": "pop/pop_02.wav",
+   "t": 16.037,
+   "alinha": "inicio",
+   "db": -17
+  },
+  {
+   "id": "sfx31",
+   "ev": "notificação",
+   "arquivo": "pop/pop_03.wav",
+   "t": 16.337,
+   "alinha": "inicio",
+   "db": -17
+  },
+  {
+   "id": "sfx32",
+   "ev": "notificação",
+   "arquivo": "pop/pop_01.wav",
+   "t": 16.637,
+   "alinha": "inicio",
+   "db": -17
+  },
+  {
+   "id": "sfx33",
+   "ev": "nível iniciante",
+   "arquivo": "whoosh/descida_01.wav",
+   "t": 23.617,
+   "alinha": "pico",
+   "db": -16
+  },
+  {
+   "id": "sfx34",
+   "ev": "item riscado",
+   "arquivo": "interface/tic_01.wav",
+   "t": 25.024,
+   "alinha": "inicio",
+   "db": -20
+  },
+  {
+   "id": "sfx35",
+   "ev": "item riscado",
+   "arquivo": "interface/tic_02.wav",
+   "t": 25.204,
+   "alinha": "inicio",
+   "db": -20
+  },
+  {
+   "id": "sfx36",
+   "ev": "item riscado",
+   "arquivo": "interface/tic_03.wav",
+   "t": 25.384,
+   "alinha": "inicio",
+   "db": -20
+  },
+  {
+   "id": "sfx37",
+   "ev": "item riscado",
+   "arquivo": "interface/tic_01.wav",
+   "t": 25.564,
+   "alinha": "inicio",
+   "db": -20
+  },
+  {
+   "id": "sfx38",
+   "ev": "só começar",
+   "arquivo": "ding/ding_01.wav",
+   "t": 26.344,
+   "alinha": "inicio",
+   "db": -16
+  },
+  {
+   "id": "sfx39",
+   "ev": "toque",
+   "arquivo": "interface/tic_01.wav",
+   "t": 28.95,
+   "alinha": "inicio",
+   "db": -15
+  },
+  {
+   "id": "sfx40",
+   "ev": "praticando",
+   "arquivo": "whoosh/subida_01.wav",
+   "t": 31.11,
+   "alinha": "pico",
+   "db": -17
+  },
+  {
+   "id": "sfx41",
+   "ev": "carrossel",
+   "arquivo": "whoosh/whoosh_04.wav",
+   "t": 32.547,
+   "alinha": "pico",
+   "db": -18
+  },
+  {
+   "id": "sfx42",
+   "ev": "carrossel",
+   "arquivo": "whoosh/whoosh_04.wav",
+   "t": 33.447,
+   "alinha": "pico",
+   "db": -18
+  },
+  {
+   "id": "sfx43",
+   "ev": "carrossel",
+   "arquivo": "whoosh/whoosh_04.wav",
+   "t": 34.534,
+   "alinha": "pico",
+   "db": -18
+  },
+  {
+   "id": "sfx44",
+   "ev": "carrossel",
+   "arquivo": "whoosh/whoosh_04.wav",
+   "t": 34.994,
+   "alinha": "pico",
+   "db": -18
+  },
+  {
+   "id": "sfx45",
+   "ev": "0 visualizações",
+   "arquivo": "whoosh/descida_02.wav",
+   "t": 37.257,
+   "alinha": "pico",
+   "db": -17
+  },
+  {
+   "id": "sfx46",
+   "ev": "0 vendas",
+   "arquivo": "pop/pop_02.wav",
+   "t": 38.497,
+   "alinha": "inicio",
+   "db": -17
+  },
+  {
+   "id": "sfx47",
+   "ev": "dia",
+   "arquivo": "interface/tic_01.wav",
+   "t": 41.263,
+   "alinha": "inicio",
+   "db": -21
+  },
+  {
+   "id": "sfx48",
+   "ev": "dia",
+   "arquivo": "interface/tic_03.wav",
+   "t": 41.503,
+   "alinha": "inicio",
+   "db": -21
+  },
+  {
+   "id": "sfx49",
+   "ev": "dia",
+   "arquivo": "interface/tic_02.wav",
+   "t": 41.743,
+   "alinha": "inicio",
+   "db": -21
+  },
+  {
+   "id": "sfx50",
+   "ev": "dia",
+   "arquivo": "interface/tic_01.wav",
+   "t": 41.983,
+   "alinha": "inicio",
+   "db": -21
+  },
+  {
+   "id": "sfx51",
+   "ev": "dia",
+   "arquivo": "interface/tic_03.wav",
+   "t": 42.223,
+   "alinha": "inicio",
+   "db": -21
+  },
+  {
+   "id": "sfx52",
+   "ev": "dia",
+   "arquivo": "interface/tic_02.wav",
+   "t": 42.463,
+   "alinha": "inicio",
+   "db": -21
+  },
+  {
+   "id": "sfx53",
+   "ev": "dia",
+   "arquivo": "interface/tic_01.wav",
+   "t": 42.703,
+   "alinha": "inicio",
+   "db": -21
+  },
+  {
+   "id": "sfx54",
+   "ev": "dia",
+   "arquivo": "interface/tic_03.wav",
+   "t": 42.943,
+   "alinha": "inicio",
+   "db": -21
+  },
+  {
+   "id": "sfx55",
+   "ev": "dia",
+   "arquivo": "interface/tic_02.wav",
+   "t": 43.183,
+   "alinha": "inicio",
+   "db": -21
+  },
+  {
+   "id": "sfx56",
+   "ev": "dia",
+   "arquivo": "interface/tic_01.wav",
+   "t": 43.423,
+   "alinha": "inicio",
+   "db": -21
+  },
+  {
+   "id": "sfx57",
+   "ev": "NÃO EXISTE",
+   "arquivo": "interface/carimbo_01.wav",
+   "t": 46.807,
+   "alinha": "inicio",
+   "db": -12
+  },
+  {
+   "id": "sfx58",
+   "ev": "avançado",
+   "arquivo": "whoosh/subida_02.wav",
+   "t": 50.91,
+   "alinha": "pico",
+   "db": -17
+  },
+  {
+   "id": "sfx59",
+   "ev": "novo cliente",
+   "arquivo": "pop/pop_01.wav",
+   "t": 51.29,
+   "alinha": "inicio",
+   "db": -14
+  },
+  {
+   "id": "sfx60",
+   "ev": "novo cliente",
+   "arquivo": "ding/ding_02.wav",
+   "t": 51.34,
+   "alinha": "inicio",
+   "db": -16
+  },
+  {
+   "id": "sfx61",
+   "ev": "dias",
+   "arquivo": "interface/tic_01.wav",
+   "t": 52.467,
+   "alinha": "inicio",
+   "db": -20
+  },
+  {
+   "id": "sfx62",
+   "ev": "dias",
+   "arquivo": "interface/tic_02.wav",
+   "t": 52.717,
+   "alinha": "inicio",
+   "db": -20
+  },
+  {
+   "id": "sfx63",
+   "ev": "dias",
+   "arquivo": "interface/tic_03.wav",
+   "t": 52.967,
+   "alinha": "inicio",
+   "db": -20
+  },
+  {
+   "id": "sfx64",
+   "ev": "dias",
+   "arquivo": "interface/tic_01.wav",
+   "t": 53.217,
+   "alinha": "inicio",
+   "db": -20
+  },
+  {
+   "id": "sfx65",
+   "ev": "dias",
+   "arquivo": "interface/tic_02.wav",
+   "t": 53.467,
+   "alinha": "inicio",
+   "db": -20
+  },
+  {
+   "id": "sfx66",
+   "ev": "dias",
+   "arquivo": "interface/tic_03.wav",
+   "t": 53.717,
+   "alinha": "inicio",
+   "db": -20
+  },
+  {
+   "id": "sfx67",
+   "ev": "dias",
+   "arquivo": "interface/tic_01.wav",
+   "t": 53.967,
+   "alinha": "inicio",
+   "db": -20
+  },
+  {
+   "id": "sfx68",
+   "ev": "gravar",
+   "arquivo": "clique/clique_01.wav",
+   "t": 54.304,
+   "alinha": "inicio",
+   "db": -14
+  },
+  {
+   "id": "sfx69",
+   "ev": "REC",
+   "arquivo": "ding/ding_01.wav",
+   "t": 54.454,
+   "alinha": "inicio",
+   "db": -19
+  },
+  {
+   "id": "sfx70",
+   "ev": "gráfico sobe",
+   "arquivo": "whoosh/subida_01.wav",
+   "t": 59.527,
+   "alinha": "pico",
+   "db": -16
+  },
+  {
+   "id": "sfx71",
+   "ev": "chegar",
+   "arquivo": "ding/ding_02.wav",
+   "t": 61.2,
+   "alinha": "inicio",
+   "db": -17
+  },
+  {
+   "id": "sfx72",
+   "ev": "seguir",
+   "arquivo": "clique/clique_02.wav",
+   "t": 65.38,
+   "alinha": "inicio",
+   "db": -13
+  },
+  {
+   "id": "sfx73",
+   "ev": "notificações",
+   "arquivo": "pop/pop_03.wav",
+   "t": 65.78,
+   "alinha": "inicio",
+   "db": -15
+  }
+ ]
+}
