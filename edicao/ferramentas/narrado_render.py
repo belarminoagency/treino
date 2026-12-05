@@ -25,6 +25,8 @@ def main(pasta, fmt, *args):
     proj = pasta / "_CLAUDE/motion" / (fmt + ("_" + tpl.parent.name if "--tpl" in args else ""))
     if proj.exists(): shutil.rmtree(proj)
     shutil.copytree(BASE, proj, ignore=shutil.ignore_patterns("template.html"))
+    if "--tpl" in args and (tpl.parent / "assets").exists():
+        shutil.copytree(tpl.parent / "assets", proj / "assets", dirs_exist_ok=True)
     dados = {"duracao": dur, "palavras": palavras, "blocos": blocos["blocos"], "cenas": cen["cenas"]}
     html = tpl.read_text()
     for a, b in {"__DADOS__": json.dumps(dados, ensure_ascii=False), "__FMT__": fmt, "__W__": str(W), "__H__": str(H), "__RES__": res, "__DUR__": f"{dur:.4f}"}.items():

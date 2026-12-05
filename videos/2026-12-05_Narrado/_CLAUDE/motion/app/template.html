@@ -114,6 +114,18 @@
   .seguir { width:100%; height:74px; border-radius:18px; background:var(--azul); display:flex; align-items:center; justify-content:center; gap:12px; font-family:"InterChave"; font-size:30px; position:relative; }
   .seguir.ok { background:#2A2B36; }
 
+  /* Q: perfil real (Instagram) */
+  .perfilIG { display:flex; flex-direction:column; gap:14px; padding-top:6px; }
+  .linhaIG { display:flex; align-items:center; gap:18px; }
+  .anel { width:124px; height:124px; border-radius:50%; padding:6px; flex:none; background:conic-gradient(from 200deg, #FEDA75, #FA7E1E, #D62976, #962FBF, #4F5BD5, #FEDA75); }
+  .anel img { width:100%; height:100%; border-radius:50%; border:5px solid var(--tela); display:block; object-fit:cover; }
+  .perfilIG .nums { display:flex; gap:12px; flex:1; justify-content:space-between; text-align:center; font-size:17px; color:var(--cinza); } .perfilIG .nums b { display:block; font-family:"InterChave"; font-size:26px; color:#fff; }
+  .gradeIG { display:grid; grid-template-columns:repeat(3,1fr); gap:4px; margin-top:4px; }
+  .gradeIG div { aspect-ratio:3/4; display:flex; flex-direction:column; justify-content:flex-end; align-items:center; padding:8px 4px; font-family:Georgia, "DejaVu Serif", serif; font-weight:700; font-size:21px; color:#fff; text-align:center; background:linear-gradient(180deg, #2A2C36, #0C0C10); }
+  .gradeIG div small { font-family:"InterApoio"; font-size:10px; color:rgba(255,255,255,.7); font-weight:600; }
+  .gradeIG .fixo { background:linear-gradient(160deg, #2F5BFF, #0E1A5C); font-family:"InterChave"; font-size:13px; }
+  .fmt-h .anel { width:100px; height:100px; } .fmt-h .perfilIG .nums { font-size:14px; gap:6px; } .fmt-h .perfilIG .nums b { font-size:22px; }
+  .nomeIG { font-size:30px; } .bioIG { font-size:21px; line-height:1.35; color:rgba(255,255,255,.85); } .bioIG span { color:#7FA3FF; }
   /* legenda */
   #leg { position:absolute; display:flex; justify-content:center; }
   .fmt-v #leg { left:0; right:0; top:1420px; } .fmt-h #leg { left:860px; width:1000px; top:560px; }
@@ -244,10 +256,17 @@
         <div class="card" style="flex:1;position:relative;overflow:hidden">
           <svg id="graf" viewBox="0 0 400 520" preserveAspectRatio="none" style="inset:0;width:100%;height:100%"><path id="linhaP" d="M10 500 C 80 490, 120 470, 170 420 S 260 300, 300 220 S 360 60, 395 15" fill="none" stroke="#2F5BFF" stroke-width="10" stroke-linecap="round" pathLength="1" stroke-dasharray="1 1" stroke-dashoffset="1"/></svg></div></div>
       <!-- Q perfil -->
-      <div class="app" id="aQ"><div class="perfil"><div class="av">V</div><b class="chave" style="font-size:32px">Renda pela internet</b>
-        <div class="nums"><div><b>48</b>posts</div><div><b id="segQ">1.204</b>seguidores</div><div><b>210</b>seguindo</div></div>
-        <div class="seguir" id="segBtn"><svg class="ic"><use href="#userplus"/></svg><span id="segTx">Seguir</span></div>
-        <div class="dedo" id="dedoQ"></div></div></div>
+      <div class="app" id="aQ"><div class="topo" style="justify-content:space-between">eukaiquebelarmino<svg class="ic" style="font-size:30px"><use href="#bell"/></svg></div>
+        <div class="perfilIG">
+          <div class="linhaIG"><div class="anel"><img src="assets/avatar.png" alt="" /></div>
+            <div class="nums"><div><b>51</b>posts</div><div><b id="segQ">6.130</b>seguidores</div><div><b>131</b>seguindo</div></div></div>
+          <b class="chave nomeIG">Eu Kaique Belarmino</b>
+          <div class="bioIG">Empresário | Lutador de MMA<br>CEO <span>@belarminoagency</span><br>+6 anos no marketing | +10 anos lutando</div>
+          <div class="seguir" id="segBtn"><svg class="ic"><use href="#userplus"/></svg><span id="segTx">Seguir</span></div>
+          <div class="gradeIG"><div class="fixo">MESMO QUANDO NINGUÉM ACREDITAVA</div><div><small>Você não é</small>multitarefa.</div><div><small>Você não precisa de</small>motivação.</div>
+            <div><small>O botão soneca está roubando</small>sua vida.</div><div><small>Acorde antes das suas</small>desculpas.</div><div><small>Seu cansaço pode estar no</small>prato.</div></div>
+        </div>
+        <div class="dedo" id="dedoQ"></div></div>
     </div></div>
     <!-- notificações em volta do celular -->
     <div class="notif" id="n1"><div class="ico"><svg class="ic"><use href="#bell"/></svg></div><span><b>Postar hoje!</b></span></div>
@@ -270,7 +289,7 @@
   const W = DADOS.palavras; const T = (i) => W[i].ini;
 
   // posições das notificações em volta do celular
-  const PN = V ? [[40, 260], [640, 420], [30, 760], [620, 980], [60, 1120], [600, 300]] : [[40, 180], [800, 300], [40, 640], [780, 760], [770, 200], [780, 520]];
+  const PN = V ? [[40, 260], [640, 420], [30, 760], [620, 980], [60, 1120], [600, 300]] : [[40, 180], [800, 300], [40, 640], [780, 760], [770, 200], [790, 150]];
   ["n1","n2","n3","n4","n5","n6"].forEach((n, i) => { const e = document.getElementById(n); e.style.left = PN[i][0] + "px"; e.style.top = PN[i][1] + "px"; });
 
   // legenda
@@ -417,9 +436,9 @@
 
     // Q — me acompanha (64–fim)
     tela("aQ", T(194) - 0.1); empurra(T(194) - 0.1);
-    tap("dedoQ", V ? 170 : 150, V ? 470 : 440, T(206) + 0.1);
+    tap("dedoQ", V ? 250 : 220, V ? 520 : 500, T(206) + 0.1);
     tl.set("#segBtn", { className: "seguir ok" }, T(206) + 0.15); tl.set("#segTx", { textContent: "Seguindo" }, T(206) + 0.15);
-    conta(document.getElementById("segQ"), 1204, 1205, T(206) + 0.2, 0.3, (v) => Math.round(v).toLocaleString("pt-BR"));
+    conta(document.getElementById("segQ"), 6130, 6131, T(206) + 0.2, 0.3, (v) => Math.round(v).toLocaleString("pt-BR"));
     pop("#n6", T(206) + 0.5, { x: 60, y: 0 });
 
     // legenda: a linha aparece apagada e cada palavra acende quando é dita
