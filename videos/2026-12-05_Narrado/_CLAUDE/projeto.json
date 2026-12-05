@@ -382,12 +382,12 @@
   "sfx": "_CLAUDE/sfx_plano_v02.json"
  },
  "final": {
-  "versao": 3,
+  "versao": 4,
   "arquivos": [
-   "Renders/Narrado_vertical_instagram_v03.mp4",
-   "Renders/Narrado_horizontal_youtube_v03.mp4"
+   "Renders/Narrado_vertical_instagram_v04.mp4",
+   "Renders/Narrado_horizontal_youtube_v04.mp4"
   ],
   "duracao": 68.3,
-  "obs": "silêncios cortados (pausas ≤ 0,3 s)"
+  "obs": "final com o perfil real @eukaiquebelarmino"
  }
 }
