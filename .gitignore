@@ -22,3 +22,8 @@ __pycache__/
 videos/**/_CLAUDE/legendas/hf/
 # Renders e arquivos temporários do render ficam fora do git
 videos/**/Renders/
+# Projetos gerados pelo narrado_render.py (a fonte é o template e o estado)
+videos/**/_CLAUDE/motion/v/
+videos/**/_CLAUDE/motion/h/
+videos/**/_CLAUDE/motion/v_*/
+videos/**/_CLAUDE/motion/h_*/
