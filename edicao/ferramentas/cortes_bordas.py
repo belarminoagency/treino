@@ -28,7 +28,7 @@ def main(pasta, rascunho):
             if s.get(chk) and s[chk].strip(".,?!").lower() not in w["w"].strip(".,?!").lower():
                 avisos.append(f"s{n:03d}: '{s[chk]}' não bate com a palavra '{w['w']}'")
         if arq not in cache:
-            wav, sr = sf.read(str(pasta / "_CLAUDE" / "midia" / arq.replace(".mp4", "_16k.wav")))
+            wav, sr = sf.read(str(pasta / "_CLAUDE" / "midia" / (Path(arq).stem + "_16k.wav")))
             cache[arq] = energia_db(wav, sr)
         db, j = cache[arq]; piso = np.percentile(db, 10); lim = piso + 0.35*(np.percentile(db, 95)-piso)
         # início: recua da palavra enquanto houver energia (até 0,25 s); fim: avança idem

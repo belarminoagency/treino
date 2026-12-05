@@ -1,0 +1,31 @@
+{
+ "folga_ini": 0.18,
+ "folga_fim": 0.25,
+ "obs": "narração: corta a 1ª tentativa do final (66,05–68,34, interrompida em 'nunca…'), fica a 2ª (71,06–74,80)",
+ "segmentos": [
+  {
+   "arquivo": "narracao01.m4a",
+   "de": "Se",
+   "ate": "hoje",
+   "de_i": 0,
+   "ate_i": 182,
+   "obs": "abertura até 'com o conhecimento que possui hoje'"
+  },
+  {
+   "arquivo": "narracao01.m4a",
+   "de": "E",
+   "ate": "conversar",
+   "de_i": 189,
+   "ate_i": 221,
+   "obs": "2ª tentativa do 'E lembre-se…' + fechamento"
+  }
+ ],
+ "marcadores": [
+  {
+   "arquivo": "narracao01.m4a",
+   "tempo": 66.05,
+   "tipo": "nota",
+   "texto": "1ª tentativa de 'E lembre-se…' cortada (pedido da pessoa)"
+  }
+ ]
+}

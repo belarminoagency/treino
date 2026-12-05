@@ -1,0 +1,140 @@
+{
+ "projeto": "2026-12-05_Narrado",
+ "perfil": "principal",
+ "tipo": "narrado",
+ "formato": "vertical+horizontal",
+ "espelhar": false,
+ "brutos": [
+  {
+   "arquivo": "narracao01.m4a",
+   "original": "vídeo para editar.m4a"
+  }
+ ],
+ "midia": {
+  "fps": 30,
+  "itens": [
+   {
+    "arquivo": "narracao01.m4a",
+    "trabalho": "_CLAUDE/midia/narracao01_48k.wav",
+    "duracao_trab": 84.033
+   }
+  ],
+  "obs": "só áudio (narração)"
+ },
+ "etapas": {
+  "iniciar": "concluido",
+  "preparar": "concluido",
+  "cortes": "aguardando_aprovacao",
+  "legendas": "pendente",
+  "motion_mapa": "pendente",
+  "motion_render": "pendente",
+  "camera": "nao_precisa",
+  "sfx": "pendente",
+  "final": "pendente"
+ },
+ "pendencias": [],
+ "transcricao": {
+  "modelo": "faster-whisper large-v3-turbo cpu int8 word_timestamps",
+  "palavras": "_CLAUDE/transcricao/palavras.json",
+  "frases": "_CLAUDE/transcricao/frases.txt",
+  "avisos": [],
+  "segundos_gastos": 90
+ },
+ "silencios": {
+  "narracao01.m4a": [
+   [
+    0.0,
+    6.19
+   ],
+   [
+    19.31,
+    19.83
+   ],
+   [
+    23.71,
+    24.09
+   ],
+   [
+    26.01,
+    26.33
+   ],
+   [
+    30.85,
+    31.29
+   ],
+   [
+    34.85,
+    35.55
+   ],
+   [
+    38.75,
+    39.15
+   ],
+   [
+    42.87,
+    43.41
+   ],
+   [
+    45.61,
+    46.03
+   ],
+   [
+    51.21,
+    51.69
+   ],
+   [
+    59.91,
+    60.35
+   ],
+   [
+    61.95,
+    62.47
+   ],
+   [
+    68.21,
+    70.48
+   ],
+   [
+    81.44,
+    84.033
+   ]
+  ]
+ },
+ "cortes": {
+  "versao": 1,
+  "fps": 30,
+  "segmentos": [
+   {
+    "id": "s001",
+    "arquivo": "narracao01.m4a",
+    "ini": 6.0,
+    "fim": 66.0333,
+    "frame_ini": 180,
+    "frame_fim": 1981,
+    "texto": "Se você está tentando ganhar dinheiro pela internet e só está se sentindo perdido, eu te entendo. Talvez você já tenha pesquisado várias formas de ganhar dinheiro, assistido a diversos vídeos e até começado alguma coisa, mas no final parece que nunca sai do lugar. E sabe qual pode ser seu maior erro? Querer fazer tudo ao mesmo tempo. Você tenta vender, criar conteúdo, aprender edição, descobrir estratégias e acaba não dominando nenhuma dessas coisas. Mas deixa eu te falar uma coisa, você não precisa saber fazer tudo para começar. Escolha uma habilidade, aprenda sobre ela e comece a colocar em prática. Pode ser edição de vídeo, criação de conteúdo, vendas ou marketing digital. No começo, talvez ninguém veja seus vídeos. Talvez você não consiga a sua primeira venda. Mas é justamente nessa fase que você precisa continuar. Porque ganhar dinheiro pela internet não é sobre encontrar uma fórmula mágica. É sobre aprender algo que tenha valor e saber transformar esse conhecimento em oportunidade. Então pare de esperar o momento certo. Comece com o que você tem. Com o conhecimento que possui hoje",
+    "obs": "abertura até 'com o conhecimento que possui hoje'"
+   },
+   {
+    "id": "s002",
+    "arquivo": "narracao01.m4a",
+    "ini": 70.8667,
+    "fim": 81.7333,
+    "frame_ini": 2126,
+    "frame_fim": 2452,
+    "texto": "E lembre-se, quem não começa nunca descobre até onde poderia chegar. Se você quer aprender mais sobre como construir uma renda pela internet Me acompanha é por aqui, ainda temos muito para conversar",
+    "obs": "2ª tentativa do 'E lembre-se…' + fechamento"
+   }
+  ],
+  "duracao": 70.9,
+  "duracao_quadros": 2127
+ },
+ "marcadores": [
+  {
+   "arquivo": "narracao01.m4a",
+   "tempo": 66.05,
+   "tipo": "nota",
+   "texto": "1ª tentativa de 'E lembre-se…' cortada (pedido da pessoa)",
+   "id": "m001"
+  }
+ ]
+}
