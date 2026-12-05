@@ -56,9 +56,9 @@
   /* legenda */
   #leg { position:absolute; left:0; right:0; display:flex; justify-content:center; }
   .fmt-v #leg { top:1360px; } .fmt-h #leg { top:820px; }
-  .bloco { position:absolute; display:flex; flex-wrap:wrap; justify-content:center; gap:0 .26em; visibility:hidden; text-align:center; }
+  .bloco { position:absolute; display:flex; flex-wrap:wrap; justify-content:center; gap:0 18px; visibility:hidden; text-align:center; }
   .fmt-v .bloco { width:920px; } .fmt-h .bloco { width:1500px; }
-  .p { display:inline-block; opacity:0; text-shadow:0 4px 18px rgba(0,0,0,.7); }
+  .p { display:inline-block; opacity:.22; text-shadow:0 4px 18px rgba(0,0,0,.7); }
   .ap { font-family:"InterApoio"; font-size:60px; } .fmt-h .ap { font-size:54px; }
   .ch { font-family:"InterChave"; font-size:76px; color:var(--azul); text-transform:uppercase; letter-spacing:-0.02em; } .fmt-h .ch { font-size:68px; }
 </style>
@@ -157,11 +157,13 @@
       const el = document.getElementById(b.id), ini = b.palavras[0].ini, ult = b.palavras[b.palavras.length - 1].fim;
       const prox = k + 1 < DADOS.blocos.length ? DADOS.blocos[k + 1].palavras[0].ini : null;
       const sai = prox === null ? Math.min(FIM, ult + 1.0) : (prox - ult > 1.2 ? ult + 0.6 : prox);
-      tl.set(el, { visibility: "visible" }, ini); tl.set(el, { visibility: "hidden" }, Math.max(ini + 0.05, sai));
+      tl.set(el, { visibility: "visible" }, ini - 0.08); tl.set(el, { visibility: "hidden" }, Math.max(ini + 0.05, sai - 0.08));
+      tl.fromTo(el, { opacity: 0, y: 10 }, F({ opacity: 1, y: 0, duration: 0.15, ease: "power2.out" }), ini - 0.08);
       el.querySelectorAll(".p").forEach((p) => {
         const t = parseFloat(p.dataset.ini), ch = p.classList.contains("ch");
-        tl.fromTo(p, { opacity: 0, y: 14, filter: "blur(8px)", scale: ch ? 1.15 : 0.95 },
-          F({ opacity: 1, y: 0, filter: "blur(0px)", scale: 1, duration: ch ? 0.32 : 0.22, ease: ch ? "back.out(1.6)" : "expo.out" }), t);
+        // a linha inteira aparece apagada (fica centrada) e cada palavra acende quando é dita
+        tl.fromTo(p, { opacity: 0.22, y: 6, scale: ch ? 1.12 : 1 },
+          F({ opacity: 1, y: 0, scale: 1, duration: ch ? 0.32 : 0.2, ease: ch ? "back.out(1.6)" : "expo.out" }), t);
       });
     });
     tl.fromTo("#luz", { x: 0, y: 0 }, F({ x: 160, y: 60, duration: FIM, ease: "none" }), 0);

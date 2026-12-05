@@ -10,7 +10,7 @@ BASE = Path(__file__).parent / "narrado_render"
 FMT = {"v": (1080, 1920, "portrait"), "h": (1920, 1080, "landscape")}
 
 def main(pasta, fmt, *args):
-    pasta = Path(pasta); d = estado.ler(pasta); W, H, res = FMT[fmt]
+    pasta = Path(pasta).resolve(); d = estado.ler(pasta); W, H, res = FMT[fmt]
     blocos = json.loads((pasta / "_CLAUDE/legendas/blocos.json").read_text())
     cen = json.loads((pasta / "_CLAUDE/cenas.json").read_text())
     chaves = set(cen.get("chaves", []))

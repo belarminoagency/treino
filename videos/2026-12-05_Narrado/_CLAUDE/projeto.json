@@ -27,10 +27,10 @@
   "cortes": "concluido",
   "legendas": "concluido",
   "motion_mapa": "concluido",
-  "motion_render": "em_andamento",
+  "motion_render": "concluido",
   "camera": "nao_precisa",
   "sfx": "concluido",
-  "final": "pendente"
+  "final": "aguardando_aprovacao"
  },
  "pendencias": [],
  "transcricao": {
@@ -148,5 +148,14 @@
  "motions": {
   "cenas": "_CLAUDE/cenas.json",
   "obs": "ícones 3D (CSS, sem custo) + legenda; plano feito direto a pedido da pessoa"
+ },
+ "final": {
+  "versao": 1,
+  "arquivos": [
+   "Renders/Narrado_vertical_instagram_v01.mp4",
+   "Renders/Narrado_horizontal_youtube_v01.mp4"
+  ],
+  "duracao": 70.9,
+  "loudness": "-14,5 LUFS"
  }
 }
