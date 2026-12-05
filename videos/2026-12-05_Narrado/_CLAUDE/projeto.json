@@ -146,16 +146,17 @@
   "obs": "dentro da composição (narrado)"
  },
  "motions": {
-  "cenas": "_CLAUDE/cenas.json",
-  "obs": "ícones 3D (CSS, sem custo) + legenda; plano feito direto a pedido da pessoa"
+  "template": "_CLAUDE/motion/app/template.html",
+  "sfx": "_CLAUDE/sfx_plano_v02.json"
  },
  "final": {
-  "versao": 1,
+  "versao": 2,
   "arquivos": [
-   "Renders/Narrado_vertical_instagram_v01.mp4",
-   "Renders/Narrado_horizontal_youtube_v01.mp4"
+   "Renders/Narrado_vertical_instagram_v02.mp4",
+   "Renders/Narrado_horizontal_youtube_v02.mp4"
   ],
   "duracao": 70.9,
-  "loudness": "-14,5 LUFS"
+  "loudness": "-14,5 LUFS",
+  "obs": "v2 refeito: celular navegando entre apps (v1 reprovada: \"muito parado, só ícone\")"
  }
 }
