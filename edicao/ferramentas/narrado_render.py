@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Vídeo NARRADO: gera o projeto HyperFrames (ícones 3D + legenda) a partir de _CLAUDE/cenas.json e da legenda, e renderiza.
-Uso: narrado_render.py <pasta_do_video> <v|h> [--check] [--snapshot t1,t2] [--render]
+Uso: narrado_render.py <pasta_do_video> <v|h> [--tpl template.html] [--check] [--snapshot t1,t2] [--render]
+--tpl: template próprio do vídeo (ex.: _CLAUDE/motion/app/template.html); vendor/ e fonts/ vêm da peça-base.
 cenas.json: {"chaves":[índices de palavra em destaque], "cenas":[{"de":idx, "titulo":"…", "icones":[{"ico":"compass","w":idx,"rot":"…","cor":"cinza|alerta","x":idx,"apaga":idx}]}]}
 Índices = palavras na ordem da legenda (blocos.json). Saída: Renders/motion_<fmt>_vNN.mp4 (sem áudio)."""
 import json, shutil, subprocess, sys
@@ -20,11 +21,12 @@ def main(pasta, fmt, *args):
             p["chave"] = i in chaves; palavras.append({"t": p["t"], "ini": p["ini"], "fim": p["fim"]}); i += 1
     N = d["cortes"].get("duracao_quadros") or round(blocos["duracao"] * 30)
     dur = (N - 0.5) / 30
-    proj = pasta / "_CLAUDE/motion" / fmt
+    tpl = Path(args[args.index("--tpl") + 1]).resolve() if "--tpl" in args else BASE / "template.html"
+    proj = pasta / "_CLAUDE/motion" / (fmt + ("_" + tpl.parent.name if "--tpl" in args else ""))
     if proj.exists(): shutil.rmtree(proj)
     shutil.copytree(BASE, proj, ignore=shutil.ignore_patterns("template.html"))
     dados = {"duracao": dur, "palavras": palavras, "blocos": blocos["blocos"], "cenas": cen["cenas"]}
-    html = (BASE / "template.html").read_text()
+    html = tpl.read_text()
     for a, b in {"__DADOS__": json.dumps(dados, ensure_ascii=False), "__FMT__": fmt, "__W__": str(W), "__H__": str(H), "__RES__": res, "__DUR__": f"{dur:.4f}"}.items():
         html = html.replace(a, b)
     (proj / "index.html").write_text(html)
