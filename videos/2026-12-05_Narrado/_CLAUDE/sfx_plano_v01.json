@@ -1,0 +1,557 @@
+{
+ "obs": "narrado: efeitos baixos sob a voz (db relativo ao pico da voz)",
+ "itens": [
+  {
+   "id": "sfx01",
+   "ev": "ícone compass",
+   "arquivo": "whoosh/whoosh_01.wav",
+   "t": 1.41,
+   "alinha": "pico",
+   "db": -17
+  },
+  {
+   "id": "sfx02",
+   "ev": "ícone compass assenta",
+   "arquivo": "pop/pop_01.wav",
+   "t": 1.56,
+   "alinha": "inicio",
+   "db": -19
+  },
+  {
+   "id": "sfx03",
+   "ev": "ícone search",
+   "arquivo": "whoosh/whoosh_04.wav",
+   "t": 6.09,
+   "alinha": "pico",
+   "db": -17
+  },
+  {
+   "id": "sfx04",
+   "ev": "ícone search assenta",
+   "arquivo": "pop/pop_02.wav",
+   "t": 6.24,
+   "alinha": "inicio",
+   "db": -19
+  },
+  {
+   "id": "sfx05",
+   "ev": "ícone play",
+   "arquivo": "whoosh/whoosh_01.wav",
+   "t": 8.65,
+   "alinha": "pico",
+   "db": -17
+  },
+  {
+   "id": "sfx06",
+   "ev": "ícone play assenta",
+   "arquivo": "pop/pop_03.wav",
+   "t": 8.8,
+   "alinha": "inicio",
+   "db": -19
+  },
+  {
+   "id": "sfx07",
+   "ev": "ícone refresh",
+   "arquivo": "whoosh/whoosh_04.wav",
+   "t": 12.63,
+   "alinha": "pico",
+   "db": -17
+  },
+  {
+   "id": "sfx08",
+   "ev": "ícone refresh assenta",
+   "arquivo": "pop/pop_01.wav",
+   "t": 12.78,
+   "alinha": "inicio",
+   "db": -19
+  },
+  {
+   "id": "sfx09",
+   "ev": "ícone alert",
+   "arquivo": "whoosh/whoosh_01.wav",
+   "t": 15.13,
+   "alinha": "pico",
+   "db": -17
+  },
+  {
+   "id": "sfx10",
+   "ev": "ícone alert assenta",
+   "arquivo": "pop/pop_02.wav",
+   "t": 15.28,
+   "alinha": "inicio",
+   "db": -19
+  },
+  {
+   "id": "sfx11",
+   "ev": "maior erro",
+   "arquivo": "impacto/impacto_02.wav",
+   "t": 14.93,
+   "alinha": "inicio",
+   "db": -14
+  },
+  {
+   "id": "sfx12",
+   "ev": "ícone cart",
+   "arquivo": "whoosh/whoosh_04.wav",
+   "t": 16.07,
+   "alinha": "pico",
+   "db": -17
+  },
+  {
+   "id": "sfx13",
+   "ev": "ícone cart assenta",
+   "arquivo": "pop/pop_03.wav",
+   "t": 16.22,
+   "alinha": "inicio",
+   "db": -19
+  },
+  {
+   "id": "sfx14",
+   "ev": "ícone camera",
+   "arquivo": "whoosh/whoosh_01.wav",
+   "t": 16.59,
+   "alinha": "pico",
+   "db": -17
+  },
+  {
+   "id": "sfx15",
+   "ev": "ícone camera assenta",
+   "arquivo": "pop/pop_01.wav",
+   "t": 16.74,
+   "alinha": "inicio",
+   "db": -19
+  },
+  {
+   "id": "sfx16",
+   "ev": "ícone scissors",
+   "arquivo": "whoosh/whoosh_04.wav",
+   "t": 16.85,
+   "alinha": "pico",
+   "db": -17
+  },
+  {
+   "id": "sfx17",
+   "ev": "ícone scissors assenta",
+   "arquivo": "pop/pop_02.wav",
+   "t": 17.0,
+   "alinha": "inicio",
+   "db": -19
+  },
+  {
+   "id": "sfx18",
+   "ev": "ícone target",
+   "arquivo": "whoosh/whoosh_01.wav",
+   "t": 17.13,
+   "alinha": "pico",
+   "db": -17
+  },
+  {
+   "id": "sfx19",
+   "ev": "ícone target assenta",
+   "arquivo": "pop/pop_03.wav",
+   "t": 17.28,
+   "alinha": "inicio",
+   "db": -19
+  },
+  {
+   "id": "sfx20",
+   "ev": "ícone cart",
+   "arquivo": "whoosh/whoosh_04.wav",
+   "t": 18.89,
+   "alinha": "pico",
+   "db": -17
+  },
+  {
+   "id": "sfx21",
+   "ev": "ícone cart assenta",
+   "arquivo": "pop/pop_01.wav",
+   "t": 19.04,
+   "alinha": "inicio",
+   "db": -19
+  },
+  {
+   "id": "sfx22",
+   "ev": "ícones apagam",
+   "arquivo": "whoosh/descida_01.wav",
+   "t": 23.31,
+   "alinha": "pico",
+   "db": -15
+  },
+  {
+   "id": "sfx23",
+   "ev": "ícone camera",
+   "arquivo": "whoosh/whoosh_01.wav",
+   "t": 19.45,
+   "alinha": "pico",
+   "db": -17
+  },
+  {
+   "id": "sfx24",
+   "ev": "ícone camera assenta",
+   "arquivo": "pop/pop_02.wav",
+   "t": 19.6,
+   "alinha": "inicio",
+   "db": -19
+  },
+  {
+   "id": "sfx25",
+   "ev": "ícone scissors",
+   "arquivo": "whoosh/whoosh_04.wav",
+   "t": 20.43,
+   "alinha": "pico",
+   "db": -17
+  },
+  {
+   "id": "sfx26",
+   "ev": "ícone scissors assenta",
+   "arquivo": "pop/pop_03.wav",
+   "t": 20.58,
+   "alinha": "inicio",
+   "db": -19
+  },
+  {
+   "id": "sfx27",
+   "ev": "ícone target",
+   "arquivo": "whoosh/whoosh_01.wav",
+   "t": 21.41,
+   "alinha": "pico",
+   "db": -17
+  },
+  {
+   "id": "sfx28",
+   "ev": "ícone target assenta",
+   "arquivo": "pop/pop_01.wav",
+   "t": 21.56,
+   "alinha": "inicio",
+   "db": -19
+  },
+  {
+   "id": "sfx29",
+   "ev": "ícone check",
+   "arquivo": "whoosh/whoosh_04.wav",
+   "t": 26.71,
+   "alinha": "pico",
+   "db": -17
+  },
+  {
+   "id": "sfx30",
+   "ev": "ícone check assenta",
+   "arquivo": "pop/pop_02.wav",
+   "t": 26.86,
+   "alinha": "inicio",
+   "db": -19
+  },
+  {
+   "id": "sfx31",
+   "ev": "ícone target",
+   "arquivo": "whoosh/whoosh_01.wav",
+   "t": 30.05,
+   "alinha": "pico",
+   "db": -17
+  },
+  {
+   "id": "sfx32",
+   "ev": "ícone target assenta",
+   "arquivo": "pop/pop_03.wav",
+   "t": 30.2,
+   "alinha": "inicio",
+   "db": -19
+  },
+  {
+   "id": "sfx33",
+   "ev": "ícone rocket",
+   "arquivo": "whoosh/whoosh_04.wav",
+   "t": 31.71,
+   "alinha": "pico",
+   "db": -17
+  },
+  {
+   "id": "sfx34",
+   "ev": "ícone rocket assenta",
+   "arquivo": "pop/pop_01.wav",
+   "t": 31.86,
+   "alinha": "inicio",
+   "db": -19
+  },
+  {
+   "id": "sfx35",
+   "ev": "ícone clap",
+   "arquivo": "whoosh/whoosh_01.wav",
+   "t": 33.63,
+   "alinha": "pico",
+   "db": -17
+  },
+  {
+   "id": "sfx36",
+   "ev": "ícone clap assenta",
+   "arquivo": "pop/pop_02.wav",
+   "t": 33.78,
+   "alinha": "inicio",
+   "db": -19
+  },
+  {
+   "id": "sfx37",
+   "ev": "ícone camera",
+   "arquivo": "whoosh/whoosh_04.wav",
+   "t": 34.53,
+   "alinha": "pico",
+   "db": -17
+  },
+  {
+   "id": "sfx38",
+   "ev": "ícone camera assenta",
+   "arquivo": "pop/pop_03.wav",
+   "t": 34.68,
+   "alinha": "inicio",
+   "db": -19
+  },
+  {
+   "id": "sfx39",
+   "ev": "ícone cart",
+   "arquivo": "whoosh/whoosh_01.wav",
+   "t": 35.65,
+   "alinha": "pico",
+   "db": -17
+  },
+  {
+   "id": "sfx40",
+   "ev": "ícone cart assenta",
+   "arquivo": "pop/pop_01.wav",
+   "t": 35.8,
+   "alinha": "inicio",
+   "db": -19
+  },
+  {
+   "id": "sfx41",
+   "ev": "ícone mega",
+   "arquivo": "whoosh/whoosh_04.wav",
+   "t": 36.11,
+   "alinha": "pico",
+   "db": -17
+  },
+  {
+   "id": "sfx42",
+   "ev": "ícone mega assenta",
+   "arquivo": "pop/pop_02.wav",
+   "t": 36.26,
+   "alinha": "inicio",
+   "db": -19
+  },
+  {
+   "id": "sfx43",
+   "ev": "ícone eyeoff",
+   "arquivo": "whoosh/whoosh_01.wav",
+   "t": 38.59,
+   "alinha": "pico",
+   "db": -17
+  },
+  {
+   "id": "sfx44",
+   "ev": "ícone eyeoff assenta",
+   "arquivo": "pop/pop_03.wav",
+   "t": 38.74,
+   "alinha": "inicio",
+   "db": -19
+  },
+  {
+   "id": "sfx45",
+   "ev": "ícone cart",
+   "arquivo": "whoosh/whoosh_04.wav",
+   "t": 41.21,
+   "alinha": "pico",
+   "db": -17
+  },
+  {
+   "id": "sfx46",
+   "ev": "ícone cart assenta",
+   "arquivo": "pop/pop_01.wav",
+   "t": 41.36,
+   "alinha": "inicio",
+   "db": -19
+  },
+  {
+   "id": "sfx47",
+   "ev": "ícone stairs",
+   "arquivo": "whoosh/whoosh_01.wav",
+   "t": 43.03,
+   "alinha": "pico",
+   "db": -17
+  },
+  {
+   "id": "sfx48",
+   "ev": "ícone stairs assenta",
+   "arquivo": "pop/pop_02.wav",
+   "t": 43.18,
+   "alinha": "inicio",
+   "db": -19
+  },
+  {
+   "id": "sfx49",
+   "ev": "ícone wand",
+   "arquivo": "whoosh/whoosh_04.wav",
+   "t": 47.91,
+   "alinha": "pico",
+   "db": -17
+  },
+  {
+   "id": "sfx50",
+   "ev": "ícone wand assenta",
+   "arquivo": "pop/pop_03.wav",
+   "t": 48.06,
+   "alinha": "inicio",
+   "db": -19
+  },
+  {
+   "id": "sfx51",
+   "ev": "X",
+   "arquivo": "interface/carimbo_01.wav",
+   "t": 48.44,
+   "alinha": "inicio",
+   "db": -14
+  },
+  {
+   "id": "sfx52",
+   "ev": "ícone gem",
+   "arquivo": "whoosh/whoosh_01.wav",
+   "t": 51.19,
+   "alinha": "pico",
+   "db": -17
+  },
+  {
+   "id": "sfx53",
+   "ev": "ícone gem assenta",
+   "arquivo": "pop/pop_01.wav",
+   "t": 51.34,
+   "alinha": "inicio",
+   "db": -19
+  },
+  {
+   "id": "sfx54",
+   "ev": "ícone bulb",
+   "arquivo": "whoosh/whoosh_04.wav",
+   "t": 53.39,
+   "alinha": "pico",
+   "db": -17
+  },
+  {
+   "id": "sfx55",
+   "ev": "ícone bulb assenta",
+   "arquivo": "pop/pop_02.wav",
+   "t": 53.54,
+   "alinha": "inicio",
+   "db": -19
+  },
+  {
+   "id": "sfx56",
+   "ev": "ícone hourglass",
+   "arquivo": "whoosh/whoosh_01.wav",
+   "t": 54.71,
+   "alinha": "pico",
+   "db": -17
+  },
+  {
+   "id": "sfx57",
+   "ev": "ícone hourglass assenta",
+   "arquivo": "pop/pop_03.wav",
+   "t": 54.86,
+   "alinha": "inicio",
+   "db": -19
+  },
+  {
+   "id": "sfx58",
+   "ev": "X",
+   "arquivo": "interface/carimbo_01.wav",
+   "t": 55.24,
+   "alinha": "inicio",
+   "db": -14
+  },
+  {
+   "id": "sfx59",
+   "ev": "ícone rocket",
+   "arquivo": "whoosh/whoosh_04.wav",
+   "t": 56.57,
+   "alinha": "pico",
+   "db": -17
+  },
+  {
+   "id": "sfx60",
+   "ev": "ícone rocket assenta",
+   "arquivo": "pop/pop_01.wav",
+   "t": 56.72,
+   "alinha": "inicio",
+   "db": -19
+  },
+  {
+   "id": "sfx61",
+   "ev": "ícone mountain",
+   "arquivo": "whoosh/whoosh_01.wav",
+   "t": 61.467,
+   "alinha": "pico",
+   "db": -17
+  },
+  {
+   "id": "sfx62",
+   "ev": "ícone mountain assenta",
+   "arquivo": "pop/pop_02.wav",
+   "t": 61.617,
+   "alinha": "inicio",
+   "db": -19
+  },
+  {
+   "id": "sfx63",
+   "ev": "ícone flag",
+   "arquivo": "whoosh/whoosh_04.wav",
+   "t": 63.387,
+   "alinha": "pico",
+   "db": -17
+  },
+  {
+   "id": "sfx64",
+   "ev": "ícone flag assenta",
+   "arquivo": "pop/pop_03.wav",
+   "t": 63.537,
+   "alinha": "inicio",
+   "db": -19
+  },
+  {
+   "id": "sfx65",
+   "ev": "ícone trend",
+   "arquivo": "whoosh/whoosh_01.wav",
+   "t": 66.887,
+   "alinha": "pico",
+   "db": -17
+  },
+  {
+   "id": "sfx66",
+   "ev": "ícone trend assenta",
+   "arquivo": "pop/pop_01.wav",
+   "t": 67.037,
+   "alinha": "inicio",
+   "db": -19
+  },
+  {
+   "id": "sfx67",
+   "ev": "ícone userplus",
+   "arquivo": "whoosh/whoosh_04.wav",
+   "t": 67.847,
+   "alinha": "pico",
+   "db": -17
+  },
+  {
+   "id": "sfx68",
+   "ev": "ícone userplus assenta",
+   "arquivo": "pop/pop_02.wav",
+   "t": 67.997,
+   "alinha": "inicio",
+   "db": -19
+  },
+  {
+   "id": "sfx69",
+   "ev": "chegar",
+   "arquivo": "ding/ding_02.wav",
+   "t": 63.667,
+   "alinha": "inicio",
+   "db": -18
+  }
+ ]
+}

@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="pt-BR" data-resolution="__RES__">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=__W__, height=__H__" />
+<script src="vendor/gsap.min.js"></script>
+<style>
+  /* Peça-base: vídeo NARRADO (só voz) com ícones 3D + legenda dinâmica. Perfil "principal". Formato __FMT__ */
+  @font-face { font-family: "InterApoio"; src: url("fonts/Inter-SemiBold.otf"); font-weight: 600; }
+  @font-face { font-family: "InterChave"; src: url("fonts/InterDisplay-Black.otf"); font-weight: 900; }
+  :root { --branco:#FFFFFF; --azul:#2F5BFF; --azulc:#6E8BFF; --azule:#1A36B8; --fundo:#0A0B10; --cinza:rgba(255,255,255,.55); }
+  * { margin:0; padding:0; box-sizing:border-box; }
+  html, body { width:__W__px; height:__H__px; overflow:hidden; background:var(--fundo); }
+  #root { position:relative; width:__W__px; height:__H__px; overflow:hidden; font-family:"InterApoio"; color:var(--branco);
+          background:radial-gradient(120% 80% at 50% 35%, #121522 0%, #0A0B10 60%, #060609 100%); }
+  #luz { position:absolute; left:-30%; top:-10%; width:160%; height:110%; border-radius:50%;
+         background:radial-gradient(closest-side, rgba(47,91,255,.16), rgba(47,91,255,0)); }
+  #vinheta { position:absolute; inset:0; box-shadow:inset 0 0 260px 60px rgba(0,0,0,.75); pointer-events:none; }
+  #linhas { position:absolute; inset:0; opacity:.06;
+            background-image:linear-gradient(rgba(255,255,255,.6) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,.6) 1px, transparent 1px);
+            background-size:120px 120px; mask-image:radial-gradient(70% 60% at 50% 40%, #000, transparent); -webkit-mask-image:radial-gradient(70% 60% at 50% 40%, #000, transparent); }
+
+  /* palco dos ícones */
+  .cena { position:absolute; left:0; right:0; visibility:hidden; display:flex; flex-direction:column; align-items:center; }
+  .fmt-v .cena { top:300px; height:900px; justify-content:center; }
+  .fmt-h .cena { top:70px; height:690px; justify-content:center; }
+  .titulo { font-family:"InterChave"; letter-spacing:-0.02em; text-align:center; color:var(--cinza); margin-top:44px; }
+  .fmt-v .titulo { font-size:46px; max-width:900px; } .fmt-h .titulo { font-size:40px; max-width:1200px; margin-top:34px; }
+  .linha { display:flex; align-items:flex-start; justify-content:center; }
+  .fmt-v .linha { gap:34px; flex-wrap:wrap; max-width:980px; } .fmt-h .linha { gap:56px; }
+
+  /* ícone 3D: base com volume (luz no alto à esquerda), borda clara, sombra no chão e brilho */
+  .i3d { position:relative; display:flex; flex-direction:column; align-items:center; gap:22px; perspective:900px; }
+  .i3d .corpo { position:relative; border-radius:30%; transform-style:preserve-3d;
+     background:radial-gradient(120% 120% at 28% 22%, #6F8DFF 0%, #2F5BFF 38%, #1A36B8 72%, #0F1E73 100%);
+     box-shadow: inset 0 6px 10px rgba(255,255,255,.45), inset 0 -14px 24px rgba(5,10,50,.65), inset 10px 0 18px rgba(255,255,255,.12),
+                 0 26px 40px rgba(0,0,0,.55), 0 0 60px rgba(47,91,255,.35);
+     display:flex; align-items:center; justify-content:center; }
+  .i3d .corpo::before { content:""; position:absolute; left:14%; top:8%; width:52%; height:30%; border-radius:50%;
+     background:linear-gradient(180deg, rgba(255,255,255,.55), rgba(255,255,255,0)); filter:blur(2px); }
+  .i3d .corpo svg { position:relative; fill:none; stroke:#fff; stroke-width:2.1; stroke-linecap:round; stroke-linejoin:round;
+     filter:drop-shadow(0 6px 6px rgba(0,0,40,.55)) drop-shadow(0 -1px 0 rgba(255,255,255,.35)); }
+  .i3d .chao { position:absolute; left:15%; width:70%; height:22px; border-radius:50%; background:radial-gradient(closest-side, rgba(0,0,0,.6), rgba(0,0,0,0)); }
+  .i3d.cinza .corpo { background:radial-gradient(120% 120% at 28% 22%, #7A7F92 0%, #474B5C 45%, #2A2C37 80%, #1B1C24 100%);
+     box-shadow: inset 0 6px 10px rgba(255,255,255,.3), inset 0 -14px 24px rgba(0,0,0,.6), 0 26px 40px rgba(0,0,0,.55); }
+  .i3d.alerta .corpo { background:radial-gradient(120% 120% at 28% 22%, #FF9A8A 0%, #FF4D3D 40%, #B8231A 78%, #6E120C 100%);
+     box-shadow: inset 0 6px 10px rgba(255,255,255,.45), inset 0 -14px 24px rgba(60,5,5,.6), 0 26px 40px rgba(0,0,0,.55), 0 0 60px rgba(255,77,61,.35); }
+  .i3d .rot { font-family:"InterChave"; letter-spacing:-0.01em; text-align:center; color:#fff; white-space:nowrap; }
+  .g .corpo { width:300px; height:300px; } .g .corpo svg { width:170px; height:170px; } .g .chao { bottom:-40px; } .g .rot { font-size:44px; margin-top:26px; }
+  .m .corpo { width:200px; height:200px; } .m .corpo svg { width:112px; height:112px; } .m .chao { bottom:-30px; } .m .rot { font-size:34px; margin-top:16px; }
+  .fmt-h .g .corpo { width:260px; height:260px; } .fmt-h .g .corpo svg { width:148px; height:148px; }
+  .fmt-h .m .corpo { width:180px; height:180px; } .fmt-h .m .corpo svg { width:100px; height:100px; }
+  .xis { position:absolute; inset:-6%; display:flex; align-items:center; justify-content:center; opacity:0; }
+  .xis svg { width:80%; height:80%; fill:none; stroke:#FF4D3D; stroke-width:2.6; stroke-linecap:round; filter:drop-shadow(0 4px 10px rgba(0,0,0,.6)); }
+
+  /* legenda */
+  #leg { position:absolute; left:0; right:0; display:flex; justify-content:center; }
+  .fmt-v #leg { top:1360px; } .fmt-h #leg { top:820px; }
+  .bloco { position:absolute; display:flex; flex-wrap:wrap; justify-content:center; gap:0 18px; visibility:hidden; text-align:center; }
+  .fmt-v .bloco { width:920px; } .fmt-h .bloco { width:1500px; }
+  .p { display:inline-block; opacity:.22; text-shadow:0 4px 18px rgba(0,0,0,.7); }
+  .ap { font-family:"InterApoio"; font-size:60px; } .fmt-h .ap { font-size:54px; }
+  .ch { font-family:"InterChave"; font-size:76px; color:var(--azul); text-transform:uppercase; letter-spacing:-0.02em; } .fmt-h .ch { font-size:68px; }
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute">
+  <symbol id="compass" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76"/></symbol>
+  <symbol id="search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></symbol>
+  <symbol id="play" viewBox="0 0 24 24"><polygon points="7 4 20 12 7 20 7 4"/></symbol>
+  <symbol id="refresh" viewBox="0 0 24 24"><path d="M3 12a9 9 0 0 1 9-9 9.75 9.75 0 0 1 6.74 2.74L21 8"/><path d="M21 3v5h-5"/><path d="M21 12a9 9 0 0 1-9 9 9.75 9.75 0 0 1-6.74-2.74L3 16"/><path d="M8 16H3v5"/></symbol>
+  <symbol id="alert" viewBox="0 0 24 24"><path d="m21.73 18-8-14a2 2 0 0 0-3.48 0l-8 14A2 2 0 0 0 4 21h16a2 2 0 0 0 1.73-3"/><path d="M12 9v4"/><path d="M12 17h.01"/></symbol>
+  <symbol id="cart" viewBox="0 0 24 24"><circle cx="8" cy="21" r="1"/><circle cx="19" cy="21" r="1"/><path d="M2.05 2.05h2l2.66 12.42a2 2 0 0 0 2 1.58h9.78a2 2 0 0 0 1.95-1.57l1.65-7.43H5.12"/></symbol>
+  <symbol id="camera" viewBox="0 0 24 24"><path d="M14.5 4h-5L7 7H4a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-3l-2.5-3z"/><circle cx="12" cy="13" r="3"/></symbol>
+  <symbol id="scissors" viewBox="0 0 24 24"><circle cx="6" cy="6" r="3"/><path d="M8.12 8.12 12 12"/><path d="M20 4 8.12 15.88"/><circle cx="6" cy="18" r="3"/><path d="M14.8 14.8 20 20"/></symbol>
+  <symbol id="target" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2"/></symbol>
+  <symbol id="check" viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></symbol>
+  <symbol id="rocket" viewBox="0 0 24 24"><path d="M4.5 16.5c-1.5 1.26-2 5-2 5s3.74-.5 5-2c.71-.84.7-2.13-.09-2.91a2.18 2.18 0 0 0-2.91-.09z"/><path d="m12 15-3-3a22 22 0 0 1 2-3.95A12.88 12.88 0 0 1 22 2c0 2.72-.78 7.5-6 11a22.35 22.35 0 0 1-4 2z"/><path d="M9 12H4s.55-3.03 2-4c1.62-1.08 5 0 5 0"/><path d="M12 15v5s3.03-.55 4-2c1.08-1.62 0-5 0-5"/></symbol>
+  <symbol id="clap" viewBox="0 0 24 24"><path d="M20.2 6 3 11l-.9-2.4c-.3-1.1.3-2.2 1.3-2.5l13.5-4c1.1-.3 2.2.3 2.5 1.3Z"/><path d="m6.2 5.3 3.1 3.9"/><path d="m12.4 3.4 3.1 4"/><path d="M3 11h18v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2Z"/></symbol>
+  <symbol id="mega" viewBox="0 0 24 24"><path d="m3 11 18-5v12L3 14v-3z"/><path d="M11.6 16.8a3 3 0 1 1-5.8-1.6"/></symbol>
+  <symbol id="eyeoff" viewBox="0 0 24 24"><path d="M9.88 9.88a3 3 0 1 0 4.24 4.24"/><path d="M10.73 5.08A10.43 10.43 0 0 1 12 5c7 0 10 7 10 7a13.16 13.16 0 0 1-1.67 2.68"/><path d="M6.61 6.61A13.526 13.526 0 0 0 2 12s3 7 10 7a9.74 9.74 0 0 0 5.39-1.61"/><line x1="2" y1="2" x2="22" y2="22"/></symbol>
+  <symbol id="mountain" viewBox="0 0 24 24"><path d="m8 3 4 8 5-5 5 15H2L8 3z"/></symbol>
+  <symbol id="wand" viewBox="0 0 24 24"><path d="m21.64 3.64-1.28-1.28a1.21 1.21 0 0 0-1.72 0L2.36 18.64a1.21 1.21 0 0 0 0 1.72l1.28 1.28a1.2 1.2 0 0 0 1.72 0L21.64 5.36a1.2 1.2 0 0 0 0-1.72"/><path d="m14 7 3 3"/><path d="M5 6v4"/><path d="M19 14v4"/><path d="M10 2v2"/><path d="M7 8H3"/><path d="M21 16h-4"/><path d="M11 3H9"/></symbol>
+  <symbol id="gem" viewBox="0 0 24 24"><path d="M6 3h12l4 6-10 13L2 9Z"/><path d="M11 3 8 9l4 13 4-13-3-6"/><path d="M2 9h20"/></symbol>
+  <symbol id="bulb" viewBox="0 0 24 24"><path d="M15 14c.2-1 .7-1.7 1.5-2.5 1-.9 1.5-2.2 1.5-3.5A6 6 0 0 0 6 8c0 1 .2 2.2 1.5 3.5.7.7 1.3 1.5 1.5 2.5"/><path d="M9 18h6"/><path d="M10 22h4"/></symbol>
+  <symbol id="hourglass" viewBox="0 0 24 24"><path d="M5 22h14"/><path d="M5 2h14"/><path d="M17 22v-4.172a2 2 0 0 0-.586-1.414L12 12l-4.414 4.414A2 2 0 0 0 7 17.828V22"/><path d="M7 2v4.172a2 2 0 0 0 .586 1.414L12 12l4.414-4.414A2 2 0 0 0 17 6.172V2"/></symbol>
+  <symbol id="flag" viewBox="0 0 24 24"><path d="M4 15s1-1 4-1 5 2 8 2 4-1 4-1V3s-1 1-4 1-5-2-8-2-4 1-4 1z"/><line x1="4" y1="22" x2="4" y2="15"/></symbol>
+  <symbol id="bell" viewBox="0 0 24 24"><path d="M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9"/><path d="M10.3 21a1.94 1.94 0 0 0 3.4 0"/></symbol>
+  <symbol id="userplus" viewBox="0 0 24 24"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><line x1="19" y1="8" x2="19" y2="14"/><line x1="22" y1="11" x2="16" y2="11"/></symbol>
+  <symbol id="trend" viewBox="0 0 24 24"><polyline points="22 7 13.5 15.5 8.5 10.5 2 17"/><polyline points="16 7 22 7 22 13"/></symbol>
+  <symbol id="stairs" viewBox="0 0 24 24"><path d="M3 21h4v-4h4v-4h4V9h4V5"/><path d="M17 3l2 2-2 2"/></symbol>
+  <symbol id="x" viewBox="0 0 24 24"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></symbol>
+</svg>
+<div id="root" class="clip fmt-__FMT__" data-composition-id="main" data-start="0" data-duration="__DUR__" data-width="__W__" data-height="__H__">
+  <div id="luz" data-layout-ignore></div>
+  <div id="linhas" data-layout-ignore></div>
+  <div id="cenas"></div>
+  <div id="leg"></div>
+  <div id="vinheta" data-layout-ignore></div>
+</div>
+<script>
+  const DADOS = __DADOS__;
+  window.__timelines = window.__timelines || {};
+  const tl = gsap.timeline({ paused: true });
+  window.__timelines["main"] = tl;
+  const FIM = DADOS.duracao;
+  const F = (o) => Object.assign({ immediateRender: false, lazy: false }, o);
+  const W = DADOS.palavras; const T = (i) => W[i].ini;
+
+  // ---------- cenas com ícones 3D ----------
+  const cenas = document.getElementById("cenas");
+  DADOS.cenas.forEach((c, k) => {
+    const el = document.createElement("div"); el.className = "cena"; el.id = "c" + k;
+    const linha = document.createElement("div"); linha.className = "linha"; el.appendChild(linha);
+    c.icones.forEach((ic, j) => {
+      const d = document.createElement("div"); d.className = "i3d " + (c.icones.length > 1 ? "m" : "g") + (ic.cor ? " " + ic.cor : "");
+      d.id = `c${k}i${j}`;
+      d.innerHTML = `<div class="corpo"><svg viewBox="0 0 24 24"><use href="#${ic.ico}"/></svg>${ic.x ? '<div class="xis"><svg viewBox="0 0 24 24"><use href="#x"/></svg></div>' : ""}</div><div class="chao"></div>` + (ic.rot ? `<div class="rot">${ic.rot}</div>` : "");
+      linha.appendChild(d);
+    });
+    if (c.titulo) { const t = document.createElement("div"); t.className = "titulo"; t.innerHTML = c.titulo; el.appendChild(t); }
+    cenas.appendChild(el);
+  });
+
+  // ---------- legenda (blocos de 1–3 palavras) ----------
+  const leg = document.getElementById("leg");
+  DADOS.blocos.forEach((b) => {
+    const el = document.createElement("div"); el.className = "bloco"; el.id = b.id;
+    b.palavras.forEach((p) => { const s = document.createElement("span"); s.className = "p " + (p.chave ? "ch" : "ap"); s.textContent = p.t; s.dataset.ini = p.ini; el.appendChild(s); });
+    leg.appendChild(el);
+  });
+
+  function montar() {
+    // cenas
+    DADOS.cenas.forEach((c, k) => {
+      const ini = Math.max(0, T(c.de) - 0.2);
+      const fim = k + 1 < DADOS.cenas.length ? Math.max(ini + 0.5, T(DADOS.cenas[k + 1].de) - 0.2) : FIM;
+      tl.set("#c" + k, { visibility: "visible" }, ini);
+      tl.set("#c" + k, { visibility: "hidden" }, fim);
+      c.icones.forEach((ic, j) => {
+        const sel = `#c${k}i${j}`, t = Math.max(ini, T(ic.w) - 0.1);
+        tl.set(sel + " .corpo", { transformPerspective: 900, transformOrigin: "50% 60%" }, t);
+        tl.fromTo(sel, { opacity: 0, y: 70, filter: "blur(14px)" }, F({ opacity: 1, y: 0, filter: "blur(0px)", duration: 0.55, ease: "expo.out" }), t);
+        tl.fromTo(sel + " .corpo", { rotationY: -70, rotationX: 18, scale: 0.55 }, F({ rotationY: 0, rotationX: 0, scale: 1, duration: 0.9, ease: "back.out(1.5)" }), t);
+        // flutuar (vida) até sair, com leve giro 3D
+        tl.fromTo(sel + " .corpo", { y: 0, rotationY: 0 }, F({ y: -14, rotationY: 10, duration: Math.max(0.6, fim - t - 1.1), ease: "sine.inOut" }), t + 0.9);
+        if (ic.x) tl.fromTo(sel + " .xis", { opacity: 0, scale: 1.6 }, F({ opacity: 1, scale: 1, duration: 0.3, ease: "power4.out" }), T(ic.x) - 0.05);
+        if (ic.apaga) tl.fromTo(sel, { opacity: 1 }, F({ opacity: 0.3, filter: "grayscale(1)", duration: 0.4, ease: "power1.inOut" }), T(ic.apaga));
+      });
+      const tit = `#c${k} .titulo`;
+      if (c.titulo) tl.fromTo(tit, { opacity: 0, y: 30 }, F({ opacity: 1, y: 0, duration: 0.5, ease: "expo.out" }), Math.max(ini, T(c.de)) + 0.15);
+      if (k + 1 < DADOS.cenas.length) tl.fromTo("#c" + k + " .linha, " + tit, { opacity: 1, scale: 1, filter: "blur(0px)" },
+        F({ opacity: 0, scale: 0.94, filter: "blur(16px)", duration: 0.3, ease: "power3.in" }), fim - 0.3);
+    });
+    // legenda
+    DADOS.blocos.forEach((b, k) => {
+      const el = document.getElementById(b.id), ini = b.palavras[0].ini, ult = b.palavras[b.palavras.length - 1].fim;
+      const prox = k + 1 < DADOS.blocos.length ? DADOS.blocos[k + 1].palavras[0].ini : null;
+      const sai = prox === null ? Math.min(FIM, ult + 1.0) : (prox - ult > 1.2 ? ult + 0.6 : prox);
+      tl.set(el, { visibility: "visible" }, ini - 0.08); tl.set(el, { visibility: "hidden" }, Math.max(ini + 0.05, sai - 0.08));
+      tl.fromTo(el, { opacity: 0, y: 10 }, F({ opacity: 1, y: 0, duration: 0.15, ease: "power2.out" }), ini - 0.08);
+      el.querySelectorAll(".p").forEach((p) => {
+        const t = parseFloat(p.dataset.ini), ch = p.classList.contains("ch");
+        // a linha inteira aparece apagada (fica centrada) e cada palavra acende quando é dita
+        tl.fromTo(p, { opacity: 0.22, y: 6, scale: ch ? 1.12 : 1 },
+          F({ opacity: 1, y: 0, scale: 1, duration: ch ? 0.32 : 0.2, ease: ch ? "back.out(1.6)" : "expo.out" }), t);
+      });
+    });
+    tl.fromTo("#luz", { x: 0, y: 0 }, F({ x: 160, y: 60, duration: FIM, ease: "none" }), 0);
+    tl.set({}, {}, FIM);
+    tl.seek(0);
+  }
+  document.fonts.ready.then(montar);
+</script>
+</body>
+</html>

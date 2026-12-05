@@ -1,0 +1,19 @@
+{"chaves":[13,51,52,55,72,92,101,117,127,128,137,148,149,156,163,169,170,176,193,207],
+ "cenas":[
+  {"de":0,"icones":[{"ico":"compass","w":4}]},
+  {"de":17,"icones":[{"ico":"search","w":21,"rot":"Pesquisou"},{"ico":"play","w":29,"rot":"Assistiu"},{"ico":"refresh","w":41,"rot":"Não sai do lugar","cor":"cinza"}]},
+  {"de":45,"titulo":"O maior erro","icones":[{"ico":"alert","w":50,"cor":"alerta"}]},
+  {"de":53,"titulo":"Tudo ao mesmo tempo","icones":[{"ico":"cart","w":53},{"ico":"camera","w":54},{"ico":"scissors","w":55},{"ico":"target","w":56}]},
+  {"de":59,"icones":[{"ico":"cart","w":61,"rot":"Vender","apaga":70},{"ico":"camera","w":62,"rot":"Conteúdo","apaga":70},{"ico":"scissors","w":64,"rot":"Edição","apaga":70},{"ico":"target","w":66,"rot":"Estratégia","apaga":70}]},
+  {"de":75,"titulo":"Você não precisa saber tudo","icones":[{"ico":"check","w":82}]},
+  {"de":90,"icones":[{"ico":"target","w":92,"rot":"Uma habilidade"},{"ico":"rocket","w":97,"rot":"Prática"}]},
+  {"de":102,"icones":[{"ico":"clap","w":104,"rot":"Edição"},{"ico":"camera","w":107,"rot":"Conteúdo"},{"ico":"cart","w":110,"rot":"Vendas"},{"ico":"mega","w":112,"rot":"Marketing"}]},
+  {"de":114,"icones":[{"ico":"eyeoff","w":117,"rot":"0 visualizações","cor":"cinza"},{"ico":"cart","w":124,"rot":"0 vendas","cor":"cinza"}]},
+  {"de":129,"titulo":"É aqui que você continua","icones":[{"ico":"stairs","w":131}]},
+  {"de":138,"titulo":"Fórmula mágica?","icones":[{"ico":"wand","w":146,"cor":"cinza","x":148}]},
+  {"de":150,"icones":[{"ico":"gem","w":156,"rot":"Valor"},{"ico":"bulb","w":163,"rot":"Oportunidade"}]},
+  {"de":164,"titulo":"O momento certo?","icones":[{"ico":"hourglass","w":165,"cor":"cinza","x":169}]},
+  {"de":171,"titulo":"Comece com o que você tem","icones":[{"ico":"rocket","w":171}]},
+  {"de":183,"titulo":"Até onde você pode chegar?","icones":[{"ico":"mountain","w":185},{"ico":"flag","w":192}]},
+  {"de":194,"icones":[{"ico":"trend","w":203,"rot":"Renda pela internet"},{"ico":"userplus","w":206,"rot":"Me acompanha"}]}
+ ]}

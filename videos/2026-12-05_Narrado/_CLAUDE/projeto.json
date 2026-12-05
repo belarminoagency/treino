@@ -24,12 +24,12 @@
  "etapas": {
   "iniciar": "concluido",
   "preparar": "concluido",
-  "cortes": "aguardando_aprovacao",
-  "legendas": "pendente",
-  "motion_mapa": "pendente",
-  "motion_render": "pendente",
+  "cortes": "concluido",
+  "legendas": "concluido",
+  "motion_mapa": "concluido",
+  "motion_render": "em_andamento",
   "camera": "nao_precisa",
-  "sfx": "pendente",
+  "sfx": "concluido",
   "final": "pendente"
  },
  "pendencias": [],
@@ -136,5 +136,17 @@
    "texto": "1ª tentativa de 'E lembre-se…' cortada (pedido da pessoa)",
    "id": "m001"
   }
- ]
+ ],
+ "ferramentas": {
+  "hyperframes": "0.9.46"
+ },
+ "legendas": {
+  "versao": 1,
+  "arquivo": "_CLAUDE/legendas/blocos.json",
+  "obs": "dentro da composição (narrado)"
+ },
+ "motions": {
+  "cenas": "_CLAUDE/cenas.json",
+  "obs": "ícones 3D (CSS, sem custo) + legenda; plano feito direto a pedido da pessoa"
+ }
 }
