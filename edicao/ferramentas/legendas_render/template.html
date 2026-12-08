@@ -40,6 +40,7 @@
   // monta o DOM: cada bloco em até 3 linhas (antes da palavra-chave / chave / depois)
   DADOS.blocos.forEach((b) => {
     const el = document.createElement("div"); el.className = "bloco"; el.id = b.id; root.appendChild(el);
+    if (b.y) el.style.top = b.y + "px";
     const linhas = []; let cur = null;
     b.palavras.forEach((p, i) => {
       const chave = i === b.destaque;

@@ -1,0 +1,1015 @@
+{
+ "duracao": 35.666,
+ "blocos": [
+  {
+   "id": "lg01",
+   "palavras": [
+    {
+     "w": "Você",
+     "t": "Você",
+     "ini": 0.183,
+     "fim": 0.743
+    },
+    {
+     "w": "sabia",
+     "t": "sabia",
+     "ini": 0.743,
+     "fim": 1.043
+    }
+   ]
+  },
+  {
+   "id": "lg02",
+   "palavras": [
+    {
+     "w": "que",
+     "t": "que",
+     "ini": 1.043,
+     "fim": 1.183
+    },
+    {
+     "w": "a",
+     "t": "a",
+     "ini": 1.183,
+     "fim": 1.263
+    },
+    {
+     "w": "nova",
+     "t": "nova",
+     "ini": 1.263,
+     "fim": 1.443
+    }
+   ]
+  },
+  {
+   "id": "lg03",
+   "palavras": [
+    {
+     "w": "IA",
+     "t": "IA",
+     "ini": 1.443,
+     "fim": 1.663
+    },
+    {
+     "w": "da",
+     "t": "da",
+     "ini": 1.663,
+     "fim": 1.763
+    },
+    {
+     "w": "Meta",
+     "t": "Meta",
+     "ini": 1.763,
+     "fim": 2.163
+    }
+   ]
+  },
+  {
+   "id": "lg04",
+   "palavras": [
+    {
+     "w": "encontra",
+     "t": "encontra",
+     "ini": 2.163,
+     "fim": 2.583
+    },
+    {
+     "w": "clientes",
+     "t": "clientes",
+     "ini": 2.583,
+     "fim": 3.263
+    }
+   ],
+   "destaque": 1
+  },
+  {
+   "id": "lg05",
+   "palavras": [
+    {
+     "w": "e",
+     "t": "e",
+     "ini": 3.263,
+     "fim": 3.443
+    },
+    {
+     "w": "manda",
+     "t": "manda",
+     "ini": 3.443,
+     "fim": 3.683
+    },
+    {
+     "w": "mensagem",
+     "t": "mensagem",
+     "ini": 3.683,
+     "fim": 4.063
+    }
+   ]
+  },
+  {
+   "id": "lg06",
+   "palavras": [
+    {
+     "w": "pra",
+     "t": "pra",
+     "ini": 4.063,
+     "fim": 4.223
+    },
+    {
+     "w": "eles",
+     "t": "eles",
+     "ini": 4.223,
+     "fim": 4.443
+    }
+   ]
+  },
+  {
+   "id": "lg07",
+   "palavras": [
+    {
+     "w": "por",
+     "t": "por",
+     "ini": 4.443,
+     "fim": 4.763
+    },
+    {
+     "w": "você?",
+     "t": "você?",
+     "ini": 4.763,
+     "fim": 5.083
+    }
+   ]
+  },
+  {
+   "id": "lg08",
+   "palavras": [
+    {
+     "w": "O",
+     "t": "O",
+     "ini": 5.687,
+     "fim": 6.107
+    },
+    {
+     "w": "nome",
+     "t": "nome",
+     "ini": 6.107,
+     "fim": 6.307
+    },
+    {
+     "w": "dela",
+     "t": "dela",
+     "ini": 6.307,
+     "fim": 6.467
+    }
+   ]
+  },
+  {
+   "id": "lg09",
+   "palavras": [
+    {
+     "w": "é",
+     "t": "é",
+     "ini": 6.467,
+     "fim": 6.587
+    },
+    {
+     "w": "Muse",
+     "t": "Muse",
+     "ini": 6.587,
+     "fim": 6.907
+    }
+   ],
+   "destaque": 1
+  },
+  {
+   "id": "lg10",
+   "palavras": [
+    {
+     "w": "e",
+     "t": "e",
+     "ini": 6.907,
+     "fim": 6.967
+    },
+    {
+     "w": "ela",
+     "t": "ela",
+     "ini": 6.967,
+     "fim": 7.067
+    },
+    {
+     "w": "já",
+     "t": "já",
+     "ini": 7.067,
+     "fim": 7.167
+    }
+   ]
+  },
+  {
+   "id": "lg11",
+   "palavras": [
+    {
+     "w": "tá",
+     "t": "tá",
+     "ini": 7.167,
+     "fim": 7.307
+    },
+    {
+     "w": "dentro",
+     "t": "dentro",
+     "ini": 7.307,
+     "fim": 7.527
+    }
+   ]
+  },
+  {
+   "id": "lg12",
+   "palavras": [
+    {
+     "w": "do",
+     "t": "do",
+     "ini": 7.527,
+     "fim": 7.667
+    },
+    {
+     "w": "seu",
+     "t": "seu",
+     "ini": 7.667,
+     "fim": 7.767
+    },
+    {
+     "w": "Instagram,",
+     "t": "Instagram",
+     "ini": 7.767,
+     "fim": 8.127
+    }
+   ],
+   "destaque": 2
+  },
+  {
+   "id": "lg13",
+   "palavras": [
+    {
+     "w": "por",
+     "t": "por",
+     "ini": 8.307,
+     "fim": 8.387
+    },
+    {
+     "w": "incrível",
+     "t": "incrível",
+     "ini": 8.387,
+     "fim": 8.647
+    }
+   ]
+  },
+  {
+   "id": "lg14",
+   "palavras": [
+    {
+     "w": "que",
+     "t": "que",
+     "ini": 8.647,
+     "fim": 8.767
+    },
+    {
+     "w": "pareça.",
+     "t": "pareça",
+     "ini": 8.767,
+     "fim": 9.227
+    }
+   ]
+  },
+  {
+   "id": "lg15",
+   "palavras": [
+    {
+     "w": "E",
+     "t": "E",
+     "ini": 9.667,
+     "fim": 9.807
+    },
+    {
+     "w": "ela",
+     "t": "ela",
+     "ini": 9.807,
+     "fim": 9.887
+    },
+    {
+     "w": "não",
+     "t": "não",
+     "ini": 9.887,
+     "fim": 10.007
+    }
+   ]
+  },
+  {
+   "id": "lg16",
+   "palavras": [
+    {
+     "w": "só",
+     "t": "só",
+     "ini": 10.007,
+     "fim": 10.187
+    },
+    {
+     "w": "conversa,",
+     "t": "conversa",
+     "ini": 10.187,
+     "fim": 10.607
+    }
+   ]
+  },
+  {
+   "id": "lg17",
+   "palavras": [
+    {
+     "w": "ela",
+     "t": "ela",
+     "ini": 10.647,
+     "fim": 10.707
+    },
+    {
+     "w": "também",
+     "t": "também",
+     "ini": 10.707,
+     "fim": 10.927
+    },
+    {
+     "w": "faz",
+     "t": "faz",
+     "ini": 10.927,
+     "fim": 11.207
+    }
+   ]
+  },
+  {
+   "id": "lg18",
+   "palavras": [
+    {
+     "w": "tarefas",
+     "t": "tarefas",
+     "ini": 11.207,
+     "fim": 11.767
+    },
+    {
+     "w": "por",
+     "t": "por",
+     "ini": 11.767,
+     "fim": 11.967
+    },
+    {
+     "w": "você.",
+     "t": "você",
+     "ini": 11.967,
+     "fim": 12.267
+    }
+   ],
+   "destaque": 0
+  },
+  {
+   "id": "lg19",
+   "palavras": [
+    {
+     "w": "Quer",
+     "t": "Quer",
+     "ini": 12.85,
+     "fim": 13.33
+    },
+    {
+     "w": "ver?",
+     "t": "ver?",
+     "ini": 13.33,
+     "fim": 13.49
+    }
+   ],
+   "y": 870
+  },
+  {
+   "id": "lg20",
+   "palavras": [
+    {
+     "w": "Vou",
+     "t": "Vou",
+     "ini": 13.65,
+     "fim": 13.83
+    },
+    {
+     "w": "te",
+     "t": "te",
+     "ini": 13.83,
+     "fim": 13.91
+    },
+    {
+     "w": "mostrar",
+     "t": "mostrar",
+     "ini": 13.91,
+     "fim": 14.19
+    }
+   ],
+   "y": 870
+  },
+  {
+   "id": "lg21",
+   "palavras": [
+    {
+     "w": "isso",
+     "t": "isso",
+     "ini": 14.19,
+     "fim": 14.29
+    },
+    {
+     "w": "aqui",
+     "t": "aqui",
+     "ini": 14.29,
+     "fim": 14.41
+    }
+   ],
+   "y": 870
+  },
+  {
+   "id": "lg22",
+   "palavras": [
+    {
+     "w": "na",
+     "t": "na",
+     "ini": 14.41,
+     "fim": 14.47
+    },
+    {
+     "w": "prática.",
+     "t": "prática",
+     "ini": 14.47,
+     "fim": 14.93
+    }
+   ],
+   "destaque": 1,
+   "y": 870
+  },
+  {
+   "id": "lg23",
+   "palavras": [
+    {
+     "w": "Muse,",
+     "t": "Muse",
+     "ini": 15.437,
+     "fim": 15.757
+    }
+   ],
+   "y": 870
+  },
+  {
+   "id": "lg24",
+   "palavras": [
+    {
+     "w": "acha",
+     "t": "acha",
+     "ini": 16.157,
+     "fim": 16.397
+    },
+    {
+     "w": "empresas",
+     "t": "empresas",
+     "ini": 16.397,
+     "fim": 16.817
+    }
+   ],
+   "y": 870
+  },
+  {
+   "id": "lg25",
+   "palavras": [
+    {
+     "w": "de",
+     "t": "de",
+     "ini": 16.817,
+     "fim": 16.977
+    },
+    {
+     "w": "Petrópolis",
+     "t": "Petrópolis",
+     "ini": 16.977,
+     "fim": 17.577
+    }
+   ],
+   "destaque": 1,
+   "y": 870
+  },
+  {
+   "id": "lg26",
+   "palavras": [
+    {
+     "w": "que",
+     "t": "que",
+     "ini": 17.577,
+     "fim": 17.677
+    },
+    {
+     "w": "precisam",
+     "t": "precisam",
+     "ini": 17.677,
+     "fim": 18.297
+    }
+   ],
+   "y": 870
+  },
+  {
+   "id": "lg27",
+   "palavras": [
+    {
+     "w": "do",
+     "t": "do",
+     "ini": 18.297,
+     "fim": 18.397
+    },
+    {
+     "w": "meu",
+     "t": "meu",
+     "ini": 18.397,
+     "fim": 18.557
+    },
+    {
+     "w": "serviço.",
+     "t": "serviço",
+     "ini": 18.557,
+     "fim": 19.057
+    }
+   ],
+   "y": 870
+  },
+  {
+   "id": "lg28",
+   "palavras": [
+    {
+     "w": "E",
+     "t": "E",
+     "ini": 19.65,
+     "fim": 20.09
+    },
+    {
+     "w": "o",
+     "t": "o",
+     "ini": 20.09,
+     "fim": 20.17
+    },
+    {
+     "w": "melhor",
+     "t": "melhor",
+     "ini": 20.17,
+     "fim": 20.47
+    }
+   ],
+   "y": 870
+  },
+  {
+   "id": "lg29",
+   "palavras": [
+    {
+     "w": "é",
+     "t": "é",
+     "ini": 20.47,
+     "fim": 20.65
+    },
+    {
+     "w": "que",
+     "t": "que",
+     "ini": 20.65,
+     "fim": 20.69
+    },
+    {
+     "w": "ele",
+     "t": "ele",
+     "ini": 20.69,
+     "fim": 20.83
+    }
+   ],
+   "y": 870
+  },
+  {
+   "id": "lg30",
+   "palavras": [
+    {
+     "w": "ainda",
+     "t": "ainda",
+     "ini": 20.83,
+     "fim": 21.01
+    },
+    {
+     "w": "escreve",
+     "t": "escreve",
+     "ini": 21.01,
+     "fim": 21.41
+    }
+   ],
+   "destaque": 1,
+   "y": 870
+  },
+  {
+   "id": "lg31",
+   "palavras": [
+    {
+     "w": "a",
+     "t": "a",
+     "ini": 21.41,
+     "fim": 21.51
+    },
+    {
+     "w": "mensagem",
+     "t": "mensagem",
+     "ini": 21.51,
+     "fim": 21.87
+    }
+   ],
+   "y": 870
+  },
+  {
+   "id": "lg32",
+   "palavras": [
+    {
+     "w": "pra",
+     "t": "pra",
+     "ini": 21.87,
+     "fim": 22.03
+    },
+    {
+     "w": "eu",
+     "t": "eu",
+     "ini": 22.03,
+     "fim": 22.15
+    },
+    {
+     "w": "mandar",
+     "t": "mandar",
+     "ini": 22.15,
+     "fim": 22.31
+    }
+   ],
+   "y": 870
+  },
+  {
+   "id": "lg33",
+   "palavras": [
+    {
+     "w": "pra",
+     "t": "pra",
+     "ini": 22.31,
+     "fim": 22.51
+    },
+    {
+     "w": "cada",
+     "t": "cada",
+     "ini": 22.51,
+     "fim": 22.83
+    }
+   ],
+   "y": 870
+  },
+  {
+   "id": "lg34",
+   "palavras": [
+    {
+     "w": "uma.",
+     "t": "uma",
+     "ini": 22.83,
+     "fim": 23.17
+    }
+   ],
+   "y": 870
+  },
+  {
+   "id": "lg35",
+   "palavras": [
+    {
+     "w": "E",
+     "t": "E",
+     "ini": 23.663,
+     "fim": 24.063
+    },
+    {
+     "w": "o",
+     "t": "o",
+     "ini": 24.063,
+     "fim": 24.183
+    },
+    {
+     "w": "que",
+     "t": "que",
+     "ini": 24.183,
+     "fim": 24.263
+    },
+    {
+     "w": "eu",
+     "t": "eu",
+     "ini": 24.263,
+     "fim": 24.303
+    }
+   ],
+   "y": 870
+  },
+  {
+   "id": "lg36",
+   "palavras": [
+    {
+     "w": "levava",
+     "t": "levava",
+     "ini": 24.303,
+     "fim": 24.623
+    },
+    {
+     "w": "uma",
+     "t": "uma",
+     "ini": 24.623,
+     "fim": 24.803
+    },
+    {
+     "w": "tarde",
+     "t": "tarde",
+     "ini": 24.803,
+     "fim": 25.063
+    }
+   ],
+   "y": 870
+  },
+  {
+   "id": "lg37",
+   "palavras": [
+    {
+     "w": "inteira",
+     "t": "inteira",
+     "ini": 25.063,
+     "fim": 25.443
+    },
+    {
+     "w": "pra",
+     "t": "pra",
+     "ini": 25.443,
+     "fim": 25.603
+    },
+    {
+     "w": "fazer",
+     "t": "fazer",
+     "ini": 25.603,
+     "fim": 26.003
+    }
+   ],
+   "y": 870
+  },
+  {
+   "id": "lg38",
+   "palavras": [
+    {
+     "w": "hoje",
+     "t": "hoje",
+     "ini": 26.003,
+     "fim": 26.403
+    },
+    {
+     "w": "não",
+     "t": "não",
+     "ini": 26.403,
+     "fim": 26.583
+    },
+    {
+     "w": "leva",
+     "t": "leva",
+     "ini": 26.583,
+     "fim": 26.843
+    }
+   ],
+   "y": 870
+  },
+  {
+   "id": "lg39",
+   "palavras": [
+    {
+     "w": "nem",
+     "t": "nem",
+     "ini": 26.843,
+     "fim": 27.043
+    },
+    {
+     "w": "um",
+     "t": "um",
+     "ini": 27.043,
+     "fim": 27.163
+    },
+    {
+     "w": "minuto.",
+     "t": "minuto",
+     "ini": 27.163,
+     "fim": 27.583
+    }
+   ],
+   "destaque": 2,
+   "y": 870
+  },
+  {
+   "id": "lg40",
+   "palavras": [
+    {
+     "w": "Porém,",
+     "t": "Porém",
+     "ini": 28.056,
+     "fim": 28.756
+    }
+   ]
+  },
+  {
+   "id": "lg41",
+   "palavras": [
+    {
+     "w": "o",
+     "t": "o",
+     "ini": 28.916,
+     "fim": 29.116
+    },
+    {
+     "w": "segredo",
+     "t": "segredo",
+     "ini": 29.116,
+     "fim": 29.576
+    },
+    {
+     "w": "não",
+     "t": "não",
+     "ini": 29.576,
+     "fim": 29.756
+    }
+   ]
+  },
+  {
+   "id": "lg42",
+   "palavras": [
+    {
+     "w": "é",
+     "t": "é",
+     "ini": 29.756,
+     "fim": 30.096
+    },
+    {
+     "w": "a",
+     "t": "a",
+     "ini": 30.096,
+     "fim": 30.256
+    },
+    {
+     "w": "IA,",
+     "t": "IA",
+     "ini": 30.256,
+     "fim": 30.517
+    }
+   ],
+   "destaque": 2
+  },
+  {
+   "id": "lg43",
+   "palavras": [
+    {
+     "w": "o",
+     "t": "o",
+     "ini": 30.97,
+     "fim": 31.11
+    },
+    {
+     "w": "segredo",
+     "t": "segredo",
+     "ini": 31.11,
+     "fim": 31.55
+    },
+    {
+     "w": "é",
+     "t": "é",
+     "ini": 31.55,
+     "fim": 31.61
+    }
+   ]
+  },
+  {
+   "id": "lg44",
+   "palavras": [
+    {
+     "w": "como",
+     "t": "como",
+     "ini": 31.61,
+     "fim": 31.91
+    },
+    {
+     "w": "pedir",
+     "t": "pedir",
+     "ini": 31.91,
+     "fim": 32.21
+    }
+   ],
+   "destaque": 1,
+   "enfase": true
+  },
+  {
+   "id": "lg45",
+   "palavras": [
+    {
+     "w": "para",
+     "t": "para",
+     "ini": 32.21,
+     "fim": 32.39
+    },
+    {
+     "w": "ela.",
+     "t": "ela",
+     "ini": 32.39,
+     "fim": 32.59
+    }
+   ]
+  },
+  {
+   "id": "lg46",
+   "palavras": [
+    {
+     "w": "Se",
+     "t": "Se",
+     "ini": 33.003,
+     "fim": 33.263
+    },
+    {
+     "w": "você",
+     "t": "você",
+     "ini": 33.263,
+     "fim": 33.463
+    },
+    {
+     "w": "quer",
+     "t": "quer",
+     "ini": 33.463,
+     "fim": 33.603
+    }
+   ]
+  },
+  {
+   "id": "lg47",
+   "palavras": [
+    {
+     "w": "aprender,",
+     "t": "aprender",
+     "ini": 33.603,
+     "fim": 33.903
+    }
+   ]
+  },
+  {
+   "id": "lg48",
+   "palavras": [
+    {
+     "w": "chama",
+     "t": "chama",
+     "ini": 34.043,
+     "fim": 34.183
+    },
+    {
+     "w": "no",
+     "t": "no",
+     "ini": 34.183,
+     "fim": 34.323
+    },
+    {
+     "w": "direct",
+     "t": "direct",
+     "ini": 34.323,
+     "fim": 34.663
+    }
+   ],
+   "destaque": 2
+  },
+  {
+   "id": "lg49",
+   "palavras": [
+    {
+     "w": "que",
+     "t": "que",
+     "ini": 34.663,
+     "fim": 34.943
+    },
+    {
+     "w": "eu",
+     "t": "eu",
+     "ini": 34.943,
+     "fim": 35.043
+    },
+    {
+     "w": "te",
+     "t": "te",
+     "ini": 35.043,
+     "fim": 35.143
+    }
+   ]
+  },
+  {
+   "id": "lg50",
+   "palavras": [
+    {
+     "w": "ensino.",
+     "t": "ensino",
+     "ini": 35.143,
+     "fim": 35.443
+    }
+   ],
+   "destaque": 0
+  }
+ ]
+}

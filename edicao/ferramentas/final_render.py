@@ -92,7 +92,7 @@ def main():
     esconde = [(round(i["ini"]*fps), round(i["fim"]*fps)) for i in d["motions"]["itens"]
                if i["formato"] == "tela cheia" or str(i.get("legenda", "")).startswith("some")]
     tmp = tempfile.mkdtemp()
-    wav, log = audio(pasta, d, json.loads(Path(a.sfx).read_text(encoding="utf-8")), a.segura, tmp)
+    wav, log = audio(pasta, d, json.loads(Path(a.sfx).read_text(encoding="utf-8")) if a.sfx else {"itens": []}, a.segura, tmp)
     vers = d.get("final", {}).get("versao", 0) + 1
     out = Path(a.saida) if a.saida else pasta / "Renders" / f"{d['projeto']}_final_v{vers:02d}.mp4"
     if a.so_audio:
@@ -127,7 +127,8 @@ def main():
     f = 0; ultimo = None
     for s in d["cortes"]["segmentos"]:
         trab = next(i for i in d["midia"]["itens"] if i["arquivo"] == s["arquivo"])
-        sh = int(round(trab.get("altura", 1920) * 1080 / trab.get("largura", 1080) / 2) * 2)
+        wh = subprocess.run(["ffprobe", "-v", "error", "-select_streams", "v", "-show_entries", "stream=width,height", "-of", "csv=p=0", str(pasta/trab["trabalho"])], capture_output=True, text=True).stdout.strip().split(",")
+        sh = int(round(int(wh[1]) * 1080 / int(wh[0]) / 2) * 2)
         cmd = ["ffmpeg", "-v", "error", "-i", str(pasta/trab["trabalho"]), "-vf",
                f"trim=start_frame={s['frame_ini']}:end_frame={s['frame_fim']},setpts=PTS-STARTPTS,scale=1080:{sh}:flags=lanczos",
                "-f", "rawvideo", "-pix_fmt", "rgb24", "-"]

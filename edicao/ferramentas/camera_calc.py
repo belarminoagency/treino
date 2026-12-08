@@ -53,6 +53,11 @@ def main(pasta, mov):
         tx = ty = 0.0
         for mv in m["movimentos"]:
             t0, dur = mv["t"], mv.get("dur", 0.3)
+            if mv["tipo"] == "enquadra":
+                if t0 - dur <= t <= mv["ate"] + dur:
+                    e = min(ease("power2.inOut", (t - (t0 - dur)) / dur), ease("power2.inOut", (mv["ate"] + dur - t) / dur))
+                    tx += mv.get("dx", 0) * e; ty += mv.get("dy", 0) * e
+                continue
             if t < t0: continue
             # movimentos valem até o fim do segmento em que começam (salvo "ate")
             fim_mv = mv.get("ate") or next(c[2] for c in cortes if c[1] <= t0 < c[2])
@@ -68,7 +73,7 @@ def main(pasta, mov):
         # limite da borda: o quadro-fonte é 1080x2400 (sobra 240 px em cima e embaixo)
         ax, ay = m.get("ancora", [540, 800])
         maxx = (s - 1) * 1080 / 2 + 0.0
-        if abs(tx) > maxx + (s - 1) * 0 and s >= 1:
+        if abs(tx) > maxx and s >= 1 and not m.get("livre_x"):
             lim = (s - 1) * 1080 / 2
             if abs(tx) > lim + 0.5:
                 avisos.append(f"{t:.2f}s: deslocamento x {tx:.0f} > margem {lim:.0f} (limitado)")

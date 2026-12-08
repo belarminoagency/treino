@@ -1,0 +1,96 @@
+{
+ "folga_ini": 0.18,
+ "folga_fim": 0.2,
+ "max_extensao": 0.12,
+ "obs": "gancho (bruto02) primeiro; pausas cortadas com respiro natural",
+ "segmentos": [
+  {
+   "arquivo": "bruto02.mp4",
+   "de": "Você",
+   "ate": "você?",
+   "de_i": 0,
+   "ate_i": 16,
+   "obs": "gancho"
+  },
+  {
+   "arquivo": "bruto01.mp4",
+   "de": "O",
+   "ate": "pareça.",
+   "de_i": 0,
+   "ate_i": 16,
+   "obs": ""
+  },
+  {
+   "arquivo": "bruto01.mp4",
+   "de": "E",
+   "ate": "você.",
+   "de_i": 17,
+   "ate_i": 27,
+   "obs": ""
+  },
+  {
+   "arquivo": "bruto03.mp4",
+   "de": "Quer",
+   "ate": "prática.",
+   "de_i": 0,
+   "ate_i": 8,
+   "obs": ""
+  },
+  {
+   "arquivo": "bruto03.mp4",
+   "de": "Muse,",
+   "ate": "serviço.",
+   "de_i": 9,
+   "ate_i": 18,
+   "obs": "comando para a Muse"
+  },
+  {
+   "arquivo": "bruto04.mp4",
+   "de": "E",
+   "ate": "uma.",
+   "de_i": 0,
+   "ate_i": 15,
+   "obs": ""
+  },
+  {
+   "arquivo": "bruto04.mp4",
+   "de": "E",
+   "ate": "minuto.",
+   "de_i": 16,
+   "ate_i": 31,
+   "obs": ""
+  },
+  {
+   "arquivo": "bruto05.mp4",
+   "de": "Porém,",
+   "ate": "IA,",
+   "de_i": 0,
+   "ate_i": 6,
+   "obs": ""
+  },
+  {
+   "arquivo": "bruto05.mp4",
+   "de": "o",
+   "ate": "ela.",
+   "de_i": 7,
+   "ate_i": 13,
+   "obs": ""
+  },
+  {
+   "arquivo": "bruto05.mp4",
+   "de": "Se",
+   "ate": "ensino.",
+   "de_i": 14,
+   "ate_i": 24,
+   "obs": "chamada"
+  }
+ ],
+ "marcadores": [
+  {
+   "arquivo": "bruto02.mp4",
+   "tempo": 1.55,
+   "tipo": "sugestao",
+   "texto": "Gancho movido para o começo (foi gravado no 2º vídeo)."
+  }
+ ]
+}

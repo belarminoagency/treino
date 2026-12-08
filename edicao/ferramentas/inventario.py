@@ -35,8 +35,10 @@ def main(pasta):
     # taxa alvo: a padrão mais próxima da média
     media = sum(taxas) / len(taxas)
     alvo = min([24, 25, 30, 60], key=lambda x: abs(x - media))
-    vf = f"fps={alvo}" + (",hflip" if d.get("espelhar") else "")
     for it in itens:
+        b = next(x for x in d["brutos"] if x["arquivo"] == it["arquivo"])
+        esp = b.get("espelhar", d.get("espelhar"))  # por arquivo: gravação de tela não espelha
+        vf = f"fps={alvo},scale='if(gt(iw,1080),1080,iw)':-2" + (",hflip" if esp else "")
         src = pasta / "Brutos" / it["arquivo"]; stem = Path(it["arquivo"]).stem
         trab = out / f"{stem}_trab.mp4"
         subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", str(src), "-vf", vf, "-fps_mode", "cfr",

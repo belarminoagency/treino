@@ -1,0 +1,195 @@
+<!doctype html>
+<html lang="pt-BR" data-resolution="portrait">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=1080, height=1920" />
+<script src="vendor/gsap.min.js"></script>
+<style>
+  /* Vídeo 02 (Muse, IA da Meta): sobreposições na frente da câmera — cartões no alto (parede) e tela do celular dividindo a tela */
+  @font-face { font-family: "InterApoio"; src: url("fonts/Inter-SemiBold.otf"); font-weight: 600; }
+  @font-face { font-family: "InterChave"; src: url("fonts/InterDisplay-Black.otf"); font-weight: 900; }
+  :root { --azul:#2F5BFF; --azulc:#6E8BFF; --verm:#FF4D3D; --verde:#22C55E; --card:rgba(14,15,22,.92); --linha:rgba(255,255,255,.14); --cinza:rgba(255,255,255,.6); }
+  * { margin:0; padding:0; box-sizing:border-box; }
+  .e { opacity:0; }
+  html, body { width:1080px; height:1920px; overflow:hidden; background:transparent; }
+  #root { position:relative; width:1080px; height:1920px; overflow:hidden; font-family:"InterApoio"; color:#fff; }
+  svg.ic { width:1em; height:1em; fill:none; stroke:currentColor; stroke-width:2.2; stroke-linecap:round; stroke-linejoin:round; flex:none; }
+  .chave { font-family:"InterChave"; font-weight:900; letter-spacing:-0.02em; }
+  .cena { position:absolute; inset:0; visibility:hidden; }
+  .card { background:var(--card); border:2px solid var(--linha); border-radius:30px; box-shadow:0 24px 60px rgba(0,0,0,.55); }
+  .topo { position:absolute; left:0; right:0; top:120px; display:flex; justify-content:center; align-items:flex-start; gap:22px; }
+
+  /* gancho */
+  .chip { display:flex; align-items:center; gap:14px; padding:18px 28px; font-size:36px; }
+  .chip .ico { width:62px; height:62px; border-radius:18px; display:flex; align-items:center; justify-content:center; font-size:36px;
+               background:linear-gradient(145deg, #4B6BFF, #1A36B8); box-shadow:inset 0 4px 8px rgba(255,255,255,.35), 0 10px 20px rgba(0,0,0,.4); }
+  .lista { padding:22px 26px; display:flex; flex-direction:column; gap:12px; width:560px; }
+  .lista h4 { font-family:"InterChave"; font-size:32px; display:flex; justify-content:space-between; align-items:center; }
+  .lista h4 span { color:var(--verde); font-size:26px; }
+  .emp { display:flex; align-items:center; gap:14px; font-size:26px; }
+  .emp .av { width:52px; height:52px; border-radius:50%; flex:none; }
+  .bolhaEnv { position:absolute; left:50%; top:300px; margin-left:-60px; padding:18px 26px; border-radius:30px 30px 8px 30px; background:var(--azul); font-family:"InterChave"; font-size:30px; display:flex; gap:12px; align-items:center; white-space:nowrap; box-shadow:0 18px 40px rgba(47,91,255,.5); }
+  /* apresentação da Muse */
+  .appMuse { display:flex; flex-direction:column; align-items:center; gap:14px; padding:26px 34px; }
+  .museIco { width:150px; height:150px; border-radius:40px; background:radial-gradient(120% 120% at 25% 20%, #C9A5FF 0%, #7A4DFF 35%, #2F5BFF 70%, #1A1F7A 100%);
+             box-shadow:inset 0 6px 12px rgba(255,255,255,.45), inset 0 -12px 20px rgba(10,10,60,.5), 0 20px 40px rgba(0,0,0,.5), 0 0 60px rgba(122,77,255,.5);
+             display:flex; align-items:center; justify-content:center; font-family:"InterChave"; font-size:84px; }
+  .appMuse b { font-family:"InterChave"; font-size:44px; } .appMuse span { font-size:26px; color:var(--cinza); }
+  .igBadge { display:flex; align-items:center; gap:14px; padding:18px 24px; font-size:30px; align-self:center; }
+  .igBadge .q { width:62px; height:62px; border-radius:18px; background:radial-gradient(circle at 30% 107%, #fdf497 0%, #fd5949 45%, #d6249f 60%, #285AEB 90%); display:flex; align-items:center; justify-content:center; font-size:36px; }
+  .tarefas { padding:22px 28px; display:flex; flex-direction:column; gap:12px; font-size:28px; width:420px; }
+  .tarefas div { display:flex; gap:14px; align-items:center; }
+  .tarefas .ck { width:40px; height:40px; border-radius:12px; background:var(--azul); display:flex; align-items:center; justify-content:center; font-size:26px; }
+  .tarefas .ck svg { stroke-width:3.2; }
+  /* tela dividida */
+  #painel { position:absolute; left:40px; right:40px; top:990px; height:900px; border-radius:42px; overflow:hidden; background:#000;
+            border:3px solid rgba(110,139,255,.55); box-shadow:0 -20px 80px rgba(0,0,0,.65), 0 0 60px rgba(47,91,255,.35); }
+  #tela { position:absolute; left:0; width:1000px; top:0; }
+  #tela video { width:1000px; height:auto; display:block; }
+  #passo { position:absolute; left:22px; top:22px; display:flex; align-items:center; gap:12px; padding:12px 20px; border-radius:22px; background:rgba(10,11,16,.88);
+           border:2px solid var(--linha); font-family:"InterChave"; font-size:30px; z-index:3; }
+  #passo .n { width:44px; height:44px; border-radius:50%; background:var(--azul); display:flex; align-items:center; justify-content:center; font-size:26px; }
+  #antes { position:absolute; right:22px; top:22px; padding:12px 20px; border-radius:22px; background:rgba(10,11,16,.88); border:2px solid var(--linha); font-size:28px; z-index:3; white-space:nowrap; }
+  #antes s { color:var(--verm); } #antes b { color:var(--verde); font-family:"InterChave"; }
+  /* segredo */
+  .iaX { position:relative; display:flex; align-items:center; gap:16px; padding:20px 30px; font-size:40px; font-family:"InterChave"; }
+  .iaX .x { position:absolute; inset:-10px; border:6px solid var(--verm); border-radius:34px; opacity:0; }
+  .iaX .x::after { content:""; position:absolute; left:-4%; right:-4%; top:50%; height:7px; background:var(--verm); transform:rotate(-12deg); border-radius:4px; }
+  .prompt { width:900px; padding:26px 30px; display:flex; flex-direction:column; gap:14px; border-color:rgba(110,139,255,.7); box-shadow:0 24px 60px rgba(0,0,0,.55), 0 0 50px rgba(47,91,255,.4); }
+  .prompt small { font-size:24px; color:var(--cinza); display:flex; gap:10px; align-items:center; }
+  .prompt q { font-size:34px; line-height:1.25; quotes:"“" "”"; }
+  .prompt .ok { display:flex; gap:10px; align-items:center; font-family:"InterChave"; font-size:28px; color:var(--azulc); }
+  /* chamada */
+  .cta { display:flex; align-items:center; gap:20px; padding:22px 26px; }
+  .cta img { width:110px; height:110px; border-radius:50%; border:4px solid var(--azul); }
+  .cta b { display:block; font-family:"InterChave"; font-size:34px; }
+  .cta .btn { margin-top:12px; display:inline-flex; gap:12px; align-items:center; padding:14px 24px; border-radius:18px; background:var(--azul); font-family:"InterChave"; font-size:30px; }
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute">
+  <symbol id="spark" viewBox="0 0 24 24"><path d="M12 3l1.9 5.6L19.5 10l-5.6 1.9L12 17.5l-1.9-5.6L4.5 10l5.6-1.4z"/><path d="M19 15l.8 2.2L22 18l-2.2.8L19 21l-.8-2.2L16 18l2.2-.8z"/></symbol>
+  <symbol id="search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></symbol>
+  <symbol id="check" viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></symbol>
+  <symbol id="send" viewBox="0 0 24 24"><path d="m22 2-7 20-4-9-9-4Z"/><path d="M22 2 11 13"/></symbol>
+  <symbol id="camera" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".6"/></symbol>
+  <symbol id="msg" viewBox="0 0 24 24"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/></symbol>
+  <symbol id="phone" viewBox="0 0 24 24"><rect x="6" y="2" width="12" height="20" rx="3"/><path d="M11 18h2"/></symbol>
+</svg>
+<div id="root" class="clip" data-composition-id="main" data-start="0" data-duration="35.6500" data-width="1080" data-height="1920">
+
+  <!-- 1: gancho -->
+  <div class="cena" id="c1"><div class="topo">
+    <div class="chip card e" id="iaMeta"><div class="ico"><svg class="ic"><use href="#spark"/></svg></div><span class="chave">IA da Meta</span></div>
+  </div>
+    <div class="topo" style="top:110px"><div class="lista card e" id="lista1">
+      <h4>8 empresas encontradas <span><svg class="ic"><use href="#check"/></svg></span></h4>
+      <div class="emp"><div class="av" style="background:linear-gradient(135deg,#FF8A65,#D84315)"></div>Centro de estética</div>
+      <div class="emp"><div class="av" style="background:linear-gradient(135deg,#4DD0E1,#00838F)"></div>Academia do bairro</div>
+      <div class="emp"><div class="av" style="background:linear-gradient(135deg,#F06292,#AD1457)"></div>Doceria artesanal</div>
+    </div></div>
+    <div class="bolhaEnv e" id="env1"><svg class="ic"><use href="#send"/></svg>Mensagem enviada ✓✓</div>
+  </div>
+
+  <!-- 2: apresentação da Muse -->
+  <div class="cena" id="c2"><div class="topo">
+    <div class="appMuse card e" id="muse"><div class="museIco">M</div><b>Muse</b><span>a IA da Meta</span></div>
+    <div style="display:flex;flex-direction:column;gap:18px;margin-top:20px">
+      <div class="igBadge card e" id="ig"><div class="q"><svg class="ic"><use href="#camera"/></svg></div>dentro do <b class="chave">Instagram</b></div>
+      <div class="igBadge card e" id="conv"><div class="q" style="background:linear-gradient(145deg,#4B6BFF,#1A36B8)"><svg class="ic"><use href="#msg"/></svg></div>conversa e…</div>
+      <div class="tarefas card e" id="tar"><div><span class="ck"><svg class="ic"><use href="#check"/></svg></span>acha clientes</div><div><span class="ck"><svg class="ic"><use href="#check"/></svg></span>escreve mensagens</div><div><span class="ck"><svg class="ic"><use href="#check"/></svg></span>envia por você</div></div>
+    </div>
+  </div></div>
+
+  <!-- 3: tela dividida (na prática) -->
+  <div class="cena" id="c3">
+    <div id="painel">
+      <div id="tela"><video id="vid" class="clip" src="assets/tela_seq.mp4" data-start="12.700" data-duration="15.233" data-media-start="0" muted playsinline></video></div>
+      <div id="passo"><div class="n" id="passoN">1</div><span id="passoT">Abre a Muse</span></div>
+      <div id="antes" class="e">Antes: <s>1 tarde</s> → Agora: <b>1 minuto</b></div>
+    </div>
+  </div>
+
+  <!-- 4: o segredo -->
+  <div class="cena" id="c4"><div class="topo" style="flex-direction:column;align-items:center;gap:22px">
+    <div class="iaX card e" id="iaX"><svg class="ic" style="color:var(--azulc)"><use href="#spark"/></svg>O segredo não é a IA<div class="x" id="xIA"></div></div>
+    <div class="prompt card e" id="prompt"><small><svg class="ic"><use href="#msg"/></svg>Como você pede:</small>
+      <q>Muse, acha empresas de Petrópolis que precisam do meu serviço.</q>
+      <div class="ok"><svg class="ic"><use href="#check"/></svg>Pedido certo = resultado certo</div></div>
+  </div></div>
+
+  <!-- 5: chamada -->
+  <div class="cena" id="c5"><div class="topo">
+    <div class="cta card e" id="cta"><img src="assets/avatar.png" alt="" /><div><b>@eukaiquebelarmino</b><span style="font-size:26px;color:var(--cinza)">quer aprender? me chama</span><br>
+      <div class="btn" id="btnDM"><svg class="ic"><use href="#send"/></svg>Direct</div></div></div>
+  </div></div>
+</div>
+<script>
+  const DADOS = {"duracao": 35.65, "janelas": [12.7, 15.337, 19.55, 23.563, 27.933], "t": {"ia": 1.443, "clientes": 2.583, "mensagem": 3.683, "c1fim": 5.437, "muse": 6.587, "instagram": 7.767, "conversa": 10.187, "tarefas": 11.207, "tarde": 24.803, "segredo": 29.116, "ia2": 30.256, "pedir": 31.91, "chama": 34.043, "direct": 34.323}};
+  window.__timelines = window.__timelines || {};
+  const tl = gsap.timeline({ paused: true });
+  window.__timelines["main"] = tl;
+  const FIM = DADOS.duracao, J = DADOS.janelas, K = DADOS.t;
+  const F = (o) => Object.assign({ immediateRender: false, lazy: false }, o);
+  const mostra = (id, a, b) => { tl.set("#" + id, { visibility: "visible" }, a); tl.set("#" + id, { visibility: "hidden" }, b); };
+  const entra = (sel, t, de) => tl.fromTo(sel, Object.assign({ opacity: 0, y: -40, scale: 0.9, filter: "blur(12px)" }, de || {}),
+    F({ opacity: 1, x: 0, y: 0, scale: 1, filter: "blur(0px)", duration: 0.5, ease: "back.out(1.5)" }), t);
+  const sai = (sel, t) => tl.fromTo(sel, { opacity: 1, filter: "blur(0px)" }, F({ opacity: 0, filter: "blur(14px)", duration: 0.28, ease: "power3.in" }), t);
+
+  function montar() {
+    // 1 — gancho
+    mostra("c1", 0, K.c1fim);
+    entra("#iaMeta", K.ia - 0.1);
+    sai("#iaMeta", K.clientes - 0.2);
+    entra("#lista1", K.clientes - 0.1, { y: -60 });
+    tl.fromTo("#lista1 .emp", { opacity: 0, x: -30 }, F({ opacity: 1, x: 0, duration: 0.3, stagger: 0.12, ease: "expo.out" }), K.clientes + 0.1);
+    tl.fromTo("#env1", { opacity: 0, y: 40, scale: 0.6 }, F({ opacity: 1, y: 0, scale: 1, duration: 0.45, ease: "back.out(2)" }), K.mensagem);
+    sai(["#lista1", "#env1"], K.c1fim - 0.3);
+
+    // 2 — Muse
+    mostra("c2", K.c1fim, J[0]);
+    tl.set("#muse", { transformPerspective: 900 }, K.muse - 0.1);
+    tl.fromTo("#muse", { opacity: 0, rotationY: -70, scale: 0.6 }, F({ opacity: 1, rotationY: 0, scale: 1, duration: 0.7, ease: "back.out(1.6)" }), K.muse - 0.1);
+    tl.fromTo("#muse .museIco", { y: 0 }, F({ y: -10, duration: 2.5, ease: "sine.inOut", yoyo: true, repeat: 1 }), K.muse + 0.6);
+    entra("#ig", K.instagram - 0.1, { x: 60, y: 0 });
+    sai("#ig", K.conversa - 0.2);
+    entra("#conv", K.conversa - 0.1, { x: 60, y: 0 });
+    sai("#conv", K.tarefas - 0.2);
+    entra("#tar", K.tarefas - 0.1, { x: 60, y: 0 });
+    tl.fromTo("#tar .ck", { scale: 0 }, F({ scale: 1, duration: 0.3, stagger: 0.18, ease: "back.out(2.5)" }), K.tarefas + 0.2);
+    sai(["#muse", "#tar"], J[0] - 0.3);
+
+    // 3 — tela dividida
+    mostra("c3", J[0], J[4]);
+    tl.fromTo("#painel", { yPercent: 105 }, F({ yPercent: 0, duration: 0.55, ease: "expo.out" }), J[0]);
+    tl.fromTo("#painel", { yPercent: 0 }, F({ yPercent: 105, duration: 0.4, ease: "power3.in" }), J[4] - 0.4);
+    // foco: a parte da tela que importa em cada passo (fração da altura do vídeo)
+    const H = 1000 * 1864 / 840, alvo = (f) => 450 - f * H;
+    const passos = [[J[0], 0.30, 0.25, "1", "Abre a Muse"], [J[1], 0.80, 0.86, "2", "Pede o que você precisa"], [J[2], 0.40, 0.58, "3", "Ela escreve cada mensagem"], [J[3], 0.55, 0.66, "4", "Envia pra todas"]];
+    passos.forEach(([t, f0, f1, n, txt], i) => {
+      const fim = i + 1 < passos.length ? passos[i + 1][0] : J[4];
+      tl.fromTo("#tela", { y: alvo(f0) }, F({ y: alvo(f1), duration: fim - t, ease: "sine.inOut" }), t);
+      tl.set("#passoN", { textContent: n }, t); tl.set("#passoT", { textContent: txt }, t);
+      tl.fromTo("#passo", { opacity: 0, x: -30 }, F({ opacity: 1, x: 0, duration: 0.35, ease: "expo.out" }), t + 0.05);
+    });
+    entra("#antes", K.tarde - 0.1, { y: -20 });
+
+    // 4 — o segredo
+    mostra("c4", J[4], K.chama - 0.2);
+    entra("#iaX", K.segredo - 0.1);
+    tl.fromTo("#xIA", { opacity: 0, scale: 1.4 }, F({ opacity: 1, scale: 1, duration: 0.3, ease: "power4.out" }), K.ia2 - 0.05);
+    tl.fromTo("#iaX", { opacity: 1 }, F({ opacity: 0.55, duration: 0.3 }), K.ia2 + 0.3);
+    entra("#prompt", K.pedir - 0.35, { y: 40 });
+    sai(["#iaX", "#prompt"], K.chama - 0.45);
+
+    // 5 — chamada
+    mostra("c5", K.chama - 0.2, FIM);
+    entra("#cta", K.chama - 0.15, { y: -50 });
+    tl.fromTo("#btnDM", { scale: 1 }, F({ scale: 1.1, duration: 0.25, yoyo: true, repeat: 3, ease: "sine.inOut" }), K.direct);
+    tl.set({}, {}, FIM);
+    tl.seek(0);
+  }
+  document.fonts.ready.then(montar);
+</script>
+</body>
+</html>

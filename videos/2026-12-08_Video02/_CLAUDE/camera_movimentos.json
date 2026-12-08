@@ -1,0 +1,50 @@
+{
+ "fechado": 1.12,
+ "lenta": 0.035,
+ "ancora": [
+  540,
+  760
+ ],
+ "trocas": [
+  "s002",
+  "s004",
+  "s008",
+  "s010"
+ ],
+ "movimentos": [
+  {
+   "id": "cam01",
+   "tipo": "punch",
+   "t": 2.58,
+   "mais": 0.06,
+   "dur": 0.3,
+   "obs": "gancho: 'clientes'"
+  },
+  {
+   "id": "cam02",
+   "tipo": "enquadra",
+   "t": 12.7,
+   "ate": 27.933,
+   "dx": 0,
+   "dy": -330,
+   "dur": 0.4,
+   "obs": "tela dividida: rosto sobe para a metade de cima"
+  },
+  {
+   "id": "cam03",
+   "tipo": "punch",
+   "t": 31.91,
+   "mais": 0.07,
+   "dur": 0.3,
+   "obs": "'como pedir'"
+  },
+  {
+   "id": "cam04",
+   "tipo": "punch",
+   "t": 34.32,
+   "mais": 0.05,
+   "dur": 0.3,
+   "obs": "'chama no direct'"
+  }
+ ]
+}
