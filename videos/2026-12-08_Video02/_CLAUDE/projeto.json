@@ -51,7 +51,7 @@
   "motion_render": "concluido",
   "camera": "concluido",
   "sfx": "nao_precisa",
-  "final": "em_andamento"
+  "final": "aguardando_aprovacao"
  },
  "pendencias": [],
  "midia": {
@@ -1469,5 +1469,12 @@
   "template": "_CLAUDE/motion/frente_template.html",
   "gerador": "_CLAUDE/gerar_frente.py",
   "obs": "cartões no alto (parede) + tela dividida com a gravação de tela"
+ },
+ "final": {
+  "versao": 1,
+  "arquivo": "Renders/2026-12-08_Video02_final_v01.mp4",
+  "duracao": 36.67,
+  "loudness": "-14,6 LUFS",
+  "sfx": "nenhum (pedido)"
  }
 }

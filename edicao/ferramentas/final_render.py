@@ -89,7 +89,7 @@ def main():
     ap.add_argument("--so-audio", help="reaproveita a imagem deste MP4 e refaz só o áudio (efeitos/níveis)"); a = ap.parse_args()
     pasta = Path(a.pasta); d = estado.ler(pasta); fps = d["midia"]["fps"]
     cam = json.loads((pasta / d["camera"]["keyframes"]).read_text()); Q = cam["quadros"]; ax, ay = cam["ancora"]
-    esconde = [(round(i["ini"]*fps), round(i["fim"]*fps)) for i in d["motions"]["itens"]
+    esconde = [(round(i["ini"]*fps), round(i["fim"]*fps)) for i in d.get("motions", {}).get("itens", [])
                if i["formato"] == "tela cheia" or str(i.get("legenda", "")).startswith("some")]
     tmp = tempfile.mkdtemp()
     wav, log = audio(pasta, d, json.loads(Path(a.sfx).read_text(encoding="utf-8")) if a.sfx else {"itens": []}, a.segura, tmp)
