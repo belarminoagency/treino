@@ -45,7 +45,7 @@
  ],
  "etapas": {
   "iniciar": "concluido",
-  "preparar": "pendente",
+  "preparar": "concluido",
   "cortes": "pendente",
   "legendas": "pendente",
   "motion_mapa": "pendente",
