@@ -1,0 +1,81 @@
+{
+ "folga_ini": 0.18,
+ "folga_fim": 0.2,
+ "max_extensao": 0.12,
+ "obs": "abre com a vinheta da série + gancho; take completo do 'quanto mais rápido'; v02: take 1 do \"quanto mais rápido\" trocado (estava lendo)",
+ "segmentos": [
+  {
+   "arquivo": "bruto01.mp4",
+   "de": "Ganhando",
+   "ate": "2",
+   "de_i": 0,
+   "ate_i": 5,
+   "obs": "série"
+  },
+  {
+   "arquivo": "bruto02.mp4",
+   "de": "Um",
+   "ate": "tarde",
+   "de_i": 0,
+   "ate_i": 13,
+   "obs": "gancho"
+  },
+  {
+   "arquivo": "bruto06.mp4",
+   "de": "Toda",
+   "ate": "site",
+   "de_i": 0,
+   "ate_i": 5,
+   "obs": ""
+  },
+  {
+   "arquivo": "bruto03.mp4",
+   "de": "O",
+   "ate": "você",
+   "de_i": 0,
+   "ate_i": 21,
+   "obs": ""
+  },
+  {
+   "arquivo": "bruto05.mp4",
+   "de": "eu",
+   "ate": "ar.",
+   "de_i": 1,
+   "ate_i": 27,
+   "obs": "lendo o roteiro: cobrir com a gravação de tela"
+  },
+  {
+   "arquivo": "bruto06.mp4",
+   "de": "Quanto",
+   "ate": "entrega,",
+   "de_i": 24,
+   "ate_i": 28,
+   "obs": "take 3 (olhando para a câmera)"
+  },
+  {
+   "arquivo": "bruto06.mp4",
+   "de": "mais",
+   "ate": "conta",
+   "de_i": 29,
+   "ate_i": 38,
+   "obs": "take 4 (olhando para a câmera)"
+  },
+  {
+   "arquivo": "bruto04.mp4",
+   "de": "Comenta",
+   "ate": "passo",
+   "de_i": 0,
+   "ate_i": 9,
+   "obs": "CTA"
+  },
+  {
+   "arquivo": "bruto04.mp4",
+   "de": "E",
+   "ate": "3",
+   "de_i": 10,
+   "ate_i": 18,
+   "obs": "CTA"
+  }
+ ],
+ "marcadores": []
+}

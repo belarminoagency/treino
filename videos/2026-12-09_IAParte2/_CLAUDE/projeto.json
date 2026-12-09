@@ -241,7 +241,7 @@
  },
  "notas_edicao": [],
  "cortes": {
-  "versao": 1,
+  "versao": 2,
   "fps": 30,
   "segmentos": [
    {
@@ -292,27 +292,27 @@
     "frame_ini": 60,
     "frame_fim": 276,
     "texto": "eu pedi um site pra uma doceria com cardápio, fotos e botão pro WhatsApp e tá aqui. Aí eu só ajusto os detalhes e coloco no ar.",
-    "obs": "demonstração"
+    "obs": "lendo o roteiro: cobrir com a gravação de tela"
    },
    {
     "id": "s006",
     "arquivo": "bruto06.mp4",
-    "ini": 5.7333,
-    "fim": 9.3667,
-    "frame_ini": 172,
-    "frame_fim": 281,
-    "texto": "Quanto mais rápido você entrega, mais cliente você atende",
-    "obs": "take 1"
+    "ini": 37.6,
+    "fim": 39.8667,
+    "frame_ini": 1128,
+    "frame_fim": 1196,
+    "texto": "Quanto mais rápido você entrega,",
+    "obs": "take 3 (olhando para a câmera)"
    },
    {
     "id": "s007",
     "arquivo": "bruto06.mp4",
-    "ini": 46.3,
+    "ini": 44.8667,
     "fim": 48.4667,
-    "frame_ini": 1389,
+    "frame_ini": 1346,
     "frame_fim": 1454,
-    "texto": "Mais dinheiro entra na sua conta",
-    "obs": "final do take 4"
+    "texto": "mais cliente você atende Mais dinheiro entra na sua conta",
+    "obs": "take 4 (olhando para a câmera)"
    },
    {
     "id": "s008",
@@ -335,7 +335,7 @@
     "obs": "CTA"
    }
   ],
-  "duracao": 34.0
+  "duracao": 34.067
  },
  "marcadores": [],
  "legendas": {
