@@ -1,0 +1,58 @@
+{
+ "projeto": "2026-12-09_IAParte2",
+ "perfil": "principal",
+ "tipo": "apresentador",
+ "formato": "vertical",
+ "espelhar": true,
+ "serie": "Ganhando dinheiro com IA — Parte 2 (a Parte 1 foi o 2026-12-08_Video02)",
+ "brutos": [
+  {
+   "arquivo": "bruto01.mp4",
+   "original": "1000539824.mp4",
+   "espelhar": true,
+   "papel": "camera"
+  },
+  {
+   "arquivo": "bruto02.mp4",
+   "original": "1000539825.mp4",
+   "espelhar": true,
+   "papel": "camera"
+  },
+  {
+   "arquivo": "bruto03.mp4",
+   "original": "1000539826.mp4",
+   "espelhar": true,
+   "papel": "camera"
+  },
+  {
+   "arquivo": "bruto04.mp4",
+   "original": "1000539827.mp4",
+   "espelhar": true,
+   "papel": "camera"
+  },
+  {
+   "arquivo": "bruto05.mp4",
+   "original": "1000539829.mp4",
+   "espelhar": true,
+   "papel": "camera"
+  },
+  {
+   "arquivo": "bruto06.mp4",
+   "original": "1000539828.mp4",
+   "espelhar": true,
+   "papel": "camera"
+  }
+ ],
+ "etapas": {
+  "iniciar": "concluido",
+  "preparar": "pendente",
+  "cortes": "pendente",
+  "legendas": "pendente",
+  "motion_mapa": "pendente",
+  "motion_render": "pendente",
+  "camera": "pendente",
+  "sfx": "nao_precisa",
+  "final": "pendente"
+ },
+ "pendencias": []
+}
