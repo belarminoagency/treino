@@ -54,5 +54,190 @@
   "sfx": "nao_precisa",
   "final": "pendente"
  },
- "pendencias": []
+ "pendencias": [],
+ "midia": {
+  "fps": 30,
+  "largura": 1920,
+  "altura": 1080,
+  "espelhado": true,
+  "itens": [
+   {
+    "arquivo": "bruto01.mp4",
+    "duracao": 8.566667,
+    "largura": 1920,
+    "altura": 1080,
+    "rotacao": -90,
+    "fps_medio": 30.0,
+    "vfr": false,
+    "audio": true,
+    "hdr": "arib-std-b67",
+    "trabalho": "_CLAUDE/midia/bruto01_trab.mp4",
+    "duracao_trab": 8.574
+   },
+   {
+    "arquivo": "bruto02.mp4",
+    "duracao": 7.933333,
+    "largura": 1920,
+    "altura": 1080,
+    "rotacao": -90,
+    "fps_medio": 30.0,
+    "vfr": false,
+    "audio": true,
+    "hdr": "arib-std-b67",
+    "trabalho": "_CLAUDE/midia/bruto02_trab.mp4",
+    "duracao_trab": 7.934
+   },
+   {
+    "arquivo": "bruto03.mp4",
+    "duracao": 9.933333,
+    "largura": 1920,
+    "altura": 1080,
+    "rotacao": -90,
+    "fps_medio": 30.0,
+    "vfr": false,
+    "audio": true,
+    "hdr": "arib-std-b67",
+    "trabalho": "_CLAUDE/midia/bruto03_trab.mp4",
+    "duracao_trab": 9.94
+   },
+   {
+    "arquivo": "bruto04.mp4",
+    "duracao": 14.2667,
+    "largura": 1920,
+    "altura": 1080,
+    "rotacao": -90,
+    "fps_medio": 30.0,
+    "vfr": false,
+    "audio": true,
+    "hdr": "arib-std-b67",
+    "trabalho": "_CLAUDE/midia/bruto04_trab.mp4",
+    "duracao_trab": 14.27
+   },
+   {
+    "arquivo": "bruto05.mp4",
+    "duracao": 10.333333,
+    "largura": 1920,
+    "altura": 1080,
+    "rotacao": -90,
+    "fps_medio": 30.0,
+    "vfr": false,
+    "audio": true,
+    "hdr": "arib-std-b67",
+    "trabalho": "_CLAUDE/midia/bruto05_trab.mp4",
+    "duracao_trab": 10.345
+   },
+   {
+    "arquivo": "bruto06.mp4",
+    "duracao": 49.886708,
+    "largura": 1112,
+    "altura": 624,
+    "rotacao": -90,
+    "fps_medio": 29.998,
+    "vfr": false,
+    "audio": true,
+    "trabalho": "_CLAUDE/midia/bruto06_trab.mp4",
+    "duracao_trab": 49.886
+   }
+  ],
+  "alertas": [],
+  "obs": "CFR"
+ },
+ "transcricao": {
+  "modelo": "faster-whisper large-v3-turbo cpu int8 word_timestamps",
+  "palavras": "_CLAUDE/transcricao/palavras.json",
+  "frases": "_CLAUDE/transcricao/frases.txt",
+  "avisos": [],
+  "segundos_gastos": 51
+ },
+ "silencios": {
+  "bruto01.mp4": [
+   [
+    0.0,
+    1.55
+   ],
+   [
+    3.79,
+    8.574
+   ]
+  ],
+  "bruto02.mp4": [
+   [
+    0.0,
+    2.26
+   ],
+   [
+    5.98,
+    7.934
+   ]
+  ],
+  "bruto03.mp4": [
+   [
+    0.0,
+    2.51
+   ],
+   [
+    7.87,
+    9.94
+   ]
+  ],
+  "bruto04.mp4": [
+   [
+    0.0,
+    1.46
+   ],
+   [
+    3.76,
+    10.11
+   ],
+   [
+    12.41,
+    14.27
+   ]
+  ],
+  "bruto05.mp4": [
+   [
+    0.0,
+    1.01
+   ],
+   [
+    1.61,
+    2.19
+   ],
+   [
+    6.47,
+    6.87
+   ],
+   [
+    8.89,
+    10.345
+   ]
+  ],
+  "bruto06.mp4": [
+   [
+    0.0,
+    2.45
+   ],
+   [
+    4.33,
+    5.91
+   ],
+   [
+    9.05,
+    19.97
+   ],
+   [
+    23.37,
+    37.78
+   ],
+   [
+    39.62,
+    45.08
+   ],
+   [
+    48.12,
+    49.886
+   ]
+  ]
+ },
+ "notas_edicao": []
 }
