@@ -1,0 +1,7 @@
+file 'tela_p0.mp4'
+file 'tela_p1.mp4'
+file 'tela_p2.mp4'
+file 'tela_p3.mp4'
+file 'tela_p4.mp4'
+file 'tela_p5.mp4'
+file 'tela_p6.mp4'

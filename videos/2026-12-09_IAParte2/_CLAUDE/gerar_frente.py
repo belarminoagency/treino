@@ -16,5 +16,7 @@ K={'c2':ini[1],'c3':ini[2],'c4':ini[3],'c5':ini[4],'c6':ini[5],'c7':ini[7],
    'aqui':t('aqui'),'ai':t('ai'),'ar':t('ar'),'rapido':t('rapido'),'cliente':t('cliente'),'dinheiro':t('dinheiro',1),
    'comenta':t('comenta'),'quero':t('eu quero'),'segue':t('segue'),'parte3':t('parte',1)}
 h=open(V+'/_CLAUDE/motion/frente_template.html').read()
-h=h.replace('__DADOS__',json.dumps({'duracao':dur,'t':K})).replace('__DUR__',f'{dur:.4f}')
+J=d['tela_seq']['janelas']
+K['envio']=J[0]+(9.6-2.0)*(J[1]-J[0])/9.5   # na gravação 1, o envio acontece aos 9,6 s (trecho 2,0–11,5 s)
+h=h.replace('__DADOS__',json.dumps({'duracao':dur,'t':K,'janelas':J})).replace('__DUR__',f'{dur:.4f}').replace('__T0__',f'{J[0]:.3f}').replace('__TD__',f'{J[-1]-J[0]:.3f}')
 open(M+'/index.html','w').write(h); print('ok', round(dur,2), {k:round(v,2) for k,v in K.items()})

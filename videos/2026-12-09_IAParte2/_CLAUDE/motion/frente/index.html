@@ -55,37 +55,21 @@
   .pronto .ck { width:46px; height:46px; border-radius:14px; background:var(--verde); display:flex; align-items:center; justify-content:center; font-size:30px; }
   .pronto .ck svg { stroke-width:3.2; }
 
-  /* 5: tela dividida com o site */
-  #painel { position:absolute; left:40px; right:40px; top:990px; height:900px; border-radius:42px; overflow:hidden; background:#FFF8F3;
+  /* 5: gravação de tela */
+  #fundo { position:absolute; inset:0; opacity:0; background:radial-gradient(80% 60% at 50% 45%, #18204A 0%, #0A0B12 70%); }
+  #painel { position:absolute; left:40px; top:990px; width:1000px; height:900px; border-radius:42px; overflow:hidden; background:#000;
             border:3px solid rgba(110,139,255,.55); box-shadow:0 -20px 80px rgba(0,0,0,.65), 0 0 60px rgba(47,91,255,.35); }
-  #barra { position:absolute; left:0; right:0; top:0; height:96px; background:#1B1C22; display:flex; align-items:center; gap:16px; padding:0 26px; z-index:4; }
-  #barra .bol { width:18px; height:18px; border-radius:50%; }
-  #url { flex:1; height:56px; border-radius:16px; background:#2C2D35; display:flex; align-items:center; gap:12px; padding:0 22px; font-size:26px; color:rgba(255,255,255,.85); }
-  #url .cad { color:var(--verde); }
-  #site { position:absolute; left:0; right:0; top:96px; color:#3A2420; font-family:"InterApoio"; }
-  .hero { height:470px; background:linear-gradient(160deg,#FFB8C9 0%,#FF8FAB 45%,#E8627F 100%); display:flex; flex-direction:column; align-items:center; justify-content:center; gap:10px; position:relative; }
-  .hero h1 { font-family:"InterChave"; font-size:76px; color:#fff; text-shadow:0 6px 20px rgba(120,20,50,.35); }
-  .hero p { font-size:30px; color:#fff; opacity:.92; }
-  .hero .doces { font-size:92px; display:flex; gap:22px; }
-  .sec { padding:34px 44px 10px; }
-  .sec h2 { font-family:"InterChave"; font-size:44px; margin-bottom:18px; color:#8A2944; position:relative; display:inline-block; }
-  .item { display:flex; align-items:center; gap:22px; padding:16px 0; border-bottom:2px dashed rgba(138,41,68,.2); font-size:32px; }
-  .item .emo { font-size:54px; flex:none; } .item .nm { flex:1; text-align:left; } .item b { font-family:"InterChave"; color:#8A2944; }
-  .fotos { display:grid; grid-template-columns:repeat(3,1fr); gap:16px; }
-  .foto { height:200px; border-radius:22px; display:flex; align-items:center; justify-content:center; font-size:96px; }
-  .marca { position:absolute; inset:-10px -16px; border:5px solid var(--azul); border-radius:22px; opacity:0; box-shadow:0 0 30px rgba(47,91,255,.45); }
-  #zap { position:absolute; right:28px; bottom:28px; display:flex; align-items:center; gap:14px; padding:20px 30px; border-radius:999px; background:#25D366; color:#fff;
-         font-family:"InterChave"; font-size:32px; box-shadow:0 14px 34px rgba(37,211,102,.55); z-index:3; }
-  #zap svg { font-size:38px; stroke-width:2.4; }
-  #passo { position:absolute; left:22px; top:118px; display:flex; align-items:center; gap:12px; padding:12px 20px; border-radius:22px; background:rgba(10,11,16,.9);
-           border:2px solid var(--linha); font-family:"InterChave"; font-size:30px; z-index:5; color:#fff; }
+  #tela { position:absolute; left:0; top:0; width:1000px; }
+  #tela video { width:100%; height:auto; display:block; }
+  #passo { position:absolute; left:22px; top:22px; display:flex; align-items:center; gap:12px; padding:12px 20px; border-radius:22px; background:rgba(10,11,16,.9);
+           border:2px solid var(--linha); font-family:"InterChave"; font-size:30px; z-index:5; color:#fff; white-space:nowrap; }
   #passo .n { width:44px; height:44px; border-radius:50%; background:var(--azul); display:flex; align-items:center; justify-content:center; font-size:26px; }
-  #lista { position:absolute; right:22px; top:118px; padding:16px 20px; border-radius:22px; background:rgba(10,11,16,.9); border:2px solid var(--linha); z-index:5; color:#fff;
-           display:flex; flex-direction:column; gap:10px; font-size:26px; }
+  #lista { position:absolute; right:22px; top:110px; padding:16px 20px; border-radius:22px; background:rgba(10,11,16,.92); border:2px solid var(--linha); z-index:5; color:#fff;
+           display:flex; flex-direction:column; gap:10px; font-size:28px; }
   #lista div { display:flex; gap:10px; align-items:center; }
-  #lista .ck { width:34px; height:34px; border-radius:10px; background:#3A3B44; display:flex; align-items:center; justify-content:center; font-size:22px; }
+  #lista .ck { width:36px; height:36px; border-radius:10px; background:#3A3B44; display:flex; align-items:center; justify-content:center; font-size:24px; }
   #lista .ck svg { stroke-width:3.4; opacity:0; }
-  #noar { position:absolute; left:50%; top:420px; transform:translateX(-50%); z-index:6; display:flex; align-items:center; gap:16px; padding:24px 34px; border-radius:30px; background:var(--card);
+  #noar { position:absolute; left:50%; top:820px; transform:translateX(-50%); z-index:6; display:flex; align-items:center; gap:16px; padding:24px 34px; border-radius:30px; background:var(--card);
           border:2px solid rgba(34,197,94,.7); box-shadow:0 24px 60px rgba(0,0,0,.55), 0 0 50px rgba(34,197,94,.4); white-space:nowrap; color:#fff; }
   #noar .pt { width:26px; height:26px; border-radius:50%; background:var(--verde); box-shadow:0 0 0 8px rgba(34,197,94,.25); }
   #noar b { font-family:"InterChave"; font-size:40px; display:block; } #noar span { font-size:26px; color:var(--cinza); }
@@ -129,7 +113,7 @@
   <symbol id="heart" viewBox="0 0 24 24"><path d="M12 21s-8-5-8-11a4.5 4.5 0 0 1 8-2.8A4.5 4.5 0 0 1 20 10c0 6-8 11-8 11z"/></symbol>
   <symbol id="plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
 </svg>
-<div id="root" class="clip" data-composition-id="main" data-start="0" data-duration="33.9833" data-width="1080" data-height="1920">
+<div id="root" class="clip" data-composition-id="main" data-start="0" data-duration="34.0500" data-width="1080" data-height="1920">
 
   <!-- 1: série -->
   <div class="cena" id="c1"><div class="topo" style="flex-direction:column;align-items:center;gap:18px">
@@ -154,45 +138,23 @@
   </div></div></div>
 
   <!-- 4: Claude -->
-  <div class="cena" id="c4"><div class="topo" style="flex-direction:column;align-items:center;gap:20px">
+  <div class="cena" id="c4"><div class="topo">
     <div class="claude card e" id="claude"><div class="ico"><svg class="ic"><use href="#spark"/></svg></div><div><b>Claude</b><span>IA que monta a base do site</span></div></div>
-    <div class="bolha card e" id="bolha"><small><svg class="ic"><use href="#msg"/></svg>Você explica:</small><div class="txt"><span id="digita"></span><span class="cursor" id="cur"></span></div></div>
-    <div class="pronto card e" id="pronto"><span class="ck"><svg class="ic"><use href="#check"/></svg></span>Base do site pronta</div>
   </div></div>
 
-  <!-- 5: tela dividida com o site -->
+  <!-- 5: gravação de tela (dividida enquanto digita; tela cheia enquanto ele lê) -->
   <div class="cena" id="c5">
+    <div id="fundo"></div>
     <div id="painel">
-      <div id="barra"><div class="bol" style="background:#FF5F57"></div><div class="bol" style="background:#FEBC2E"></div><div class="bol" style="background:#28C840"></div>
-        <div id="url"><svg class="ic cad"><use href="#lock"/></svg>doceencanto.com.br</div></div>
-      <div id="site">
-        <div class="hero"><div class="doces emo">🧁🍰🍫</div><h1>Doce Encanto</h1><p>Doces artesanais feitos com carinho</p></div>
-        <div class="sec"><h2 id="hCard">Cardápio<div class="marca" id="mCard"></div></h2>
-          <div class="item"><span class="emo">🍫</span><span class="nm">Brigadeiro gourmet</span><b>R$ 4,50</b></div>
-          <div class="item"><span class="emo">🍮</span><span class="nm">Bolo de pote</span><b>R$ 12,00</b></div>
-          <div class="item"><span class="emo">🍓</span><span class="nm">Torta de morango</span><b>R$ 65,00</b></div>
-        </div>
-        <div class="sec"><h2 id="hFotos">Fotos<div class="marca" id="mFotos"></div></h2>
-          <div class="fotos">
-            <div class="foto emo" style="background:linear-gradient(135deg,#FFD1DC,#FF9EB5)">🎂</div>
-            <div class="foto emo" style="background:linear-gradient(135deg,#FFE7C2,#F7B267)">🍩</div>
-            <div class="foto emo" style="background:linear-gradient(135deg,#E3D3FF,#B18CFF)">🧁</div>
-          </div>
-        </div>
-        <div class="sec" style="padding-bottom:40px"><h2>Encomendas</h2>
-          <div class="item"><span class="emo">📍</span><span class="nm">Entrega em toda a cidade</span></div>
-          <div class="item"><span class="emo">⏰</span><span class="nm">Seg a Sáb, das 9h às 19h</span></div>
-        </div>
-      </div>
-      <div id="zap" class="e"><svg class="ic"><use href="#zapi"/></svg>Pedir no WhatsApp<div class="marca" id="mZap" style="border-radius:999px;inset:-12px"></div></div>
-      <div id="passo"><div class="n" id="passoN">1</div><span id="passoT">Pede o site</span></div>
+      <div id="tela"><video id="vid" class="clip" src="assets/tela_seq.mp4" data-start="11.050" data-duration="11.550" data-media-start="0" muted playsinline></video></div>
+      <div id="passo"><div class="n" id="passoN">1</div><span id="passoT">Você explica o que quer</span></div>
       <div id="lista" class="e">
         <div id="l1"><span class="ck"><svg class="ic"><use href="#check"/></svg></span>Cardápio</div>
         <div id="l2"><span class="ck"><svg class="ic"><use href="#check"/></svg></span>Fotos</div>
         <div id="l3"><span class="ck"><svg class="ic"><use href="#check"/></svg></span>WhatsApp</div>
       </div>
-      <div id="noar" class="e"><div class="pt"></div><div><b>Site no ar</b><span>doceencanto.com.br</span></div></div>
     </div>
+    <div id="noar" class="e"><div class="pt"></div><div><b>Site no ar</b><span>pronto pra receber pedidos</span></div></div>
   </div>
 
   <!-- 6: quanto mais rápido… -->
@@ -213,11 +175,11 @@
   </div></div>
 </div>
 <script>
-  const DADOS = {"duracao": 33.983333333333334, "t": {"c2": 2.8666666666666667, "c3": 7.1, "c4": 9.533333333333333, "c5": 15.4, "c6": 22.6, "c7": 28.4, "ganhando": 0.283, "parte": 1.983, "site": 3.54, "dias": 4.3, "hoje": 5.48, "tarde": 6.38, "site2": 8.857, "claude": 10.61, "explica": 11.41, "base": 14.47, "cardapio": 17.13, "fotos": 18.03, "botao": 18.49, "whatsapp": 18.91, "aqui": 19.63, "ai": 20.27, "ar": 22.11, "rapido": 23.557, "cliente": 24.997, "dinheiro": 26.593, "comenta": 28.593, "quero": 29.273, "segue": 31.937, "parte3": 33.137}};
+  const DADOS = {"duracao": 34.05, "t": {"c2": 2.8666666666666667, "c3": 7.1, "c4": 9.533333333333333, "c5": 15.4, "c6": 22.6, "c7": 28.466666666666665, "ganhando": 0.283, "parte": 1.983, "site": 3.54, "dias": 4.3, "hoje": 5.48, "tarde": 6.38, "site2": 8.857, "claude": 10.61, "explica": 11.41, "base": 14.47, "cardapio": 17.13, "fotos": 18.03, "botao": 18.49, "whatsapp": 18.91, "aqui": 19.63, "ai": 20.27, "ar": 22.11, "rapido": 23.56, "cliente": 25.3, "dinheiro": 26.66, "comenta": 28.66, "quero": 29.34, "segue": 32.003, "parte3": 33.203, "envio": 14.530000000000001}, "janelas": [11.05, 15.4, 16.45, 16.95, 18.0, 18.6, 20.2, 22.6]};
   window.__timelines = window.__timelines || {};
   const tl = gsap.timeline({ paused: true });
   window.__timelines["main"] = tl;
-  const FIM = DADOS.duracao, K = DADOS.t;
+  const FIM = DADOS.duracao, K = DADOS.t, J = DADOS.janelas;
   const F = (o) => Object.assign({ immediateRender: false, lazy: false }, o);
   const mostra = (id, a, b) => { tl.set("#" + id, { visibility: "visible" }, a); tl.set("#" + id, { visibility: "hidden" }, b); };
   const entra = (sel, t, de) => tl.fromTo(sel, Object.assign({ opacity: 0, y: -40, scale: 0.9, filter: "blur(12px)" }, de || {}),
@@ -248,41 +210,35 @@
     sai("#c3 .loja", K.c4 - 0.3);
 
     // 4 — Claude
-    mostra("c4", K.c4, K.c5);
+    mostra("c4", K.c4, J[0] + 0.1);
     tl.set("#claude", { transformPerspective: 900 }, K.c4);
     tl.fromTo("#claude", { opacity: 0, rotationY: -70, scale: 0.6 }, F({ opacity: 1, rotationY: 0, scale: 1, duration: 0.7, ease: "back.out(1.6)" }), K.claude - 0.15);
-    entra("#bolha", K.explica - 0.2, { y: 30 });
-    const frase = "Cria um site pra minha doceria, com cardápio, fotos e botão pro WhatsApp";
-    const nT = K.base - K.explica, passos = 24;
-    for (let i = 1; i <= passos; i++) tl.set("#digita", { textContent: frase.slice(0, Math.round(frase.length * i / passos)) }, K.explica + nT * i / passos);
-    tl.fromTo("#cur", { opacity: 1 }, F({ opacity: 0, duration: 0.25, repeat: 13, yoyo: true, ease: "steps(1)" }), K.explica);
-    pop("#pronto", K.base - 0.05);
-    sai(["#claude", "#bolha", "#pronto"], K.c5 - 0.3);
+    sai("#claude", J[0] - 0.25);
 
-    // 5 — tela dividida com o site
-    mostra("c5", K.c5, K.c6);
-    tl.fromTo("#painel", { yPercent: 105 }, F({ yPercent: 0, duration: 0.55, ease: "expo.out" }), K.c5);
-    tl.fromTo("#painel", { yPercent: 0 }, F({ yPercent: 105, duration: 0.4, ease: "power3.in" }), K.c6 - 0.4);
-    tl.fromTo("#site", { y: 0 }, F({ y: -400, duration: 0.7, ease: "power2.inOut" }), K.cardapio - 0.3);
-    tl.fromTo("#mCard", { opacity: 0, scale: 1.2 }, F({ opacity: 1, scale: 1, duration: 0.3, ease: "power3.out" }), K.cardapio);
-    tl.to("#mCard", F({ opacity: 0, duration: 0.25 }), K.fotos - 0.2);
-    tl.fromTo("#site", { y: -400 }, F({ y: -760, duration: 0.6, ease: "power2.inOut" }), K.fotos - 0.35);
-    tl.fromTo("#mFotos", { opacity: 0, scale: 1.2 }, F({ opacity: 1, scale: 1, duration: 0.3, ease: "power3.out" }), K.fotos);
-    tl.to("#mFotos", F({ opacity: 0, duration: 0.25 }), K.whatsapp - 0.2);
-    pop("#zap", K.botao - 0.05);
-    tl.fromTo("#mZap", { opacity: 0, scale: 1.2 }, F({ opacity: 1, scale: 1, duration: 0.3, ease: "power3.out" }), K.whatsapp);
-    tl.to("#mZap", F({ opacity: 0, duration: 0.25 }), K.aqui + 0.3);
-    entra("#lista", K.cardapio - 0.1, { y: -20 });
+    // 5 — gravação de tela
+    mostra("c5", J[0], J[7] + 0.02);
+    const HA = 1000 * 1602 / 720, foco = (f) => 450 - f * HA;
+    tl.fromTo("#painel", { yPercent: 105 }, F({ yPercent: 0, duration: 0.55, ease: "expo.out" }), J[0]);
+    tl.fromTo("#tela", { y: foco(0.5) }, F({ y: foco(0.48), duration: K.envio - J[0], ease: "none" }), J[0]);
+    tl.to("#tela", F({ y: foco(0.2), duration: 0.5, ease: "power2.inOut" }), K.envio);
+    const passo = (t, n, txt) => { tl.set("#passoN", { textContent: n }, t); tl.set("#passoT", { textContent: txt }, t);
+      tl.fromTo("#passo", { opacity: 0, x: -30 }, F({ opacity: 1, x: 0, duration: 0.35, ease: "expo.out" }), t + 0.02); };
+    passo(J[0] + 0.1, "1", "Você explica o que quer");
+    // vira tela cheia (ele está lendo o roteiro nesse trecho)
+    tl.to("#fundo", F({ opacity: 1, duration: 0.45, ease: "power2.out" }), J[1] - 0.05);
+    tl.to("#painel", F({ left: 126, top: 40, width: 828, height: 1842, borderRadius: 56, duration: 0.5, ease: "power3.inOut" }), J[1] - 0.05);
+    tl.to("#tela", F({ width: 828, y: 0, duration: 0.5, ease: "power3.inOut" }), J[1] - 0.05);
+    passo(J[1] + 0.05, "⏩", "2 minutos depois…");
+    passo(J[2], "2", "Site pronto");
+    entra("#lista", K.cardapio - 0.15, { y: -20 });
     [["#l1", K.cardapio], ["#l2", K.fotos], ["#l3", K.whatsapp]].forEach(([s, t]) => {
       tl.fromTo(s + " .ck", { backgroundColor: "#3A3B44", scale: 1 }, F({ backgroundColor: "#22C55E", scale: 1.25, duration: 0.18, ease: "power2.out" }), t);
       tl.to(s + " .ck", F({ scale: 1, duration: 0.2, ease: "back.out(2)" }), t + 0.18);
       tl.fromTo(s + " .ck svg", { opacity: 0 }, F({ opacity: 1, duration: 0.15 }), t); });
-    tl.fromTo("#site", { y: -760 }, F({ y: 0, duration: 1.2, ease: "power2.inOut" }), K.aqui + 0.2);
-    const passo = (t, n, txt) => { tl.set("#passoN", { textContent: n }, t); tl.set("#passoT", { textContent: txt }, t);
-      tl.fromTo("#passo", { opacity: 0, x: -30 }, F({ opacity: 1, x: 0, duration: 0.35, ease: "expo.out" }), t + 0.02); };
-    passo(K.c5, "1", "Pede o site"); passo(K.ai - 0.1, "2", "Ajusta os detalhes"); passo(K.ar - 0.4, "3", "Coloca no ar");
+    passo(K.ai - 0.1, "3", "Ajusta os detalhes");
     tl.fromTo("#noar", { opacity: 0, scale: 0.5 }, F({ opacity: 1, scale: 1, duration: 0.45, ease: "back.out(2)" }), K.ar - 0.15);
-    tl.fromTo("#noar .pt", { scale: 1 }, F({ scale: 1.3, duration: 0.3, yoyo: true, repeat: 3, ease: "sine.inOut" }), K.ar + 0.3);
+    tl.fromTo("#noar .pt", { scale: 1 }, F({ scale: 1.3, duration: 0.25, yoyo: true, repeat: 1, ease: "sine.inOut" }), K.ar + 0.3);
+    tl.to(["#painel", "#noar", "#fundo"], F({ opacity: 0, duration: 0.2 }), J[7] - 0.18);
 
     // 6 — quanto mais rápido…
     mostra("c6", K.c6, K.c7);
