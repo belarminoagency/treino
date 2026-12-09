@@ -52,7 +52,7 @@
   "motion_render": "concluido",
   "camera": "concluido",
   "sfx": "nao_precisa",
-  "final": "pendente"
+  "final": "aguardando_aprovacao"
  },
  "pendencias": [],
  "midia": {
@@ -1307,5 +1307,16 @@
   "gerador": "_CLAUDE/gerar_frente.py",
   "obs": "cartões no alto + site de exemplo (Doce Encanto) dividindo a tela; sem gravação de tela",
   "itens": []
+ },
+ "final": {
+  "versao": 1,
+  "arquivo": "Renders/2026-12-09_IAParte2_final_v01.mp4",
+  "quadros": 1020,
+  "segura": 1.0
+ },
+ "versoes_usadas": {
+  "final": {
+   "cortes": 1
+  }
  }
 }
