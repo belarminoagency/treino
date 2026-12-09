@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Doceria Flor de Açúcar</title>
+<meta name="claude:search" content="Site de uma doceria artesanal com vitrine ilustrada de bolos e doces, cardápio com filtros e sacola de pedidos. O visitante escolhe doces, monta uma encomenda de bolo com tamanho, massa e recheio e envia o pedido pelo WhatsApp. Visual rosa framboesa e chocolate, como uma caixa de confeitaria.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Shrikhand&family=Nunito:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+/* VOICE occasion: um site de doceria de bairro, alegre e caprichado
+   IDEA a caixa de confeitaria com laço e a vitrine de vidro da loja
+   PICTURE vitrine ilustrada com bolo de andares, brigadeiros, cupcakes e torta
+   COLOUR rosa framboesa dominante, chocolate como tinta, menta como acento
+   TYPE Shrikhand (letreiro de confeitaria) + Nunito
+   LAYOUT laptop: título no canto alto, vitrine larga embaixo; celular: título, vitrine, botões */
+:root{color-scheme:light dark;--bg:light-dark(#fff6f8,#1d0f0c);--ink:light-dark(#3a1d12,#fbe9ee);--pink:light-dark(#e23d74,#ff6f9c);--pinkf:light-dark(#ffd3df,#4a1a2a);--choc:light-dark(#3a1d12,#140805);--mint:light-dark(#2fa889,#6fdcc0);--card:light-dark(#ffffff,#2a1611);--line:light-dark(#f3c2d0,#4b2a22);--soft:light-dark(#7a5a4e,#d9bfb6)}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Nunito,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Shrikhand,Georgia,serif;font-weight:400;line-height:1.05;letter-spacing:-.01em;text-wrap:balance;margin:0}
+h2{font-size:clamp(32px,5vw,48px);color:var(--pink)}
+h3{font-size:22px}
+a{color:inherit}
+.band{padding-block:clamp(36px,5vw,72px);padding-inline:max(5vw,16px)}
+.in{max-width:1240px;margin:0 auto}
+nav{position:sticky;top:0;z-index:5;background:var(--pink);color:#fff;padding:10px max(5vw,16px)}
+nav .in{display:flex;flex-wrap:wrap;align-items:center;gap:8px 20px}
+.logo{font-family:Shrikhand,serif;font-size:22px;text-decoration:none;margin-right:auto}
+nav a.l{text-decoration:none;font-weight:800;padding:8px 2px}
+nav a.l:hover{text-decoration:underline}
+.bagbtn{background:#fff;color:#b3184f;border:0;border-radius:99px;font:800 15px Nunito,sans-serif;padding:10px 16px;min-height:44px;cursor:pointer}
+.hero{background:var(--pinkf);padding-bottom:0}
+.hero .top{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:24px;align-items:end}
+.hero h1{font-size:clamp(44px,7vw,84px);color:var(--pink)}
+.hero p{font-size:18px;max-width:34em;margin:14px 0 0}
+.cta{display:flex;flex-wrap:wrap;gap:12px;justify-content:flex-end}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 22px;border-radius:99px;font:800 16px Nunito,sans-serif;text-decoration:none;border:2px solid var(--choc);cursor:pointer;background:transparent;color:var(--ink)}
+.btn.p{background:var(--choc);color:#fff}
+:root[data-theme=dark] .btn{border-color:var(--ink)}
+.btn:focus-visible,.bagbtn:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid var(--mint);outline-offset:2px}
+.scene{margin-top:28px;height:clamp(260px,38vw,440px);position:relative}
+.scene svg{position:absolute;inset:0;width:100%;height:100%;display:block}
+.facts{background:var(--choc);color:#fbe9ee;display:grid;grid-template-columns:repeat(auto-fit,minmax(13em,1fr));gap:12px 32px}
+.facts b{display:block;font-family:Shrikhand,serif;font-weight:400;font-size:24px;color:#ff8fb1}
+.head{display:flex;flex-wrap:wrap;align-items:end;justify-content:space-between;gap:16px;margin-bottom:24px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{min-height:44px;padding:0 16px;border-radius:99px;border:2px solid var(--line);background:var(--card);color:var(--ink);font:700 15px Nunito,sans-serif;cursor:pointer}
+.chip[aria-pressed=true]{background:var(--pink);border-color:var(--pink);color:#fff}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:18px}
+.item{background:var(--card);border:1px solid var(--line);border-radius:22px;overflow:hidden;display:flex;flex-direction:column}
+.item svg{display:block;width:100%;height:150px;background:var(--pinkf)}
+.item .b{padding:14px 16px 16px;display:flex;flex-direction:column;gap:6px;flex:1}
+.item p{margin:0;color:var(--soft);font-size:15px;flex:1}
+.row{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-top:6px}
+.price{font-weight:800;font-size:18px;white-space:nowrap}
+.add{min-height:44px;min-width:44px;padding:0 14px;border-radius:99px;border:0;background:var(--mint);color:#06281f;font:800 15px Nunito,sans-serif;cursor:pointer}
+.add:active{transform:scale(.96)}
+.cake{background:var(--pinkf)}
+.cake .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px;align-items:start}
+form{display:grid;gap:16px}
+fieldset{border:0;padding:0;margin:0;display:grid;gap:8px}
+legend,label.t{font-weight:800;margin-bottom:6px}
+.opts{display:flex;flex-wrap:wrap;gap:8px}
+.opts label{display:flex;align-items:center;gap:8px;background:var(--card);border:2px solid var(--line);border-radius:14px;padding:10px 14px;min-height:44px;cursor:pointer;font-weight:600}
+.opts input{accent-color:var(--pink);width:18px;height:18px}
+.opts label:has(input:checked){border-color:var(--pink)}
+select,input[type=date],input[type=text],textarea{font:16px Nunito,sans-serif;padding:11px 12px;border-radius:12px;border:2px solid var(--line);background:var(--card);color:var(--ink);width:100%}
+.ticket{background:var(--card);border-radius:26px;padding:24px;border:2px dashed var(--pink);position:sticky;top:84px}
+.ticket svg{width:100%;height:190px;display:block}
+.total{font-family:Shrikhand,serif;font-size:clamp(40px,6vw,60px);color:var(--pink);line-height:1;margin:8px 0}
+.ticket ul{padding-left:18px;margin:10px 0 18px;color:var(--soft)}
+.about .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr) minmax(0,1fr);gap:28px}
+.about p{margin:10px 0 0}
+.visit{background:var(--choc);color:#fbe9ee}
+.visit h2{color:#ff8fb1}
+.visit .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:32px}
+table{border-collapse:collapse;width:100%}
+td{padding:9px 0;border-bottom:1px solid #4b2a22}
+td:last-child{text-align:right;white-space:nowrap}
+footer{background:var(--pink);color:#fff;padding:22px max(5vw,16px);font-size:14px}
+footer .in{display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-between}
+.note{font-size:13px;color:var(--soft)}
+.drawer{position:fixed;inset:0 0 0 auto;width:min(420px,100%);background:var(--bg);box-shadow:-8px 0 30px rgba(0,0,0,.25);z-index:10;transform:translateX(105%);transition:transform .3s ease;display:flex;flex-direction:column;padding:20px}
+.drawer.open{transform:none}
+.drawer ul{list-style:none;padding:0;margin:16px 0;overflow:auto;flex:1}
+.drawer li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 12px;padding:12px 0;border-bottom:1px solid var(--line)}
+.qty{display:flex;align-items:center;gap:6px}
+.qty button{width:36px;height:36px;border-radius:50%;border:2px solid var(--line);background:var(--card);color:var(--ink);font-weight:800;cursor:pointer}
+.empty{color:var(--soft);padding:24px 0}
+.x{border:0;background:none;font-size:28px;cursor:pointer;color:var(--ink);min-width:44px;min-height:44px}
+.toast{position:fixed;left:50%;bottom:20px;transform:translate(-50%,140%);background:var(--choc);color:#fff;padding:12px 20px;border-radius:99px;font-weight:800;transition:transform .25s;z-index:11}
+.toast.on{transform:translate(-50%,0)}
+@media(max-width:860px){.about .wrap{grid-template-columns:minmax(0,1fr)}.cake .wrap,.visit .wrap{grid-template-columns:minmax(0,1fr)}.ticket{position:static}}
+@media(max-width:600px){.hero .top{grid-template-columns:minmax(0,1fr)}.cta{justify-content:flex-start}nav a.l{display:none}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<nav><div class="in">
+  <a class="logo" href="#inicio">Flor de Açúcar</a>
+  <a class="l" href="#cardapio">Cardápio</a>
+  <a class="l" href="#bolos">Bolos sob encomenda</a>
+  <a class="l" href="#sobre">Sobre</a>
+  <a class="l" href="#visite">Visite</a>
+  <button class="bagbtn" id="openBag" type="button">Sacola · <span id="bagCount">0</span></button>
+</div></nav>
+
+<header class="band hero" id="inicio"><div class="in">
+  <div class="top">
+    <div>
+      <h1>Doces feitos à mão, todo dia de manhã</h1>
+      <p>Bolos, brigadeiros, tortas e cupcakes saídos do forno da nossa cozinha. Escolha na vitrine, peça pelo WhatsApp e retire fresquinho.</p>
+    </div>
+    <div class="cta">
+      <a class="btn p" href="#cardapio">Ver o cardápio</a>
+      <a class="btn" href="#bolos">Encomendar um bolo</a>
+    </div>
+  </div>
+  <div class="scene" aria-label="Ilustração da vitrine da doceria com bolo de andares, cupcakes, brigadeiros e torta">
+    <svg viewBox="0 0 1200 440" preserveAspectRatio="xMidYMax slice" role="img" aria-hidden="true">
+      <defs>
+        <linearGradient id="glass" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".55"/><stop offset="1" stop-color="#fff" stop-opacity=".05"/></linearGradient>
+        <linearGradient id="wood" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#6b3a24"/><stop offset="1" stop-color="#3a1d12"/></linearGradient>
+        <g id="brig"><circle r="17" fill="#4a2414"/><circle r="17" fill="#2c130a" clip-path="inset(0 0 0 50%)"/><g fill="#ffd3df"><circle cx="-6" cy="-7" r="2"/><circle cx="5" cy="-10" r="2"/><circle cx="8" cy="0" r="2"/><circle cx="-9" cy="3" r="2"/><circle cx="0" cy="6" r="2"/></g><circle cx="-6" cy="-6" r="4" fill="#fff" opacity=".25"/><path d="M-20 14h40l-5 10h-30z" fill="#e23d74"/></g>
+        <g id="cup"><path d="M-30 0h60l-9 46h-42z" fill="#e23d74"/><path d="M-30 0h60l-2 8h-56z" fill="#b3184f"/><path d="M-12 0l-4 46M4 0l-1 46M18 0l-4 46" stroke="#b3184f" stroke-width="3"/><path d="M-34 2c-4-22 12-30 18-30 2-16 30-20 34-2 18 0 22 22 16 32z" fill="#fff4f7"/><path d="M-30-4c8 6 50 6 60-2" stroke="#f3c2d0" stroke-width="5" fill="none"/><circle cx="2" cy="-40" r="9" fill="#d81b4a"/><path d="M2-49c4-8 10-10 12-8" stroke="#2fa889" stroke-width="3" fill="none"/></g>
+      </defs>
+      <rect x="0" y="384" width="1200" height="56" fill="url(#wood)"/>
+      <rect x="40" y="378" width="1120" height="10" rx="4" fill="#8a4c30"/>
+      <!-- bolo de andares -->
+      <g transform="translate(600 0)">
+        <ellipse cx="0" cy="378" rx="170" ry="12" fill="#2c130a" opacity=".35"/>
+        <rect x="-150" y="360" width="300" height="16" rx="8" fill="#f3e6ea"/>
+        <rect x="-130" y="270" width="260" height="94" rx="14" fill="#ffd3df"/>
+        <rect x="-130" y="270" width="80" height="94" rx="14" fill="#fff" opacity=".35"/>
+        <path d="M-130 286c20 22 40 0 65 14s40-10 65 4 45-8 65 6 25-6 30-6v-20h-225z" fill="#fff4f7"/>
+        <rect x="-95" y="190" width="190" height="84" rx="14" fill="#e23d74"/>
+        <rect x="-95" y="190" width="56" height="84" rx="14" fill="#fff" opacity=".22"/>
+        <path d="M-95 204c18 20 34-2 56 12s36-10 58 4 36-8 52 4 18 0 24-4v-22h-190z" fill="#fff4f7"/>
+        <rect x="-62" y="124" width="124" height="70" rx="14" fill="#ffd3df"/>
+        <path d="M-62 138c14 16 28-2 44 10s28-8 44 2 26-6 36 0v-22h-124z" fill="#3a1d12"/>
+        <g fill="#d81b4a"><circle cx="-30" cy="116" r="13"/><circle cx="0" cy="108" r="15"/><circle cx="30" cy="116" r="13"/></g>
+        <g fill="#2fa889"><path d="M-2 94c6-12 14-14 18-10-6 2-10 6-12 12z"/></g>
+        <g fill="#fff" opacity=".6"><circle cx="-4" cy="102" r="3"/><circle cx="-34" cy="111" r="2.5"/></g>
+      </g>
+      <!-- cupcakes esquerda -->
+      <use href="#cup" x="250" y="330"/><use href="#cup" x="340" y="330"/><use href="#cup" x="160" y="330"/>
+      <!-- brigadeiros em bandeja -->
+      <rect x="780" y="360" width="200" height="14" rx="7" fill="#f3e6ea"/>
+      <use href="#brig" x="815" y="334"/><use href="#brig" x="860" y="334"/><use href="#brig" x="905" y="334"/><use href="#brig" x="950" y="334"/>
+      <use href="#brig" x="838" y="300"/><use href="#brig" x="883" y="300"/><use href="#brig" x="928" y="300"/>
+      <!-- torta -->
+      <g transform="translate(1080 0)">
+        <ellipse cx="0" cy="376" rx="90" ry="8" fill="#2c130a" opacity=".3"/>
+        <path d="M-80 330h160l-10 44h-140z" fill="#d99a5b"/>
+        <path d="M-80 330h160l-2 10h-156z" fill="#b8743c"/>
+        <ellipse cx="0" cy="330" rx="80" ry="16" fill="#7a1532"/>
+        <g fill="#d81b4a"><circle cx="-40" cy="326" r="8"/><circle cx="-14" cy="322" r="9"/><circle cx="14" cy="326" r="8"/><circle cx="42" cy="324" r="8"/><circle cx="0" cy="334" r="7"/></g>
+        <path d="M-50 342 0 316 50 342" stroke="#fff4f7" stroke-width="3" fill="none" opacity=".7"/>
+      </g>
+      <!-- placa -->
+      <g transform="translate(100 -10)">
+        <rect x="-40" y="300" width="80" height="54" rx="8" fill="#fff4f7" stroke="#3a1d12" stroke-width="3"/>
+        <text x="0" y="324" text-anchor="middle" font-family="Shrikhand,serif" font-size="16" fill="#e23d74">fresquinho</text>
+        <text x="0" y="344" text-anchor="middle" font-family="Nunito,sans-serif" font-weight="800" font-size="13" fill="#3a1d12">desde 7h</text>
+        <path d="M-20 354v26M20 354v26" stroke="#3a1d12" stroke-width="4"/>
+      </g>
+      <!-- vidro da vitrine -->
+      <path d="M0 0h1200v384H0z" fill="url(#glass)" opacity=".35"/>
+      <path d="M120 0 40 384M180 0 100 384" stroke="#fff" stroke-width="10" opacity=".25"/>
+    </svg>
+  </div>
+</div></header>
+
+<section class="band facts" aria-label="Destaques"><div class="in" style="display:contents">
+  <div><b>Massa caseira</b>Ovos caipiras, manteiga de verdade e chocolate 50% cacau.</div>
+  <div><b>Encomenda em 48h</b>Bolos decorados com pelo menos dois dias de antecedência.</div>
+  <div><b>Retirada ou entrega</b>Entregamos num raio de 5 km. Taxa a partir de R$ 8.</div>
+</div></section>
+
+<section class="band" id="cardapio"><div class="in">
+  <div class="head">
+    <div><h2>Cardápio da vitrine</h2><p class="note" style="margin:8px 0 0">Preços e itens de exemplo, para você trocar pelos da sua doceria.</p></div>
+    <div class="chips" id="chips" role="group" aria-label="Filtrar por categoria"></div>
+  </div>
+  <div class="grid" id="grid"></div>
+</div></section>
+
+<section class="band cake" id="bolos"><div class="in wrap">
+  <div>
+    <h2>Monte o seu bolo</h2>
+    <p>Escolha tamanho, massa e recheio. O preço aparece na hora; depois é só mandar para a gente confirmar.</p>
+    <form id="cakeForm">
+      <fieldset><legend>Tamanho</legend><div class="opts" id="fSize"></div></fieldset>
+      <fieldset><legend>Massa</legend><div class="opts" id="fDough"></div></fieldset>
+      <div><label class="t" for="fFill">Recheio</label><select id="fFill"></select></div>
+      <fieldset><legend>Extras</legend><div class="opts" id="fExtra"></div></fieldset>
+      <div><label class="t" for="fDate">Data de retirada</label><input type="date" id="fDate" required></div>
+      <div><label class="t" for="fMsg">Escrita no bolo (opcional)</label><input type="text" id="fMsg" maxlength="40" placeholder="Parabéns, Ana!"></div>
+    </form>
+  </div>
+  <aside class="ticket" aria-live="polite">
+    <svg id="cakeArt" viewBox="0 0 300 190" aria-hidden="true"></svg>
+    <div class="note">Total estimado</div>
+    <div class="total" id="cakeTotal">R$ 0</div>
+    <ul id="cakeSum"></ul>
+    <button class="btn p" type="button" id="cakeAdd" style="width:100%">Colocar na sacola</button>
+    <p class="note" id="dateWarn" style="margin:10px 0 0"></p>
+  </aside>
+</div></section>
+
+<section class="band about" id="sobre"><div class="in">
+  <h2 style="margin-bottom:20px">Sobre a casa</h2>
+  <div class="wrap">
+    <div><h3>A cozinha</h3><p>Tudo é feito em pequenos lotes, no mesmo dia em que vai para a vitrine. O que sobra à noite vira doação, nunca doce de ontem.</p></div>
+    <div><h3>Os ingredientes</h3><p>Leite condensado de verdade nos brigadeiros, frutas da estação nas tortas e farinha peneirada à mão no pão de ló.</p></div>
+    <div><h3>Restrições</h3><p>Temos opções sem lactose e sem glúten marcadas no cardápio. Produzimos numa cozinha que usa trigo, leite, ovos e castanhas.</p></div>
+  </div>
+</div></section>
+
+<section class="band visit" id="visite"><div class="in wrap">
+  <div>
+    <h2>Venha nos visitar</h2>
+    <p style="font-size:18px">Rua das Flores, 123 · Centro<br>São Paulo, SP</p>
+    <p>WhatsApp: (11) 99999-0000<br>Instagram: @flordeacucar.doces</p>
+    <p class="note" style="color:#d9bfb6">Endereço, telefone e perfil são de exemplo.</p>
+  </div>
+  <div>
+    <h3 style="color:#ff8fb1;margin-bottom:8px">Horário</h3>
+    <table><tbody id="hours"></tbody></table>
+  </div>
+</div></section>
+
+<footer><div class="in"><span>Doceria Flor de Açúcar · Doces artesanais</span><a href="#inicio">Voltar ao topo</a></div></footer>
+
+<aside class="drawer" id="drawer" aria-label="Sacola de pedidos" aria-hidden="true">
+  <div style="display:flex;justify-content:space-between;align-items:center"><h3>Sua sacola</h3><button class="x" id="closeBag" type="button" aria-label="Fechar">×</button></div>
+  <ul id="bagList"></ul>
+  <div class="row" style="font-size:20px;font-weight:800"><span>Total</span><span id="bagTotal">R$ 0,00</span></div>
+  <a class="btn p" id="sendWa" href="#" target="_blank" rel="noopener" style="margin-top:14px">Enviar pedido pelo WhatsApp</a>
+  <button class="btn" id="copyOrder" type="button" style="margin-top:10px">Copiar pedido</button>
+  <button class="chip" id="clearBag" type="button" style="margin-top:10px">Esvaziar sacola</button>
+</aside>
+<div class="toast" id="toast" role="status"></div>
+
+<script>
+{
+const PHONE='5511999990000';
+const menu=[
+ {id:'brig',n:'Brigadeiro gourmet',c:'Docinhos',p:4.5,d:'Chocolate 50% com granulado belga. Unidade.',a:'brig'},
+ {id:'beij',n:'Beijinho de coco',c:'Docinhos',p:4,d:'Coco fresco ralado e cravo. Unidade.',a:'beij'},
+ {id:'camaf',n:'Camafeu de nozes',c:'Docinhos',p:6,d:'Nozes, fondant e meia noz por cima. Unidade.',a:'cama'},
+ {id:'ninho',n:'Brigadeiro de ninho',c:'Docinhos',p:4.5,d:'Leite em pó com morango. Sem glúten.',a:'ninho'},
+ {id:'cupv',n:'Cupcake red velvet',c:'Cupcakes',p:12,d:'Massa aveludada com cobertura de cream cheese.',a:'cup'},
+ {id:'cupc',n:'Cupcake de chocolate',c:'Cupcakes',p:11,d:'Recheio de ganache e cobertura de brigadeiro.',a:'cupc'},
+ {id:'fatia',n:'Fatia de bolo de cenoura',c:'Bolos',p:14,d:'Com calda grossa de chocolate.',a:'fatia'},
+ {id:'pote',n:'Bolo de pote prestígio',c:'Bolos',p:16,d:'Chocolate, coco e ganache em camadas. 250 ml.',a:'pote'},
+ {id:'morango',n:'Torta de morango',c:'Tortas',p:18,d:'Fatia. Creme de baunilha e morangos frescos.',a:'torta'},
+ {id:'limao',n:'Torta de limão',c:'Tortas',p:16,d:'Fatia. Merengue maçaricado na hora.',a:'limao'},
+ {id:'cafe',n:'Café coado',c:'Bebidas',p:7,d:'Grão especial do sul de Minas. 200 ml.',a:'cafe'},
+ {id:'choco',n:'Chocolate quente',c:'Bebidas',p:12,d:'Cremoso, com chantilly. Sem lactose sob pedido.',a:'choco'}
+];
+const art={
+ brig:'<circle cx="100" cy="80" r="34" fill="#4a2414"/><path d="M60 104h80l-10 22H70z" fill="#e23d74"/><g fill="#ffd3df"><circle cx="88" cy="66" r="3"/><circle cx="108" cy="60" r="3"/><circle cx="114" cy="82" r="3"/><circle cx="90" cy="90" r="3"/></g>',
+ beij:'<circle cx="100" cy="80" r="34" fill="#fff4f7"/><path d="M60 104h80l-10 22H70z" fill="#2fa889"/><circle cx="100" cy="48" r="5" fill="#3a1d12"/><g fill="#f3c2d0"><circle cx="86" cy="76" r="3"/><circle cx="112" cy="86" r="3"/></g>',
+ cama:'<ellipse cx="100" cy="86" rx="40" ry="30" fill="#fff4f7"/><path d="M78 72q22-24 44 0q-22 14-44 0z" fill="#a0612f"/><path d="M60 104h80l-10 22H70z" fill="#c9a227"/>',
+ ninho:'<circle cx="100" cy="80" r="34" fill="#fbe9c8"/><path d="M60 104h80l-10 22H70z" fill="#e23d74"/><path d="M100 40c12 0 20 10 14 22-6 10-22 10-28 0-6-12 2-22 14-22z" fill="#d81b4a"/>',
+ cup:'<path d="M66 84h68l-10 50H76z" fill="#8b1a2b"/><path d="M60 86c-4-30 18-40 26-40 4-20 40-20 44 0 20 4 22 30 12 40z" fill="#fff4f7"/><circle cx="104" cy="40" r="9" fill="#d81b4a"/>',
+ cupc:'<path d="M66 84h68l-10 50H76z" fill="#e23d74"/><path d="M60 86c-4-30 18-40 26-40 4-20 40-20 44 0 20 4 22 30 12 40z" fill="#4a2414"/><g fill="#ffd3df"><circle cx="90" cy="60" r="3"/><circle cx="110" cy="56" r="3"/><circle cx="118" cy="72" r="3"/></g>',
+ fatia:'<path d="M40 120l120-30v40l-120 0z" fill="#e8913a"/><path d="M40 120l120-30v10L40 130z" fill="#4a2414"/><path d="M40 90l120 0-120 30z" fill="#4a2414"/>',
+ pote:'<rect x="70" y="36" width="60" height="96" rx="10" fill="#fff" opacity=".6"/><rect x="74" y="44" width="52" height="22" fill="#4a2414"/><rect x="74" y="66" width="52" height="18" fill="#fff4f7"/><rect x="74" y="84" width="52" height="22" fill="#4a2414"/><rect x="74" y="106" width="52" height="20" fill="#fff4f7"/>',
+ torta:'<path d="M40 110l120-40v40z" fill="#d99a5b"/><path d="M40 110l120-40v14L40 124z" fill="#fff4f7"/><g fill="#d81b4a"><circle cx="90" cy="88" r="9"/><circle cx="120" cy="80" r="9"/><circle cx="146" cy="72" r="8"/></g><path d="M40 124l120-26v24H40z" fill="#b8743c"/>',
+ limao:'<path d="M40 110l120-40v40z" fill="#d99a5b"/><path d="M40 110l120-40v14L40 124z" fill="#f4e04d"/><path d="M60 100q20-30 40-20q20-30 40-20q16-4 20 10L40 110z" fill="#fff4f7"/><path d="M40 124l120-26v24H40z" fill="#b8743c"/>',
+ cafe:'<path d="M66 64h68v40a30 30 0 0 1-30 30h-8a30 30 0 0 1-30-30z" fill="#fff4f7"/><path d="M134 76h10a12 12 0 0 1 0 24h-10" stroke="#fff4f7" stroke-width="8" fill="none"/><ellipse cx="100" cy="66" rx="32" ry="6" fill="#4a2414"/><path d="M90 50c-6-8 6-12 0-20M110 50c-6-8 6-12 0-20" stroke="#f3c2d0" stroke-width="4" fill="none"/>',
+ choco:'<path d="M66 64h68v40a30 30 0 0 1-30 30h-8a30 30 0 0 1-30-30z" fill="#e23d74"/><path d="M134 76h10a12 12 0 0 1 0 24h-10" stroke="#e23d74" stroke-width="8" fill="none"/><path d="M62 64c0-22 76-22 76 0z" fill="#fff4f7"/>'
+};
+const hours=[['Segunda','Fechado'],['Terça a sexta','7h às 19h'],['Sábado','8h às 18h'],['Domingo','8h às 13h']];
+const sizes=[{n:'P · 10 fatias',v:'P',p:90},{n:'M · 20 fatias',v:'M',p:160},{n:'G · 35 fatias',v:'G',p:260}];
+const doughs=[{n:'Baunilha',c:'#f6d58e'},{n:'Chocolate',c:'#4a2414'},{n:'Red velvet',c:'#9b1b30'},{n:'Cenoura',c:'#e8913a'}];
+const fills=[['Brigadeiro',0],['Ninho com morango',15],['Doce de leite com nozes',20],['Prestígio',10],['Limão siciliano',10]];
+const extras=[['Frutas vermelhas por cima',25],['Topo de papel personalizado',18],['Versão sem lactose',20]];
+const $=s=>document.querySelector(s);
+const brl=v=>v.toLocaleString('pt-BR',{style:'currency',currency:'BRL'});
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+
+let bag={};
+try{bag=JSON.parse(localStorage.getItem('fda-bag')||'{}')||{}}catch(e){bag={}}
+const save=()=>{try{localStorage.setItem('fda-bag',JSON.stringify(bag))}catch(e){}};
+
+const cats=['Tudo',...new Set(menu.map(m=>m.c))];
+let cat='Tudo';
+const drawChips=()=>{$('#chips').innerHTML=cats.map(c=>`<button class="chip" type="button" data-c="${c}" aria-pressed="${c===cat}">${c}</button>`).join('')};
+const drawGrid=()=>{
+  $('#grid').innerHTML=menu.filter(m=>cat==='Tudo'||m.c===cat).map(m=>`<article class="item">
+    <svg viewBox="0 0 200 150" preserveAspectRatio="xMidYMid meet" aria-hidden="true">${art[m.a]}</svg>
+    <div class="b"><h3>${m.n}</h3><p>${m.d}</p>
+    <div class="row"><span class="price">${brl(m.p)}</span><button class="add" type="button" data-id="${m.id}" aria-label="Adicionar ${m.n}">+ Adicionar</button></div></div></article>`).join('')};
+$('#chips').addEventListener('click',e=>{const b=e.target.closest('[data-c]');if(!b)return;cat=b.dataset.c;drawChips();drawGrid()});
+$('#grid').addEventListener('click',e=>{const b=e.target.closest('[data-id]');if(!b)return;const m=menu.find(x=>x.id===b.dataset.id);addItem(m.id,m.n,m.p);});
+
+const toast=t=>{const el=$('#toast');el.textContent=t;el.classList.add('on');clearTimeout(toast.h);toast.h=setTimeout(()=>el.classList.remove('on'),1800)};
+const addItem=(id,n,p)=>{bag[id]=bag[id]?{...bag[id],q:bag[id].q+1}:{n,p,q:1};save();drawBag();toast(n+' na sacola')};
+
+const orderText=()=>{const l=Object.values(bag).map(i=>`${i.q}x ${i.n} (${brl(i.p*i.q)})`);return 'Olá! Quero fazer um pedido:\n'+l.join('\n')+'\nTotal: '+brl(total())};
+const total=()=>Object.values(bag).reduce((s,i)=>s+i.p*i.q,0);
+const drawBag=()=>{
+  const items=Object.entries(bag);
+  $('#bagCount').textContent=items.reduce((s,[,i])=>s+i.q,0);
+  $('#bagList').innerHTML=items.length?items.map(([k,i])=>`<li><div><b>${esc(i.n)}</b><div class="note">${brl(i.p)} cada</div></div>
+    <div class="qty"><button type="button" data-k="${esc(k)}" data-d="-1" aria-label="Menos">−</button><span>${i.q}</span><button type="button" data-k="${esc(k)}" data-d="1" aria-label="Mais">+</button></div></li>`).join(''):'<li class="empty">A sacola está vazia. Que tal um brigadeiro?</li>';
+  $('#bagTotal').textContent=brl(total());
+  $('#sendWa').href=items.length?'https://wa.me/'+PHONE+'?text='+encodeURIComponent(orderText()):'#cardapio';
+};
+$('#bagList').addEventListener('click',e=>{const b=e.target.closest('[data-k]');if(!b)return;const k=b.dataset.k;bag[k].q+=+b.dataset.d;if(bag[k].q<=0)delete bag[k];save();drawBag()});
+const openBag=o=>{$('#drawer').classList.toggle('open',o);$('#drawer').setAttribute('aria-hidden',!o)};
+$('#openBag').addEventListener('click',()=>openBag(true));
+$('#closeBag').addEventListener('click',()=>openBag(false));
+document.addEventListener('keydown',e=>{if(e.key==='Escape')openBag(false)});
+$('#clearBag').addEventListener('click',()=>{bag={};save();drawBag()});
+$('#copyOrder').addEventListener('click',async()=>{try{await navigator.clipboard.writeText(orderText());toast('Pedido copiado')}catch(e){toast('Não deu para copiar aqui')}});
+$('#sendWa').addEventListener('click',e=>{if(!Object.keys(bag).length){e.preventDefault();openBag(false);location.hash='cardapio'}});
+
+/* monte seu bolo */
+$('#fSize').innerHTML=sizes.map((s,i)=>`<label><input type="radio" name="size" value="${i}" ${i===1?'checked':''}>${s.n} · ${brl(s.p)}</label>`).join('');
+$('#fDough').innerHTML=doughs.map((d,i)=>`<label><input type="radio" name="dough" value="${i}" ${i===1?'checked':''}>${d.n}</label>`).join('');
+$('#fFill').innerHTML=fills.map((f,i)=>`<option value="${i}" ${i===1?'selected':''}>${f[0]}${f[1]?' (+'+brl(f[1])+')':''}</option>`).join('');
+$('#fExtra').innerHTML=extras.map((x,i)=>`<label><input type="checkbox" value="${i}" ${i===0?'checked':''}>${x[0]} (+${brl(x[1])})</label>`).join('');
+const pad=n=>String(n).padStart(2,'0');
+const ymd=d=>`${d.getFullYear()}-${pad(d.getMonth()+1)}-${pad(d.getDate())}`;
+const minD=new Date();minD.setDate(minD.getDate()+2);
+$('#fDate').min=ymd(minD);$('#fDate').value=ymd(minD);
+
+const cake=()=>{
+  const s=sizes[+document.querySelector('[name=size]:checked').value];
+  const d=doughs[+document.querySelector('[name=dough]:checked').value];
+  const f=fills[+$('#fFill').value];
+  const ex=[...document.querySelectorAll('#fExtra input:checked')].map(i=>extras[+i.value]);
+  const mult=s.v==='P'?1:s.v==='M'?1.5:2.2;
+  const p=s.p+Math.round(f[1]*mult)+ex.reduce((a,x)=>a+x[1],0);
+  return {s,d,f,ex,p,date:$('#fDate').value,msg:$('#fMsg').value.trim()};
+};
+const drawCake=()=>{
+  const c=cake();
+  const tiers=c.s.v==='P'?1:c.s.v==='M'?2:3;
+  let g='<ellipse cx="150" cy="180" rx="120" ry="8" fill="#3a1d12" opacity=".18"/><rect x="30" y="168" width="240" height="12" rx="6" fill="#f3e6ea"/>';
+  let y=168;
+  for(let t=0;t<tiers;t++){const w=200-t*50,h=44;y-=h;
+    g+=`<rect x="${150-w/2}" y="${y}" width="${w}" height="${h}" rx="10" fill="${c.d.c}"/><rect x="${150-w/2}" y="${y}" width="${w}" height="12" rx="6" fill="#fff4f7"/><path d="M${150-w/2} ${y+12} q${w/8} 14 ${w/4} 0 t${w/4} 0 t${w/4} 0 t${w/4} 0" fill="#fff4f7"/>`;}
+  if(c.ex.some(x=>x[0].startsWith('Frutas')))g+=`<g fill="#d81b4a"><circle cx="135" cy="${y-6}" r="8"/><circle cx="152" cy="${y-9}" r="9"/><circle cx="168" cy="${y-6}" r="7"/></g><circle cx="${144}" cy="${y-8}" r="5" fill="#5b2a86"/>`;
+  if(c.ex.some(x=>x[0].startsWith('Topo')))g+=`<path d="M150 ${y-4}v-34" stroke="#3a1d12" stroke-width="2"/><rect x="128" y="${y-58}" width="44" height="26" rx="6" fill="#2fa889"/><text x="150" y="${y-40}" text-anchor="middle" font-family="Nunito" font-weight="800" font-size="11" fill="#fff">festa!</text>`;
+  $('#cakeArt').innerHTML=g;
+  $('#cakeTotal').textContent=brl(c.p);
+  const dt=c.date?new Date(c.date+'T12:00:00').toLocaleDateString('pt-BR',{weekday:'long',day:'numeric',month:'long'}):'escolha uma data';
+  $('#cakeSum').innerHTML=[`Bolo ${c.s.n}, massa de ${c.d.n.toLowerCase()}`,`Recheio: ${c.f[0]}`,...c.ex.map(x=>x[0]),`Retirada: ${dt}`,c.msg?`Escrita: “${esc(c.msg)}”`:''].filter(Boolean).map(x=>`<li>${x}</li>`).join('');
+  const day=c.date?new Date(c.date+'T12:00:00').getDay():-1;
+  $('#dateWarn').textContent=c.date&&c.date<ymd(minD)?'Precisamos de pelo menos 2 dias para preparar o bolo.':day===1?'Às segundas a loja fica fechada. Escolha outro dia.':'';
+  return c;
+};
+$('#cakeForm').addEventListener('input',drawCake);
+$('#cakeForm').addEventListener('change',drawCake);
+$('#cakeForm').addEventListener('submit',e=>e.preventDefault());
+$('#cakeAdd').addEventListener('click',()=>{const c=drawCake();if($('#dateWarn').textContent){toast('Confira a data');return}
+  const n=`Bolo ${c.s.v} ${c.d.n} com ${c.f[0]}${c.ex.length?' + '+c.ex.map(x=>x[0].toLowerCase()).join(', '):''} · retirada ${c.date.split('-').reverse().join('/')}${c.msg?' · escrita “'+c.msg+'”':''}`;
+  addItem('bolo-'+Date.now(),n,c.p);openBag(true)});
+
+$('#hours').innerHTML=hours.map(h=>`<tr><td>${h[0]}</td><td>${h[1]}</td></tr>`).join('');
+drawChips();drawGrid();drawBag();drawCake();
+}
+</script>
+</body>
+</html>
