@@ -103,7 +103,7 @@ def main():
     W, H = 1080, 1920
     enc = subprocess.Popen(["ffmpeg", "-v", "error", "-y", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-r", str(fps), "-i", "-",
         "-i", str(wav), "-map", "0:v", "-map", "1:a", "-vf", f"scale={a.largura}:-2:flags=lanczos",
-        "-c:v", "libx264", "-crf", "18", "-preset", "medium", "-pix_fmt", "yuv420p", "-profile:v", "high",
+        "-c:v", "libx264", "-crf", "15", "-preset", "slow", "-pix_fmt", "yuv420p", "-profile:v", "high",
         "-c:a", "aac", "-b:a", "192k", "-ar", str(SR), "-movflags", "+faststart", "-shortest", str(out)], stdin=subprocess.PIPE)
     mo = rgba(a.motion) if a.motion else None; lg = rgba(a.legenda) if a.legenda else None
     tr = rgba(a.tras) if a.tras else None; fr_ = rgba(a.frente) if a.frente else None

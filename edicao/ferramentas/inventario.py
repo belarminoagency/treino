@@ -38,10 +38,17 @@ def main(pasta):
     for it in itens:
         b = next(x for x in d["brutos"] if x["arquivo"] == it["arquivo"])
         esp = b.get("espelhar", d.get("espelhar"))  # por arquivo: gravação de tela não espelha
-        vf = f"fps={alvo},scale='if(gt(iw,1080),1080,iw)':-2" + (",hflip" if esp else "")
+        # vídeo HDR (HLG/PQ, comum em celular): converter para SDR com tonemapping, senão a imagem sai lavada e clara demais
+        cor = subprocess.run(["ffprobe", "-v", "error", "-select_streams", "v", "-show_entries", "stream=color_transfer", "-of", "csv=p=0", str(pasta / "Brutos" / it["arquivo"])], capture_output=True, text=True).stdout.strip().strip(",").split("\n")[0].strip(",")
+        tm = ""
+        if cor in ("arib-std-b67", "smpte2084"):
+            tm = (f"zscale=tin={cor}:min=bt2020nc:pin=bt2020:rin=tv:t=linear:npl=203,format=gbrpf32le,zscale=p=bt709,"
+                  "tonemap=tonemap=mobius:param=0.3:desat=0,zscale=t=bt709:m=bt709:r=tv,format=yuv420p,")
+            it["hdr"] = cor
+        vf = tm + f"fps={alvo},scale='if(gt(iw,1080),1080,iw)':-2" + (",hflip" if esp else "")
         src = pasta / "Brutos" / it["arquivo"]; stem = Path(it["arquivo"]).stem
         trab = out / f"{stem}_trab.mp4"
-        subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", str(src), "-vf", vf, "-fps_mode", "cfr",
+        subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", str(src), "-vf", vf, "-fps_mode", "cfr", "-color_primaries", "bt709", "-color_trc", "bt709", "-colorspace", "bt709",
                         "-c:v", "libx264", "-crf", "14", "-preset", "medium", "-pix_fmt", "yuv420p",
                         "-c:a", "aac", "-b:a", "256k", "-ar", "48000", str(trab)], check=True)
         subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", str(trab), "-vn", "-ac", "1", "-ar", "16000", str(out / f"{stem}_16k.wav")], check=True)

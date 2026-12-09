@@ -69,6 +69,7 @@
     "fps_medio": 30.0,
     "vfr": false,
     "audio": true,
+    "hdr": "arib-std-b67",
     "trabalho": "_CLAUDE/midia/bruto01_trab.mp4",
     "duracao_trab": 8.916
    },
@@ -81,6 +82,7 @@
     "fps_medio": 30.0,
     "vfr": false,
     "audio": true,
+    "hdr": "arib-std-b67",
     "trabalho": "_CLAUDE/midia/bruto02_trab.mp4",
     "duracao_trab": 9.15
    },
@@ -117,6 +119,7 @@
     "fps_medio": 30.0,
     "vfr": false,
     "audio": true,
+    "hdr": "arib-std-b67",
     "trabalho": "_CLAUDE/midia/bruto05_trab.mp4",
     "duracao_trab": 9.833333
    }
@@ -1471,10 +1474,8 @@
   "obs": "cartões no alto (parede) + tela dividida com a gravação de tela"
  },
  "final": {
-  "versao": 1,
-  "arquivo": "Renders/2026-12-08_Video02_final_v01.mp4",
-  "duracao": 36.67,
-  "loudness": "-14,6 LUFS",
-  "sfx": "nenhum (pedido)"
+  "versao": 2,
+  "arquivo": "Renders/2026-12-08_Video02_final_v02.mp4",
+  "obs": "HDR (HLG) convertido com tonemapping; v01 ficou clara/lavada"
  }
 }
