@@ -1474,8 +1474,8 @@
   "obs": "cartões no alto (parede) + tela dividida com a gravação de tela"
  },
  "final": {
-  "versao": 2,
-  "arquivo": "Renders/2026-12-08_Video02_final_v02.mp4",
-  "obs": "HDR (HLG) convertido com tonemapping; v01 ficou clara/lavada"
+  "versao": 3,
+  "arquivo": "Renders/2026-12-08_Video02_final_v03.mp4",
+  "obs": "HDR com tonemap hable npl 400: brilho igual aos clipes SDR"
  }
 }
