@@ -1,0 +1,9 @@
+{"fechado":1.12,"lenta":0.035,"ancora":[540,760],
+ "trocas":["s002","s004","s006","s007","s008"],
+ "movimentos":[
+  {"id":"cam01","tipo":"punch","t":6.38,"mais":0.06,"dur":0.3,"obs":"'1 tarde'"},
+  {"id":"cam02","tipo":"punch","t":10.61,"mais":0.05,"dur":0.3,"obs":"'Claude'"},
+  {"id":"cam03","tipo":"enquadra","t":15.4,"ate":22.6,"dx":0,"dy":-330,"dur":0.4,"obs":"tela dividida: rosto sobe"},
+  {"id":"cam04","tipo":"punch","t":26.59,"mais":0.07,"dur":0.3,"obs":"'mais dinheiro'"},
+  {"id":"cam05","tipo":"punch","t":29.27,"mais":0.05,"dur":0.3,"obs":"'EU QUERO'"}
+ ]}

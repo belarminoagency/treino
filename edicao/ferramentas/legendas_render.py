@@ -36,7 +36,7 @@ def main(pasta, *args):
         at = args[args.index("--snapshot") + 1]
         subprocess.run(hf(d) + ["snapshot", "--at", at], cwd=proj)
     if "--render" in args:
-        out = pasta / "Renders" / f"{d['projeto']}_legendas_v{lg['versao']:02d}.mov"
+        out = pasta.resolve() / "Renders" / f"{d['projeto']}_legendas_v{lg['versao']:02d}.mov"
         subprocess.run(hf(d) + ["render", "--format", "mov", "--fps", str(fps), "-o", str(out), "--quiet"], cwd=proj, check=True)
         print(out)
 

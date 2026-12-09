@@ -89,7 +89,7 @@ def main(pasta, mov):
     out = pasta / "_CLAUDE" / "camera"; out.mkdir(parents=True, exist_ok=True)
     (out / "keyframes.json").write_text(json.dumps({"fps": fps, "ancora": m.get("ancora", [540, 800]), "quadros": quadros}), encoding="utf-8")
     d = estado.ler(pasta)
-    d["camera"].update({"planos": planos, "movimentos": m["movimentos"], "fechado": fe, "lenta": lenta, "keyframes": "_CLAUDE/camera/keyframes.json"})
+    d.setdefault("camera", {}).update({"planos": planos, "movimentos": m["movimentos"], "fechado": fe, "lenta": lenta, "keyframes": "_CLAUDE/camera/keyframes.json"})
     estado.gravar(pasta, d)
     print(f"{N} quadros; planos: " + " ".join(f"{k}:{v[0]}" for k, v in planos.items()))
     for a in avisos: print("AVISO:", a)

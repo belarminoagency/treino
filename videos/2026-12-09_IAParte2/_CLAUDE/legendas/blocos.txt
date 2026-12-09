@@ -1,0 +1,43 @@
+lg01 [00:00.28] Ganhando | dinheiro
+lg02 [00:01.30] com | IA
+lg03 [00:01.98] parte | 2
+lg04 [00:03.06] Um | site
+lg05 [00:03.78] que | eu | levava
+lg06 [00:04.30] dias | pra | fazer
+lg07 [00:05.48] onde | eu | faço
+lg08 [00:06.06] em | uma | tarde
+lg09 [00:07.32] Toda | loja | precisa
+lg10 [00:08.58] de | um | site
+lg11 [00:09.71] O | nome | dela
+lg12 [00:10.49] é | Claude
+lg13 [00:11.17] você | explica
+lg14 [00:11.77] o | site
+lg15 [00:12.05] que | você | quer
+lg16 [00:12.73] com | algumas | palavras
+lg17 [00:13.63] e | ela | monta
+lg18 [00:14.39] a | base
+lg19 [00:14.65] pra | você
+lg20 [00:15.59] eu | pedi
+lg21 [00:15.93] um | site
+lg22 [00:16.23] pra | uma | doceria
+lg23 [00:16.99] com | cardápio
+lg24 [00:18.03] fotos | e | botão
+lg25 [00:18.75] pro | WhatsApp
+lg26 [00:19.19] e | tá | aqui
+lg27 [00:20.27] Aí | eu | só
+lg28 [00:20.67] ajusto | os | detalhes
+lg29 [00:21.57] e | coloco
+lg30 [00:21.99] no | ar
+lg31 [00:22.78] Quanto | mais | rápido
+lg32 [00:23.84] você | entrega
+lg33 [00:24.74] mais | cliente | você
+lg34 [00:25.44] atende
+lg35 [00:26.23] Mais | dinheiro | entra
+lg36 [00:27.19] na | sua | conta
+lg37 [00:28.59] Comenta | eu | quero
+lg38 [00:29.65] que | eu | te
+lg39 [00:29.95] mando | passo
+lg40 [00:30.37] a | passo
+lg41 [00:31.38] E | já | segue
+lg42 [00:32.32] porque | em | breve
+lg43 [00:32.98] tem | parte | 3

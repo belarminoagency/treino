@@ -46,11 +46,11 @@
  "etapas": {
   "iniciar": "concluido",
   "preparar": "concluido",
-  "cortes": "pendente",
-  "legendas": "pendente",
-  "motion_mapa": "pendente",
-  "motion_render": "pendente",
-  "camera": "pendente",
+  "cortes": "concluido",
+  "legendas": "concluido",
+  "motion_mapa": "concluido",
+  "motion_render": "concluido",
+  "camera": "concluido",
   "sfx": "nao_precisa",
   "final": "pendente"
  },
@@ -239,5 +239,1073 @@
    ]
   ]
  },
- "notas_edicao": []
+ "notas_edicao": [],
+ "cortes": {
+  "versao": 1,
+  "fps": 30,
+  "segmentos": [
+   {
+    "id": "s001",
+    "arquivo": "bruto01.mp4",
+    "ini": 1.2667,
+    "fim": 4.1333,
+    "frame_ini": 38,
+    "frame_fim": 124,
+    "texto": "Ganhando dinheiro com IA, parte 2",
+    "obs": "série"
+   },
+   {
+    "id": "s002",
+    "arquivo": "bruto02.mp4",
+    "ini": 2.0667,
+    "fim": 6.3,
+    "frame_ini": 62,
+    "frame_fim": 189,
+    "texto": "Um site que eu levava dias pra fazer, onde eu faço em uma tarde",
+    "obs": "gancho"
+   },
+   {
+    "id": "s003",
+    "arquivo": "bruto06.mp4",
+    "ini": 2.2333,
+    "fim": 4.6667,
+    "frame_ini": 67,
+    "frame_fim": 140,
+    "texto": "Toda loja precisa de um site",
+    "obs": ""
+   },
+   {
+    "id": "s004",
+    "arquivo": "bruto03.mp4",
+    "ini": 2.3333,
+    "fim": 8.2,
+    "frame_ini": 70,
+    "frame_fim": 246,
+    "texto": "O nome dela é Claude, você explica o site que você quer com algumas palavras e ela monta a base pra você",
+    "obs": ""
+   },
+   {
+    "id": "s005",
+    "arquivo": "bruto05.mp4",
+    "ini": 2.0,
+    "fim": 9.2,
+    "frame_ini": 60,
+    "frame_fim": 276,
+    "texto": "eu pedi um site pra uma doceria com cardápio, fotos e botão pro WhatsApp e tá aqui. Aí eu só ajusto os detalhes e coloco no ar.",
+    "obs": "demonstração"
+   },
+   {
+    "id": "s006",
+    "arquivo": "bruto06.mp4",
+    "ini": 5.7333,
+    "fim": 9.3667,
+    "frame_ini": 172,
+    "frame_fim": 281,
+    "texto": "Quanto mais rápido você entrega, mais cliente você atende",
+    "obs": "take 1"
+   },
+   {
+    "id": "s007",
+    "arquivo": "bruto06.mp4",
+    "ini": 46.3,
+    "fim": 48.4667,
+    "frame_ini": 1389,
+    "frame_fim": 1454,
+    "texto": "Mais dinheiro entra na sua conta",
+    "obs": "final do take 4"
+   },
+   {
+    "id": "s008",
+    "arquivo": "bruto04.mp4",
+    "ini": 1.2667,
+    "fim": 4.0667,
+    "frame_ini": 38,
+    "frame_fim": 122,
+    "texto": "Comenta eu quero que eu te mando passo a passo",
+    "obs": "CTA"
+   },
+   {
+    "id": "s009",
+    "arquivo": "bruto04.mp4",
+    "ini": 9.9333,
+    "fim": 12.7333,
+    "frame_ini": 298,
+    "frame_fim": 382,
+    "texto": "E já segue porque em breve tem parte 3",
+    "obs": "CTA"
+   }
+  ],
+  "duracao": 34.0
+ },
+ "marcadores": [],
+ "legendas": {
+  "versao": 1,
+  "cortes_versao": 1,
+  "duracao": 34.0,
+  "blocos": [
+   {
+    "id": "lg01",
+    "palavras": [
+     {
+      "w": "Ganhando",
+      "t": "Ganhando",
+      "ini": 0.283,
+      "fim": 1.023
+     },
+     {
+      "w": "dinheiro",
+      "t": "dinheiro",
+      "ini": 1.023,
+      "fim": 1.303
+     }
+    ],
+    "destaque": 1
+   },
+   {
+    "id": "lg02",
+    "palavras": [
+     {
+      "w": "com",
+      "t": "com",
+      "ini": 1.303,
+      "fim": 1.543
+     },
+     {
+      "w": "IA,",
+      "t": "IA",
+      "ini": 1.543,
+      "fim": 1.783
+     }
+    ],
+    "destaque": 1
+   },
+   {
+    "id": "lg03",
+    "palavras": [
+     {
+      "w": "parte",
+      "t": "parte",
+      "ini": 1.983,
+      "fim": 2.263
+     },
+     {
+      "w": "2",
+      "t": "2",
+      "ini": 2.263,
+      "fim": 2.523
+     }
+    ]
+   },
+   {
+    "id": "lg04",
+    "palavras": [
+     {
+      "w": "Um",
+      "t": "Um",
+      "ini": 3.06,
+      "fim": 3.54
+     },
+     {
+      "w": "site",
+      "t": "site",
+      "ini": 3.54,
+      "fim": 3.78
+     }
+    ]
+   },
+   {
+    "id": "lg05",
+    "palavras": [
+     {
+      "w": "que",
+      "t": "que",
+      "ini": 3.78,
+      "fim": 3.92
+     },
+     {
+      "w": "eu",
+      "t": "eu",
+      "ini": 3.92,
+      "fim": 3.98
+     },
+     {
+      "w": "levava",
+      "t": "levava",
+      "ini": 3.98,
+      "fim": 4.3
+     }
+    ]
+   },
+   {
+    "id": "lg06",
+    "palavras": [
+     {
+      "w": "dias",
+      "t": "dias",
+      "ini": 4.3,
+      "fim": 4.68
+     },
+     {
+      "w": "pra",
+      "t": "pra",
+      "ini": 4.68,
+      "fim": 4.9
+     },
+     {
+      "w": "fazer,",
+      "t": "fazer",
+      "ini": 4.9,
+      "fim": 5.32
+     }
+    ],
+    "destaque": 0
+   },
+   {
+    "id": "lg07",
+    "palavras": [
+     {
+      "w": "onde",
+      "t": "hoje",
+      "ini": 5.48,
+      "fim": 5.7
+     },
+     {
+      "w": "eu",
+      "t": "eu",
+      "ini": 5.7,
+      "fim": 5.78
+     },
+     {
+      "w": "faço",
+      "t": "faço",
+      "ini": 5.78,
+      "fim": 6.06
+     }
+    ]
+   },
+   {
+    "id": "lg08",
+    "palavras": [
+     {
+      "w": "em",
+      "t": "em",
+      "ini": 6.06,
+      "fim": 6.22
+     },
+     {
+      "w": "uma",
+      "t": "uma",
+      "ini": 6.22,
+      "fim": 6.38
+     },
+     {
+      "w": "tarde",
+      "t": "tarde",
+      "ini": 6.38,
+      "fim": 6.78
+     }
+    ],
+    "destaque": 2
+   },
+   {
+    "id": "lg09",
+    "palavras": [
+     {
+      "w": "Toda",
+      "t": "Toda",
+      "ini": 7.317,
+      "fim": 7.897
+     },
+     {
+      "w": "loja",
+      "t": "loja",
+      "ini": 7.897,
+      "fim": 8.117
+     },
+     {
+      "w": "precisa",
+      "t": "precisa",
+      "ini": 8.117,
+      "fim": 8.577
+     }
+    ]
+   },
+   {
+    "id": "lg10",
+    "palavras": [
+     {
+      "w": "de",
+      "t": "de",
+      "ini": 8.577,
+      "fim": 8.777
+     },
+     {
+      "w": "um",
+      "t": "um",
+      "ini": 8.777,
+      "fim": 8.857
+     },
+     {
+      "w": "site",
+      "t": "site",
+      "ini": 8.857,
+      "fim": 9.197
+     }
+    ],
+    "destaque": 2
+   },
+   {
+    "id": "lg11",
+    "palavras": [
+     {
+      "w": "O",
+      "t": "O",
+      "ini": 9.71,
+      "fim": 10.13
+     },
+     {
+      "w": "nome",
+      "t": "nome",
+      "ini": 10.13,
+      "fim": 10.33
+     },
+     {
+      "w": "dela",
+      "t": "dela",
+      "ini": 10.33,
+      "fim": 10.49
+     }
+    ]
+   },
+   {
+    "id": "lg12",
+    "palavras": [
+     {
+      "w": "é",
+      "t": "é",
+      "ini": 10.49,
+      "fim": 10.61
+     },
+     {
+      "w": "Claude,",
+      "t": "Claude",
+      "ini": 10.61,
+      "fim": 11.01
+     }
+    ],
+    "destaque": 1
+   },
+   {
+    "id": "lg13",
+    "palavras": [
+     {
+      "w": "você",
+      "t": "você",
+      "ini": 11.17,
+      "fim": 11.41
+     },
+     {
+      "w": "explica",
+      "t": "explica",
+      "ini": 11.41,
+      "fim": 11.77
+     }
+    ]
+   },
+   {
+    "id": "lg14",
+    "palavras": [
+     {
+      "w": "o",
+      "t": "o",
+      "ini": 11.77,
+      "fim": 11.85
+     },
+     {
+      "w": "site",
+      "t": "site",
+      "ini": 11.85,
+      "fim": 12.05
+     }
+    ]
+   },
+   {
+    "id": "lg15",
+    "palavras": [
+     {
+      "w": "que",
+      "t": "que",
+      "ini": 12.05,
+      "fim": 12.19
+     },
+     {
+      "w": "você",
+      "t": "você",
+      "ini": 12.19,
+      "fim": 12.39
+     },
+     {
+      "w": "quer",
+      "t": "quer",
+      "ini": 12.39,
+      "fim": 12.73
+     }
+    ]
+   },
+   {
+    "id": "lg16",
+    "palavras": [
+     {
+      "w": "com",
+      "t": "com",
+      "ini": 12.73,
+      "fim": 12.91
+     },
+     {
+      "w": "algumas",
+      "t": "algumas",
+      "ini": 12.91,
+      "fim": 13.13
+     },
+     {
+      "w": "palavras",
+      "t": "palavras",
+      "ini": 13.13,
+      "fim": 13.63
+     }
+    ],
+    "destaque": 2
+   },
+   {
+    "id": "lg17",
+    "palavras": [
+     {
+      "w": "e",
+      "t": "e",
+      "ini": 13.63,
+      "fim": 13.93
+     },
+     {
+      "w": "ela",
+      "t": "ela",
+      "ini": 13.93,
+      "fim": 14.07
+     },
+     {
+      "w": "monta",
+      "t": "monta",
+      "ini": 14.07,
+      "fim": 14.39
+     }
+    ],
+    "destaque": 2
+   },
+   {
+    "id": "lg18",
+    "palavras": [
+     {
+      "w": "a",
+      "t": "a",
+      "ini": 14.39,
+      "fim": 14.47
+     },
+     {
+      "w": "base",
+      "t": "base",
+      "ini": 14.47,
+      "fim": 14.65
+     }
+    ],
+    "destaque": 1
+   },
+   {
+    "id": "lg19",
+    "palavras": [
+     {
+      "w": "pra",
+      "t": "pra",
+      "ini": 14.65,
+      "fim": 14.79
+     },
+     {
+      "w": "você",
+      "t": "você",
+      "ini": 14.79,
+      "fim": 15.07
+     }
+    ]
+   },
+   {
+    "id": "lg20",
+    "palavras": [
+     {
+      "w": "eu",
+      "t": "eu",
+      "ini": 15.59,
+      "fim": 15.69
+     },
+     {
+      "w": "pedi",
+      "t": "pedi",
+      "ini": 15.69,
+      "fim": 15.93
+     }
+    ],
+    "y": 870
+   },
+   {
+    "id": "lg21",
+    "palavras": [
+     {
+      "w": "um",
+      "t": "um",
+      "ini": 15.93,
+      "fim": 16.01
+     },
+     {
+      "w": "site",
+      "t": "site",
+      "ini": 16.01,
+      "fim": 16.23
+     }
+    ],
+    "y": 870
+   },
+   {
+    "id": "lg22",
+    "palavras": [
+     {
+      "w": "pra",
+      "t": "pra",
+      "ini": 16.23,
+      "fim": 16.37
+     },
+     {
+      "w": "uma",
+      "t": "uma",
+      "ini": 16.37,
+      "fim": 16.51
+     },
+     {
+      "w": "doceria",
+      "t": "doceria",
+      "ini": 16.51,
+      "fim": 16.99
+     }
+    ],
+    "destaque": 2,
+    "y": 870
+   },
+   {
+    "id": "lg23",
+    "palavras": [
+     {
+      "w": "com",
+      "t": "com",
+      "ini": 16.99,
+      "fim": 17.13
+     },
+     {
+      "w": "cardápio,",
+      "t": "cardápio",
+      "ini": 17.13,
+      "fim": 17.89
+     }
+    ],
+    "destaque": 1,
+    "y": 870
+   },
+   {
+    "id": "lg24",
+    "palavras": [
+     {
+      "w": "fotos",
+      "t": "fotos",
+      "ini": 18.03,
+      "fim": 18.33
+     },
+     {
+      "w": "e",
+      "t": "e",
+      "ini": 18.33,
+      "fim": 18.49
+     },
+     {
+      "w": "botão",
+      "t": "botão",
+      "ini": 18.49,
+      "fim": 18.75
+     }
+    ],
+    "destaque": 0,
+    "y": 870
+   },
+   {
+    "id": "lg25",
+    "palavras": [
+     {
+      "w": "pro",
+      "t": "pro",
+      "ini": 18.75,
+      "fim": 18.91
+     },
+     {
+      "w": "WhatsApp",
+      "t": "WhatsApp",
+      "ini": 18.91,
+      "fim": 19.19
+     }
+    ],
+    "destaque": 1,
+    "y": 870
+   },
+   {
+    "id": "lg26",
+    "palavras": [
+     {
+      "w": "e",
+      "t": "e",
+      "ini": 19.19,
+      "fim": 19.51
+     },
+     {
+      "w": "tá",
+      "t": "tá",
+      "ini": 19.51,
+      "fim": 19.63
+     },
+     {
+      "w": "aqui.",
+      "t": "aqui",
+      "ini": 19.63,
+      "fim": 19.87
+     }
+    ],
+    "y": 870
+   },
+   {
+    "id": "lg27",
+    "palavras": [
+     {
+      "w": "Aí",
+      "t": "Aí",
+      "ini": 20.27,
+      "fim": 20.39
+     },
+     {
+      "w": "eu",
+      "t": "eu",
+      "ini": 20.39,
+      "fim": 20.49
+     },
+     {
+      "w": "só",
+      "t": "só",
+      "ini": 20.49,
+      "fim": 20.67
+     }
+    ],
+    "y": 870
+   },
+   {
+    "id": "lg28",
+    "palavras": [
+     {
+      "w": "ajusto",
+      "t": "ajusto",
+      "ini": 20.67,
+      "fim": 21.07
+     },
+     {
+      "w": "os",
+      "t": "os",
+      "ini": 21.07,
+      "fim": 21.15
+     },
+     {
+      "w": "detalhes",
+      "t": "detalhes",
+      "ini": 21.15,
+      "fim": 21.57
+     }
+    ],
+    "y": 870
+   },
+   {
+    "id": "lg29",
+    "palavras": [
+     {
+      "w": "e",
+      "t": "e",
+      "ini": 21.57,
+      "fim": 21.67
+     },
+     {
+      "w": "coloco",
+      "t": "coloco",
+      "ini": 21.67,
+      "fim": 21.99
+     }
+    ],
+    "y": 870
+   },
+   {
+    "id": "lg30",
+    "palavras": [
+     {
+      "w": "no",
+      "t": "no",
+      "ini": 21.99,
+      "fim": 22.11
+     },
+     {
+      "w": "ar.",
+      "t": "ar",
+      "ini": 22.11,
+      "fim": 22.29
+     }
+    ],
+    "destaque": 1,
+    "y": 870
+   },
+   {
+    "id": "lg31",
+    "palavras": [
+     {
+      "w": "Quanto",
+      "t": "Quanto",
+      "ini": 22.777,
+      "fim": 23.377
+     },
+     {
+      "w": "mais",
+      "t": "mais",
+      "ini": 23.377,
+      "fim": 23.557
+     },
+     {
+      "w": "rápido",
+      "t": "rápido",
+      "ini": 23.557,
+      "fim": 23.837
+     }
+    ],
+    "destaque": 2
+   },
+   {
+    "id": "lg32",
+    "palavras": [
+     {
+      "w": "você",
+      "t": "você",
+      "ini": 23.837,
+      "fim": 24.097
+     },
+     {
+      "w": "entrega,",
+      "t": "entrega",
+      "ini": 24.097,
+      "fim": 24.637
+     }
+    ]
+   },
+   {
+    "id": "lg33",
+    "palavras": [
+     {
+      "w": "mais",
+      "t": "mais",
+      "ini": 24.737,
+      "fim": 24.997
+     },
+     {
+      "w": "cliente",
+      "t": "cliente",
+      "ini": 24.997,
+      "fim": 25.337
+     },
+     {
+      "w": "você",
+      "t": "você",
+      "ini": 25.337,
+      "fim": 25.437
+     }
+    ],
+    "destaque": 1
+   },
+   {
+    "id": "lg34",
+    "palavras": [
+     {
+      "w": "atende",
+      "t": "atende",
+      "ini": 25.437,
+      "fim": 25.917
+     }
+    ]
+   },
+   {
+    "id": "lg35",
+    "palavras": [
+     {
+      "w": "Mais",
+      "t": "Mais",
+      "ini": 26.233,
+      "fim": 26.593
+     },
+     {
+      "w": "dinheiro",
+      "t": "dinheiro",
+      "ini": 26.593,
+      "fim": 26.913
+     },
+     {
+      "w": "entra",
+      "t": "entra",
+      "ini": 26.913,
+      "fim": 27.193
+     }
+    ],
+    "destaque": 1
+   },
+   {
+    "id": "lg36",
+    "palavras": [
+     {
+      "w": "na",
+      "t": "na",
+      "ini": 27.193,
+      "fim": 27.353
+     },
+     {
+      "w": "sua",
+      "t": "sua",
+      "ini": 27.353,
+      "fim": 27.673
+     },
+     {
+      "w": "conta",
+      "t": "conta",
+      "ini": 27.673,
+      "fim": 28.053
+     }
+    ],
+    "destaque": 2
+   },
+   {
+    "id": "lg37",
+    "palavras": [
+     {
+      "w": "Comenta",
+      "t": "Comenta",
+      "ini": 28.593,
+      "fim": 29.273
+     },
+     {
+      "w": "eu quero",
+      "t": "\"EU QUERO\"",
+      "ini": 29.273,
+      "fim": 29.653
+     }
+    ],
+    "destaque": 1
+   },
+   {
+    "id": "lg38",
+    "palavras": [
+     {
+      "w": "que",
+      "t": "que",
+      "ini": 29.653,
+      "fim": 29.793
+     },
+     {
+      "w": "eu",
+      "t": "eu",
+      "ini": 29.793,
+      "fim": 29.873
+     },
+     {
+      "w": "te",
+      "t": "te",
+      "ini": 29.873,
+      "fim": 29.953
+     }
+    ]
+   },
+   {
+    "id": "lg39",
+    "palavras": [
+     {
+      "w": "mando",
+      "t": "mando",
+      "ini": 29.953,
+      "fim": 30.173
+     },
+     {
+      "w": "passo",
+      "t": "passo",
+      "ini": 30.173,
+      "fim": 30.373
+     }
+    ]
+   },
+   {
+    "id": "lg40",
+    "palavras": [
+     {
+      "w": "a",
+      "t": "a",
+      "ini": 30.373,
+      "fim": 30.513
+     },
+     {
+      "w": "passo",
+      "t": "passo",
+      "ini": 30.513,
+      "fim": 30.893
+     }
+    ]
+   },
+   {
+    "id": "lg41",
+    "palavras": [
+     {
+      "w": "E",
+      "t": "E",
+      "ini": 31.377,
+      "fim": 31.777
+     },
+     {
+      "w": "já",
+      "t": "já",
+      "ini": 31.777,
+      "fim": 31.937
+     },
+     {
+      "w": "segue",
+      "t": "segue",
+      "ini": 31.937,
+      "fim": 32.317
+     }
+    ],
+    "destaque": 2
+   },
+   {
+    "id": "lg42",
+    "palavras": [
+     {
+      "w": "porque",
+      "t": "porque",
+      "ini": 32.317,
+      "fim": 32.597
+     },
+     {
+      "w": "em",
+      "t": "em",
+      "ini": 32.597,
+      "fim": 32.777
+     },
+     {
+      "w": "breve",
+      "t": "breve",
+      "ini": 32.777,
+      "fim": 32.977
+     }
+    ]
+   },
+   {
+    "id": "lg43",
+    "palavras": [
+     {
+      "w": "tem",
+      "t": "tem",
+      "ini": 32.977,
+      "fim": 33.137
+     },
+     {
+      "w": "parte",
+      "t": "parte",
+      "ini": 33.137,
+      "fim": 33.397
+     },
+     {
+      "w": "3",
+      "t": "3",
+      "ini": 33.397,
+      "fim": 33.677
+     }
+    ]
+   }
+  ]
+ },
+ "ferramentas": {
+  "hyperframes": "0.10.25"
+ },
+ "camera": {
+  "planos": {
+   "s001": "aberto",
+   "s002": "fechado",
+   "s003": "continua",
+   "s004": "aberto",
+   "s005": "continua",
+   "s006": "aberto",
+   "s007": "fechado",
+   "s008": "aberto",
+   "s009": "continua"
+  },
+  "movimentos": [
+   {
+    "id": "cam01",
+    "tipo": "punch",
+    "t": 6.38,
+    "mais": 0.06,
+    "dur": 0.3,
+    "obs": "'1 tarde'"
+   },
+   {
+    "id": "cam02",
+    "tipo": "punch",
+    "t": 10.61,
+    "mais": 0.05,
+    "dur": 0.3,
+    "obs": "'Claude'"
+   },
+   {
+    "id": "cam03",
+    "tipo": "enquadra",
+    "t": 15.4,
+    "ate": 22.6,
+    "dx": 0,
+    "dy": -330,
+    "dur": 0.4,
+    "obs": "tela dividida: rosto sobe"
+   },
+   {
+    "id": "cam04",
+    "tipo": "punch",
+    "t": 26.59,
+    "mais": 0.07,
+    "dur": 0.3,
+    "obs": "'mais dinheiro'"
+   },
+   {
+    "id": "cam05",
+    "tipo": "punch",
+    "t": 29.27,
+    "mais": 0.05,
+    "dur": 0.3,
+    "obs": "'EU QUERO'"
+   }
+  ],
+  "fechado": 1.12,
+  "lenta": 0.035,
+  "keyframes": "_CLAUDE/camera/keyframes.json"
+ },
+ "motions": {
+  "template": "_CLAUDE/motion/frente_template.html",
+  "gerador": "_CLAUDE/gerar_frente.py",
+  "obs": "cartões no alto + site de exemplo (Doce Encanto) dividindo a tela; sem gravação de tela",
+  "itens": []
+ }
 }
