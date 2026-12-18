@@ -1,0 +1,28 @@
+{
+ "projeto": "2026-12-18_LaPrata",
+ "perfil": "principal",
+ "tipo": "apresentador",
+ "formato": "vertical",
+ "espelhar": false,
+ "cliente": "La Prata Premium (loja de moda masculina, Feirão de Malhas)",
+ "brutos": [
+  {
+   "arquivo": "bruto01.mp4",
+   "original": "mandar para o claude editar.mp4 (8K, convertido para 1080x1920 no PC)",
+   "espelhar": false,
+   "papel": "camera"
+  }
+ ],
+ "etapas": {
+  "iniciar": "concluido",
+  "preparar": "pendente",
+  "cortes": "pendente",
+  "legendas": "pendente",
+  "motion_mapa": "pendente",
+  "motion_render": "pendente",
+  "camera": "pendente",
+  "sfx": "nao_precisa",
+  "final": "pendente"
+ },
+ "pendencias": []
+}
