@@ -12,12 +12,12 @@
   html, body { width:1080px; height:1920px; overflow:hidden; background:transparent; }
   #root { position:relative; width:1080px; height:1920px; overflow:hidden; font-family:"InterChave"; color:#fff; }
   #veu { position:absolute; inset:0; background:linear-gradient(180deg, rgba(8,10,20,.72) 0%, rgba(8,10,20,.55) 45%, rgba(8,10,20,.15) 75%, rgba(8,10,20,0) 100%); opacity:0; }
-  .fr { position:absolute; left:0; right:0; top:105px; display:flex; flex-direction:column; align-items:center; text-align:center; visibility:hidden; }
+  .fr { position:absolute; left:0; right:0; top:250px; display:flex; flex-direction:column; align-items:center; text-align:center; visibility:hidden; }
   .ln { display:block; font-size:150px; line-height:.9; letter-spacing:-0.035em; text-transform:uppercase; white-space:nowrap; text-shadow:0 10px 40px rgba(0,0,0,.45); }
   .ln span { display:inline-block; opacity:0; }
   .az { color:var(--azulc); }
-  #f4 .ln { font-size:160px; }
-  #f4 .ln.az { font-size:168px; }
+  #f4 .ln { font-size:186px; }
+  #f4 .ln.az { font-size:196px; }
 </style>
 </head>
 <body>
@@ -41,8 +41,9 @@
     D.frases.forEach(([id, ini, ate, tempos], k) => {
       tl.set("#" + id, { visibility: "visible" }, ini); tl.set("#" + id, { visibility: "hidden" }, ate);
       const sp = document.querySelectorAll("#" + id + " span");
-      sp.forEach((s, i) => tl.fromTo(s, { opacity: 0, y: 60, scale: 0.7 }, F({ opacity: 1, y: 0, scale: 1, duration: 0.22, ease: "back.out(2)" }), tempos[i]));
-      if (k < D.frases.length - 1) tl.to("#" + id, F({ opacity: 0, duration: 0.12, ease: "power2.in" }), ate - 0.12);
+      // troca seca entre frases: a primeira palavra já entra no instante em que a frase anterior sai (sem quadro vazio)
+      sp.forEach((s, i) => { const t0 = i === 0 ? ini : tempos[i];
+        tl.fromTo(s, { opacity: i === 0 ? 1 : 0, y: i === 0 ? 30 : 60, scale: i === 0 ? 0.85 : 0.7 }, F({ opacity: 1, y: 0, scale: 1, duration: i === 0 ? 0.16 : 0.18, ease: "back.out(2)" }), t0); });
       tl.fromTo("#" + id, { scale: 1 }, F({ scale: 1.05, duration: ate - ini, ease: "none" }), ini);
     });
     tl.to("#f4", F({ opacity: 0, y: -40, duration: 0.2, ease: "power2.in" }), fim - 0.2);
