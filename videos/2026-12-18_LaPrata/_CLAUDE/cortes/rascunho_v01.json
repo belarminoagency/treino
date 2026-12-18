@@ -1,0 +1,153 @@
+{
+ "folga_ini": 0.15,
+ "folga_fim": 0.18,
+ "max_extensao": 0.12,
+ "obs": "pausas de caminhada cortadas; tirados 'tá, gente, ó' de fim de frase e 'que é isso mesmo'",
+ "segmentos": [
+  {
+   "arquivo": "bruto01.mp4",
+   "de": "A",
+   "ate": "Premium,",
+   "de_i": 0,
+   "ate_i": 15,
+   "obs": "abertura: texto atrás dele"
+  },
+  {
+   "arquivo": "bruto01.mp4",
+   "de": "Camisa",
+   "ate": "texturizada,",
+   "de_i": 19,
+   "ate_i": 22,
+   "obs": ""
+  },
+  {
+   "arquivo": "bruto01.mp4",
+   "de": "Democrata,",
+   "ate": "completíssima,",
+   "de_i": 26,
+   "ate_i": 30,
+   "obs": "logo Democrata"
+  },
+  {
+   "arquivo": "bruto01.mp4",
+   "de": "Calça",
+   "ate": "ataria",
+   "de_i": 33,
+   "ate_i": 36,
+   "obs": ""
+  },
+  {
+   "arquivo": "bruto01.mp4",
+   "de": "Calça",
+   "ate": "especial",
+   "de_i": 37,
+   "ate_i": 44,
+   "obs": ""
+  },
+  {
+   "arquivo": "bruto01.mp4",
+   "de": "Mais",
+   "ate": "você,",
+   "de_i": 45,
+   "ate_i": 53,
+   "obs": ""
+  },
+  {
+   "arquivo": "bruto01.mp4",
+   "de": "E",
+   "ate": "comigo",
+   "de_i": 56,
+   "ate_i": 62,
+   "obs": ""
+  },
+  {
+   "arquivo": "bruto01.mp4",
+   "de": "Tênis",
+   "ate": "original",
+   "de_i": 63,
+   "ate_i": 65,
+   "obs": "logo Asics"
+  },
+  {
+   "arquivo": "bruto01.mp4",
+   "de": "Diversas",
+   "ate": "linho,",
+   "de_i": 66,
+   "ate_i": 74,
+   "obs": ""
+  },
+  {
+   "arquivo": "bruto01.mp4",
+   "de": "Outro",
+   "ate": "democrata",
+   "de_i": 79,
+   "ate_i": 86,
+   "obs": "logo Democrata"
+  },
+  {
+   "arquivo": "bruto01.mp4",
+   "de": "Bermuda",
+   "ate": "academia",
+   "de_i": 87,
+   "ate_i": 95,
+   "obs": ""
+  },
+  {
+   "arquivo": "bruto01.mp4",
+   "de": "Aquela",
+   "ate": "embutido",
+   "de_i": 96,
+   "ate_i": 107,
+   "obs": ""
+  },
+  {
+   "arquivo": "bruto01.mp4",
+   "de": "Gente,",
+   "ate": "ideal",
+   "de_i": 108,
+   "ate_i": 121,
+   "obs": "logo La Prata"
+  },
+  {
+   "arquivo": "bruto01.mp4",
+   "de": "malha",
+   "ate": "ó",
+   "de_i": 127,
+   "ate_i": 132,
+   "obs": ""
+  },
+  {
+   "arquivo": "bruto01.mp4",
+   "de": "A",
+   "ate": "tem,",
+   "de_i": 133,
+   "ate_i": 136,
+   "obs": ""
+  },
+  {
+   "arquivo": "bruto01.mp4",
+   "de": "São",
+   "ate": "estonada",
+   "de_i": 138,
+   "ate_i": 149,
+   "obs": ""
+  },
+  {
+   "arquivo": "bruto01.mp4",
+   "de": "Aquela",
+   "ate": "você,",
+   "de_i": 150,
+   "ate_i": 155,
+   "obs": ""
+  },
+  {
+   "arquivo": "bruto01.mp4",
+   "de": "Expansão",
+   "ate": "vem",
+   "de_i": 162,
+   "ate_i": 179,
+   "obs": "final: La Prata"
+  }
+ ],
+ "marcadores": []
+}

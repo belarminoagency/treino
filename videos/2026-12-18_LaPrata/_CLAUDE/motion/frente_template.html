@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="pt-BR" data-resolution="portrait">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=1080, height=1920" />
+<script src="vendor/gsap.min.js"></script>
+<style>
+  /* La Prata: logos das marcas quando ele fala o nome + cartão final da loja. Poucas figuras (vídeo de loja). */
+  @font-face { font-family: "InterApoio"; src: url("fonts/Inter-SemiBold.otf"); font-weight: 600; }
+  @font-face { font-family: "InterChave"; src: url("fonts/InterDisplay-Black.otf"); font-weight: 900; }
+  :root { --azul:#2F5BFF; --azulc:#6E8BFF; --card:rgba(14,15,22,.92); --linha:rgba(255,255,255,.14); --cinza:rgba(255,255,255,.65); }
+  * { margin:0; padding:0; box-sizing:border-box; }
+  html, body { width:1080px; height:1920px; overflow:hidden; background:transparent; }
+  #root { position:relative; width:1080px; height:1920px; overflow:hidden; font-family:"InterApoio"; color:#fff; }
+  .logo { position:absolute; left:50%; top:170px; transform:translateX(-50%); background:#fff; border-radius:34px; padding:34px 54px;
+          box-shadow:0 24px 60px rgba(0,0,0,.45); display:flex; align-items:center; justify-content:center; opacity:0; visibility:hidden; }
+  .logo img { display:block; }
+  #lgAsics img { height:150px; }
+  #lgPrata img { height:96px; }
+  .demo { font-family:"InterApoio"; font-weight:600; font-size:92px; letter-spacing:0.08em; color:#111; display:flex; align-items:center; }
+  .demo i { display:inline-block; width:.74em; height:.74em; border:.13em solid #E5262B; border-radius:50%; margin:0 .04em; }
+  .tag { position:absolute; left:50%; top:-26px; transform:translateX(-50%); padding:8px 20px; border-radius:999px; background:var(--azul); color:#fff;
+         font-family:"InterChave"; font-size:26px; letter-spacing:.02em; white-space:nowrap; box-shadow:0 8px 20px rgba(47,91,255,.5); }
+  #fim { position:absolute; left:60px; right:60px; top:150px; border-radius:40px; background:var(--card); border:2px solid var(--linha);
+         box-shadow:0 24px 60px rgba(0,0,0,.55); padding:40px 40px 34px; display:flex; flex-direction:column; align-items:center; gap:22px; opacity:0; visibility:hidden; }
+  #fim .marca { background:#fff; border-radius:26px; padding:26px 44px; }
+  #fim .marca img { height:84px; display:block; }
+  #fim .info { display:flex; gap:16px; flex-wrap:wrap; justify-content:center; }
+  #fim .chip { display:flex; align-items:center; gap:12px; padding:14px 24px; border-radius:20px; background:rgba(255,255,255,.08); border:2px solid var(--linha); font-size:32px; }
+  #fim .chip b { font-family:"InterChave"; color:var(--azulc); }
+  #fim .lema { font-family:"InterChave"; font-size:44px; letter-spacing:-0.01em; }
+  #fim .lema span { color:var(--azulc); }
+  svg.ic { width:1em; height:1em; fill:none; stroke:currentColor; stroke-width:2.2; stroke-linecap:round; stroke-linejoin:round; }
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute">
+  <symbol id="pin" viewBox="0 0 24 24"><path d="M12 22s7-6.5 7-12a7 7 0 0 0-14 0c0 5.5 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></symbol>
+  <symbol id="loja" viewBox="0 0 24 24"><path d="M3 9l1.5-5h15L21 9"/><path d="M4 9v11h16V9"/><path d="M3 9h18"/><path d="M10 20v-6h4v6"/></symbol>
+</svg>
+<div id="root" class="clip" data-composition-id="main" data-start="0" data-duration="__DUR__" data-width="1080" data-height="1920">
+  <div class="logo" id="lgDemo1"><div class="tag">tem na La Prata</div><div class="demo">DEM<i></i>CRATA</div></div>
+  <div class="logo" id="lgAsics"><div class="tag">original</div><img src="assets/logo_asics.png" alt="" /></div>
+  <div class="logo" id="lgDemo2"><div class="tag">paredão</div><div class="demo">DEM<i></i>CRATA</div></div>
+  <div class="logo" id="lgPrata"><img src="assets/laprata_crop.png" alt="" /></div>
+  <div id="fim">
+    <div class="marca"><img src="assets/laprata_crop.png" alt="" /></div>
+    <div class="lema">Vem pra <span>maior</span>.</div>
+    <div class="info">
+      <div class="chip"><svg class="ic"><use href="#loja"/></svg>Expansão · <b>Loja 82</b></div>
+      <div class="chip"><svg class="ic"><use href="#pin"/></svg>Feirão de Malhas</div>
+    </div>
+  </div>
+</div>
+<script>
+  const D = __DADOS__, K = D.t;
+  window.__timelines = window.__timelines || {};
+  const tl = gsap.timeline({ paused: true });
+  window.__timelines["main"] = tl;
+  const F = (o) => Object.assign({ immediateRender: false, lazy: false }, o);
+  const mostra = (sel, a, b) => {
+    tl.set(sel, { visibility: "visible" }, a);
+    tl.fromTo(sel, { opacity: 0, y: -50, scale: 0.85 }, F({ opacity: 1, y: 0, scale: 1, duration: 0.45, ease: "back.out(1.7)" }), a);
+    tl.to(sel, F({ opacity: 0, y: -30, duration: 0.25, ease: "power2.in" }), b - 0.25);
+    tl.set(sel, { visibility: "hidden" }, b);
+  };
+  function montar() {
+    mostra("#lgDemo1", K.demo1 - 0.1, K.demo1 + 1.7);
+    mostra("#lgAsics", K.asics - 0.1, K.asics + 1.8);
+    mostra("#lgDemo2", K.demo2 - 0.15, K.demo2 + 1.3);
+    mostra("#lgPrata", K.prata - 0.1, K.prata + 2.0);
+    tl.set("#fim", { visibility: "visible" }, K.fim);
+    tl.fromTo("#fim", { opacity: 0, y: -50, scale: 0.9 }, F({ opacity: 1, y: 0, scale: 1, duration: 0.5, ease: "back.out(1.6)" }), K.fim);
+    tl.fromTo("#fim .chip", { opacity: 0, y: 20 }, F({ opacity: 1, y: 0, duration: 0.3, stagger: 0.15, ease: "expo.out" }), K.fim + 0.4);
+    tl.fromTo("#fim .lema span", { scale: 1 }, F({ scale: 1.12, duration: 0.2, yoyo: true, repeat: 1, ease: "sine.inOut" }), K.maior);
+    tl.set({}, {}, D.duracao); tl.seek(0);
+  }
+  document.fonts.ready.then(montar);
+</script>
+</body>
+</html>

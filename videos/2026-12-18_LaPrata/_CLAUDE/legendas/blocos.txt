@@ -1,0 +1,74 @@
+lg01 [00:00.00] A | maior | loja
+lg02 [00:00.82] de | moda | masculina
+lg03 [00:01.66] aqui | no | Feirão
+lg04 [00:02.10] de | Malhas
+lg05 [00:02.58] ó
+lg06 [00:02.80] é | La | Prata
+lg07 [00:03.28] Premium
+lg08 [00:03.89] Camisa | polo
+lg09 [00:04.67] malha | texturizada
+lg10 [00:05.98] Democrata
+lg11 [00:06.44] a | loja | é
+lg12 [00:06.88] completíssima
+lg13 [00:07.73] Calça | alfa
+lg14 [00:08.33] e | ataria
+lg15 [00:09.34] Calça | jeans | denim
+lg16 [00:10.34] tá
+lg17 [00:10.46] com | aquela | qualidade
+lg18 [00:11.00] especial
+lg19 [00:11.99] Mais | de | 10
+lg20 [00:12.77] modelos | de | jeans
+lg21 [00:14.23] aqui | pra | você
+lg22 [00:14.90] E | sem | falar
+lg23 [00:15.91] também
+lg24 [00:16.33] ó
+lg25 [00:16.49] vem | comigo
+lg26 [00:17.39] Tênis | Asics | original
+lg27 [00:19.30] Diversas | cores | aqui
+lg28 [00:20.16] ó
+lg29 [00:20.24] na | nossa | camisa
+lg30 [00:20.88] de | linho
+lg31 [00:21.54] Outro | paredão | aqui
+lg32 [00:22.48] pra | você
+lg33 [00:22.90] ó
+lg34 [00:22.94] de | democrata
+lg35 [00:24.33] Bermuda | trainer
+lg36 [00:25.13] Pra | você
+lg37 [00:26.23] ó
+lg38 [00:26.33] praia
+lg39 [00:26.67] churrasco
+lg40 [00:27.01] piscina
+lg41 [00:27.37] academia
+lg42 [00:28.25] Aquela | bermuda
+lg43 [00:29.07] ó
+lg44 [00:29.15] de | brinco | Ela
+lg45 [00:29.73] estando
+lg46 [00:30.17] ó
+lg47 [00:30.21] bolso | faca
+lg48 [00:30.91] bolso | embutido
+lg49 [00:31.60] Gente
+lg50 [00:32.43] vem | pra | La
+lg51 [00:32.71] Prata | nesse | final
+lg52 [00:33.29] de | ano | Vem
+lg53 [00:33.81] fazer | aquela | compra
+lg54 [00:34.43] ideal
+lg55 [00:34.81] malha | 100 | %
+lg56 [00:35.59] algodão | também
+lg57 [00:36.23] ó
+lg58 [00:36.33] A | gente | também
+lg59 [00:37.38] tem
+lg60 [00:37.90] São | diversas | cores
+lg61 [00:39.04] gente
+lg62 [00:39.32] ó | Malha | 30
+lg63 [00:40.24] .1
+lg64 [00:40.78] malha | peruana | Malha
+lg65 [00:42.02] estonada
+lg66 [00:43.06] Aquela | polo | dry
+lg67 [00:43.96] fit | pra | você
+lg68 [00:45.04] Expansão | Loja | 82
+lg69 [00:46.46] La | Prata | Premium
+lg70 [00:47.28] É | a | La
+lg71 [00:48.04] Prata | Premium | Vem
+lg72 [00:48.86] pra | melhor
+lg73 [00:49.32] vem | pra | maior
+lg74 [00:49.82] vem

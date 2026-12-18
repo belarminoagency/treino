@@ -1,0 +1,7 @@
+{"fechado":1.1,"lenta":0.03,"ancora":[540,760],
+ "trocas":["s002","s003","s004","s005","s006","s007","s008","s009","s010","s011","s012","s013","s014","s015","s016","s017","s018"],
+ "movimentos":[
+  {"id":"cam01","tipo":"punch","t":17.71,"mais":0.06,"dur":0.3,"obs":"'Asics'"},
+  {"id":"cam02","tipo":"punch","t":32.71,"mais":0.05,"dur":0.3,"obs":"'vem pra La Prata'"},
+  {"id":"cam03","tipo":"punch","t":49.52,"mais":0.06,"dur":0.3,"obs":"'vem pra maior'"}
+ ]}
