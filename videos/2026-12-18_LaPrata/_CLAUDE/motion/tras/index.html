@@ -12,16 +12,16 @@
   html, body { width:1080px; height:1920px; overflow:hidden; background:transparent; }
   #root { position:relative; width:1080px; height:1920px; overflow:hidden; font-family:"InterChave"; color:#fff; }
   #veu { position:absolute; inset:0; background:linear-gradient(180deg, rgba(8,10,20,.72) 0%, rgba(8,10,20,.55) 45%, rgba(8,10,20,.15) 75%, rgba(8,10,20,0) 100%); opacity:0; }
-  .fr { position:absolute; left:0; right:0; top:250px; display:flex; flex-direction:column; align-items:center; text-align:center; visibility:hidden; }
+  .fr { position:absolute; left:0; right:0; top:105px; display:flex; flex-direction:column; align-items:center; text-align:center; visibility:hidden; }
   .ln { display:block; font-size:150px; line-height:.9; letter-spacing:-0.035em; text-transform:uppercase; white-space:nowrap; text-shadow:0 10px 40px rgba(0,0,0,.45); }
   .ln span { display:inline-block; opacity:0; }
   .az { color:var(--azulc); }
-  #f4 .ln { font-size:186px; }
-  #f4 .ln.az { font-size:196px; }
+  #f4 .ln { font-size:160px; }
+  #f4 .ln.az { font-size:168px; }
 </style>
 </head>
 <body>
-<div id="root" class="clip" data-composition-id="main" data-start="0" data-duration="50.0833" data-width="1080" data-height="1920">
+<div id="root" class="clip" data-composition-id="main" data-start="0" data-duration="50.4833" data-width="1080" data-height="1920">
   <div id="veu"></div>
   <div class="fr" id="f1"><div class="ln"><span>A</span> <span>maior</span></div><div class="ln az"><span>loja</span></div></div>
   <div class="fr" id="f2"><div class="ln"><span>de</span> <span>moda</span></div><div class="ln az"><span>masculina</span></div></div>
@@ -29,7 +29,7 @@
   <div class="fr" id="f4"><div class="ln"><span>La</span> <span>Prata</span></div><div class="ln az"><span>Premium</span></div></div>
 </div>
 <script>
-  const D = {"duracao": 50.083333333333336, "fim": 3.6666666666666665, "frases": [["f1", 0, 0.82, [0, 0.12, 0.44]], ["f2", 0.82, 1.66, [0.82, 0.96, 1.24]], ["f3", 1.66, 2.8, [1.78, 1.9, 2.1, 2.2]], ["f4", 2.8, 3.6666666666666665, [2.94, 3.0, 3.28]]]};
+  const D = {"duracao": 50.483333333333334, "fim": 3.6666666666666665, "frases": [["f1", 0, 0.82, [0, 0.12, 0.44]], ["f2", 0.82, 1.66, [0.82, 0.96, 1.24]], ["f3", 1.66, 2.8, [1.78, 1.9, 2.1, 2.2]], ["f4", 2.8, 3.6666666666666665, [2.94, 3.0, 3.28]]]};
   window.__timelines = window.__timelines || {};
   const tl = gsap.timeline({ paused: true });
   window.__timelines["main"] = tl;
