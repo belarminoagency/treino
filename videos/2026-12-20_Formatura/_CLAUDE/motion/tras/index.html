@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="pt-BR" data-resolution="portrait">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=1080, height=1920" />
+<script src="vendor/gsap.min.js"></script>
+<style>
+  /* Formatura: título grande ATRÁS da pessoa (o recorte dela volta por cima no render final) */
+  @font-face { font-family: "TitSans"; src: url("fonts/InterDisplay-Bold.otf"); font-weight: 700; }
+  @font-face { font-family: "TitSerif"; src: url("fonts/instrument-serif-latin-400-italic.woff2"); font-style: italic; }
+  * { margin:0; padding:0; box-sizing:border-box; }
+  html, body { width:1080px; height:1920px; overflow:hidden; background:transparent; }
+  #tit { position:absolute; left:0; right:0; top:690px; text-align:center; visibility:hidden; color:#FFFFFF; }
+  #tit .a { display:block; font-family:"TitSans"; font-weight:700; font-size:196px; letter-spacing:-0.055em; line-height:.86; }
+  #tit .b { display:block; font-family:"TitSerif"; font-style:italic; font-size:230px; line-height:.8; margin-top:-6px; letter-spacing:-0.01em; text-align:left; padding-left:70px; }
+  #tit span { display:inline-block; text-shadow:0 6px 36px rgba(0,0,0,.5), 0 2px 6px rgba(0,0,0,.25); }
+</style>
+</head>
+<body>
+<div id="root" class="clip" data-composition-id="main" data-start="0" data-duration="46.6667" data-width="1080" data-height="1920">
+  <div id="tit"><span class="a">formatura</span><span class="b">day</span></div>
+</div>
+<script>
+  const D = {"dur": 46.666666666666664, "titulo": {"t": 4.666666666666667, "f": 7.333333333333333, "cena": 3, "grande": ["formatura", "day"], "sub": "da minha sobrinha 🎓"}, "rot": [{"t": 2.0, "f": 3.3333333333333335, "txt": "08:30 ⏰", "x": 62, "y": 44}, {"t": 3.3333333333333335, "f": 4.666666666666667, "txt": "banhozin 🚿", "x": 50, "y": 40}, {"t": 7.333333333333333, "f": 9.333333333333334, "txt": "tenizin 👟", "x": 58, "y": 58}, {"t": 10.666666666666666, "f": 12.666666666666666, "txt": "escovadin 🪥", "x": 64, "y": 36}, {"t": 12.666666666666666, "f": 14.0, "txt": "cabelin 💇‍♂️", "x": 62, "y": 26}, {"t": 14.0, "f": 16.0, "txt": "relogin ⌚", "x": 50, "y": 68}, {"t": 16.0, "f": 17.333333333333332, "txt": "perfumin 🧴", "x": 42, "y": 36}, {"t": 17.333333333333332, "f": 18.666666666666668, "txt": "chavin 🔑", "x": 52, "y": 70}, {"t": 18.666666666666668, "f": 20.0, "txt": "carrin 🚗", "x": 50, "y": 34}, {"t": 21.333333333333332, "f": 22.666666666666668, "txt": "partiu ✨", "x": 50, "y": 44}, {"t": 22.666666666666668, "f": 23.333333333333332, "txt": "igrejinha ⛪", "x": 50, "y": 30}, {"t": 23.333333333333332, "f": 26.666666666666668, "txt": "a formanda 🎓", "x": 50, "y": 34}, {"t": 26.666666666666668, "f": 28.666666666666668, "txt": "orgulho do tio 🥹", "x": 50, "y": 30}, {"t": 28.666666666666668, "f": 30.666666666666668, "txt": "formandos 🎉", "x": 50, "y": 30}, {"t": 32.0, "f": 33.333333333333336, "txt": "mercadin 🛒", "x": 55, "y": 48}, {"t": 33.333333333333336, "f": 34.666666666666664, "txt": "faxininha 🫧", "x": 66, "y": 56}, {"t": 34.666666666666664, "f": 36.666666666666664, "txt": "piscininha 💦", "x": 50, "y": 42}, {"t": 36.666666666666664, "f": 38.0, "txt": "futebolzin ⚽", "x": 50, "y": 30}, {"t": 38.0, "f": 39.333333333333336, "txt": "rolezin 🌃", "x": 50, "y": 40}, {"t": 39.333333333333336, "f": 40.666666666666664, "txt": "ela 🥹", "x": 44, "y": 36}, {"t": 42.0, "f": 43.333333333333336, "txt": "a família toda 🤍", "x": 50, "y": 30}, {"t": 43.333333333333336, "f": 44.666333333333334, "txt": "batatinha 🍟", "x": 50, "y": 34}], "fim": {"t": 44.666333333333334, "f": 46.666666666666664, "grande": ["seja", "bem-vindo(a)"], "sub": "ao meu perfil, me segue 🫶😎", "apos_batidas": 2}};
+  window.__timelines = window.__timelines || {};
+  const tl = gsap.timeline({ paused: true });
+  window.__timelines["main"] = tl;
+  const F = (o) => Object.assign({ immediateRender: false, lazy: false }, o);
+  function montar() {
+    const t = D.titulo.t, f = D.titulo.f;
+    tl.set("#tit", { visibility: "visible" }, t); tl.set("#tit", { visibility: "hidden" }, f);
+    tl.fromTo("#tit .a", { opacity: 0, y: 40 }, F({ opacity: 1, y: 0, duration: 0.35, ease: "power3.out" }), t);
+    tl.fromTo("#tit .b", { opacity: 0, y: 40 }, F({ opacity: 1, y: 0, duration: 0.35, ease: "power3.out" }), t + 0.12);
+    tl.fromTo("#tit", { scale: 1 }, F({ scale: 1.04, duration: f - t, ease: "none" }), t);
+    tl.set({}, {}, D.dur); tl.seek(0);
+  }
+  document.fonts.ready.then(montar);
+</script>
+</body>
+</html>

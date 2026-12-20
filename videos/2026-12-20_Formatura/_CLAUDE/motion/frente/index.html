@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="pt-BR" data-resolution="portrait">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=1080, height=1920" />
+<script src="vendor/gsap.min.js"></script>
+<style>
+  /* Formatura: legendinhas de cada cena ("tenizin 👟"), subtítulo do título e o final "seja bem-vindo(a)" */
+  @font-face { font-family: "Rot"; src: url("fonts/Inter-SemiBold.otf"); font-weight: 600; }
+  @font-face { font-family: "Sub"; src: url("fonts/Inter-Medium.otf"); font-weight: 500; }
+  @font-face { font-family: "TitSans"; src: url("fonts/InterDisplay-Bold.otf"); font-weight: 700; }
+  @font-face { font-family: "TitSerif"; src: url("fonts/instrument-serif-latin-400-italic.woff2"); font-style: italic; }
+  * { margin:0; padding:0; box-sizing:border-box; }
+  html, body { width:1080px; height:1920px; overflow:hidden; background:transparent; }
+  .emo { font-family:"Noto Color Emoji"; }
+  .rot { position:absolute; transform:translate(-50%,-50%); white-space:nowrap; visibility:hidden; color:#fff;
+         font-family:"Rot","Noto Color Emoji"; font-weight:600; font-size:50px; letter-spacing:-0.01em;
+         text-shadow:0 2px 10px rgba(0,0,0,.55), 0 0 2px rgba(0,0,0,.35); }
+  #sub { position:absolute; right:90px; top:1090px; visibility:hidden; color:#fff; font-family:"Sub","Noto Color Emoji";
+         font-weight:500; font-size:46px; text-shadow:0 2px 10px rgba(0,0,0,.55); }
+  #fim { position:absolute; left:0; right:0; top:830px; text-align:center; visibility:hidden; color:#fff;
+         text-shadow:0 4px 24px rgba(0,0,0,.5); }
+  #fim .l1 { white-space:nowrap; }
+  #fim .a { font-family:"TitSans"; font-weight:700; font-size:104px; letter-spacing:-0.045em; }
+  #fim .b { font-family:"TitSerif"; font-style:italic; font-size:122px; margin-left:22px; }
+  #fim .s { display:block; margin-top:14px; font-family:"Sub","Noto Color Emoji"; font-weight:500; font-size:40px; }
+</style>
+</head>
+<body>
+<div id="root" class="clip" data-composition-id="main" data-start="0" data-duration="46.6667" data-width="1080" data-height="1920">
+  <div id="sub"></div>
+  <div id="fim"><div class="l1"><span class="a"></span><span class="b"></span></div><span class="s"></span></div>
+</div>
+<script>
+  const D = {"dur": 46.666666666666664, "titulo": {"t": 4.666666666666667, "f": 7.333333333333333, "cena": 3, "grande": ["formatura", "day"], "sub": "da minha sobrinha 🎓"}, "rot": [{"t": 2.0, "f": 3.3333333333333335, "txt": "08:30 ⏰", "x": 62, "y": 44}, {"t": 3.3333333333333335, "f": 4.666666666666667, "txt": "banhozin 🚿", "x": 50, "y": 40}, {"t": 7.333333333333333, "f": 9.333333333333334, "txt": "tenizin 👟", "x": 58, "y": 58}, {"t": 10.666666666666666, "f": 12.666666666666666, "txt": "escovadin 🪥", "x": 64, "y": 36}, {"t": 12.666666666666666, "f": 14.0, "txt": "cabelin 💇‍♂️", "x": 62, "y": 26}, {"t": 14.0, "f": 16.0, "txt": "relogin ⌚", "x": 50, "y": 68}, {"t": 16.0, "f": 17.333333333333332, "txt": "perfumin 🧴", "x": 42, "y": 36}, {"t": 17.333333333333332, "f": 18.666666666666668, "txt": "chavin 🔑", "x": 52, "y": 70}, {"t": 18.666666666666668, "f": 20.0, "txt": "carrin 🚗", "x": 50, "y": 34}, {"t": 21.333333333333332, "f": 22.666666666666668, "txt": "partiu ✨", "x": 50, "y": 44}, {"t": 22.666666666666668, "f": 23.333333333333332, "txt": "igrejinha ⛪", "x": 50, "y": 30}, {"t": 23.333333333333332, "f": 26.666666666666668, "txt": "a formanda 🎓", "x": 50, "y": 34}, {"t": 26.666666666666668, "f": 28.666666666666668, "txt": "orgulho do tio 🥹", "x": 50, "y": 30}, {"t": 28.666666666666668, "f": 30.666666666666668, "txt": "formandos 🎉", "x": 50, "y": 30}, {"t": 32.0, "f": 33.333333333333336, "txt": "mercadin 🛒", "x": 55, "y": 48}, {"t": 33.333333333333336, "f": 34.666666666666664, "txt": "faxininha 🫧", "x": 66, "y": 56}, {"t": 34.666666666666664, "f": 36.666666666666664, "txt": "piscininha 💦", "x": 50, "y": 42}, {"t": 36.666666666666664, "f": 38.0, "txt": "futebolzin ⚽", "x": 50, "y": 30}, {"t": 38.0, "f": 39.333333333333336, "txt": "rolezin 🌃", "x": 50, "y": 40}, {"t": 39.333333333333336, "f": 40.666666666666664, "txt": "ela 🥹", "x": 44, "y": 36}, {"t": 42.0, "f": 43.333333333333336, "txt": "a família toda 🤍", "x": 50, "y": 30}, {"t": 43.333333333333336, "f": 44.666333333333334, "txt": "batatinha 🍟", "x": 50, "y": 34}], "fim": {"t": 44.666333333333334, "f": 46.666666666666664, "grande": ["seja", "bem-vindo(a)"], "sub": "ao meu perfil, me segue 🫶😎", "apos_batidas": 2}};
+  window.__timelines = window.__timelines || {};
+  const tl = gsap.timeline({ paused: true });
+  window.__timelines["main"] = tl;
+  const F = (o) => Object.assign({ immediateRender: false, lazy: false }, o);
+  const root = document.getElementById("root");
+  D.rot.forEach((r, i) => {
+    const el = document.createElement("div"); el.className = "rot"; el.id = "r" + i; el.innerHTML = r.txt.replace(/(\p{Extended_Pictographic}(\uFE0F|\u200D\p{Extended_Pictographic}|\p{Emoji_Modifier})*)/gu, '<span class="emo">$1</span>');
+    el.style.left = (r.x / 100 * 1080) + "px"; el.style.top = (r.y / 100 * 1920) + "px"; root.appendChild(el);
+  });
+  const emo = (s) => s.replace(/(\p{Extended_Pictographic}(\uFE0F|\u200D\p{Extended_Pictographic}|\p{Emoji_Modifier})*)/gu, '<span class="emo">$1</span>');
+  document.getElementById("sub").innerHTML = emo(D.titulo.sub);
+  document.querySelector("#fim .a").textContent = D.fim.grande[0];
+  document.querySelector("#fim .b").textContent = D.fim.grande[1];
+  document.querySelector("#fim .s").innerHTML = emo(D.fim.sub);
+  function mostra(sel, a, b, atraso) {
+    tl.set(sel, { visibility: "visible" }, a); tl.set(sel, { visibility: "hidden" }, b);
+    tl.fromTo(sel, { opacity: 0, y: 10, scale: 0.92 }, F({ opacity: 1, y: 0, scale: 1, duration: 0.2, ease: "back.out(2)" }), a + (atraso || 0));
+  }
+  function montar() {
+    D.rot.forEach((r, i) => {
+      mostra("#r" + i, r.t, r.f, 0.05);
+      tl.to("#r" + i, F({ opacity: 0, duration: 0.08 }), r.f - 0.08);
+    });
+    mostra("#sub", D.titulo.t, D.titulo.f, 0.35);
+    tl.to("#sub", F({ opacity: 0, duration: 0.08 }), D.titulo.f - 0.08);
+    mostra("#fim", D.fim.t, D.fim.f + 1, 0);
+    tl.fromTo("#fim .s", { opacity: 0 }, F({ opacity: 1, duration: 0.25 }), D.fim.t + 0.25);
+    tl.set({}, {}, D.dur); tl.seek(0);
+  }
+  document.fonts.ready.then(montar);
+</script>
+</body>
+</html>

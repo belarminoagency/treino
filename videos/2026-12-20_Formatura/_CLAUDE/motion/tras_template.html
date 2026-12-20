@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="pt-BR" data-resolution="portrait">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=1080, height=1920" />
+<script src="vendor/gsap.min.js"></script>
+<style>
+  /* Formatura: título grande ATRÁS da pessoa (o recorte dela volta por cima no render final) */
+  @font-face { font-family: "TitSans"; src: url("fonts/InterDisplay-Bold.otf"); font-weight: 700; }
+  @font-face { font-family: "TitSerif"; src: url("fonts/instrument-serif-latin-400-italic.woff2"); font-style: italic; }
+  * { margin:0; padding:0; box-sizing:border-box; }
+  html, body { width:1080px; height:1920px; overflow:hidden; background:transparent; }
+  #tit { position:absolute; left:0; right:0; top:690px; text-align:center; visibility:hidden; color:#FFFFFF; }
+  #tit .a { display:block; font-family:"TitSans"; font-weight:700; font-size:196px; letter-spacing:-0.055em; line-height:.86; }
+  #tit .b { display:block; font-family:"TitSerif"; font-style:italic; font-size:230px; line-height:.8; margin-top:-6px; letter-spacing:-0.01em; text-align:left; padding-left:70px; }
+  #tit span { display:inline-block; text-shadow:0 6px 36px rgba(0,0,0,.5), 0 2px 6px rgba(0,0,0,.25); }
+</style>
+</head>
+<body>
+<div id="root" class="clip" data-composition-id="main" data-start="0" data-duration="__DUR__" data-width="1080" data-height="1920">
+  <div id="tit"><span class="a">formatura</span><span class="b">day</span></div>
+</div>
+<script>
+  const D = __DADOS__;
+  window.__timelines = window.__timelines || {};
+  const tl = gsap.timeline({ paused: true });
+  window.__timelines["main"] = tl;
+  const F = (o) => Object.assign({ immediateRender: false, lazy: false }, o);
+  function montar() {
+    const t = D.titulo.t, f = D.titulo.f;
+    tl.set("#tit", { visibility: "visible" }, t); tl.set("#tit", { visibility: "hidden" }, f);
+    tl.fromTo("#tit .a", { opacity: 0, y: 40 }, F({ opacity: 1, y: 0, duration: 0.35, ease: "power3.out" }), t);
+    tl.fromTo("#tit .b", { opacity: 0, y: 40 }, F({ opacity: 1, y: 0, duration: 0.35, ease: "power3.out" }), t + 0.12);
+    tl.fromTo("#tit", { scale: 1 }, F({ scale: 1.04, duration: f - t, ease: "none" }), t);
+    tl.set({}, {}, D.dur); tl.seek(0);
+  }
+  document.fonts.ready.then(montar);
+</script>
+</body>
+</html>
