@@ -1,0 +1,7 @@
+{"fechado":1.08,"lenta":0.03,"ancora":[540,760],
+ "movimentos":[
+  {"id":"cam01","tipo":"punch","t":3.88,"mais":0.05,"dur":0.3,"obs":"Natal"},
+  {"id":"cam02","tipo":"punch","t":14.52,"mais":0.05,"dur":0.3,"obs":"gratuito"},
+  {"id":"cam03","tipo":"punch","t":51.88,"mais":0.05,"dur":0.3,"obs":"último dia"},
+  {"id":"cam04","tipo":"punch","t":54.73,"mais":0.05,"dur":0.3,"obs":"sorteio"}
+ ]}

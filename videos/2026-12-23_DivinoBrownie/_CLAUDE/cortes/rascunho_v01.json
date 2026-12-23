@@ -1,0 +1,168 @@
+{
+ "folga_ini": 0.15,
+ "folga_fim": 0.18,
+ "max_extensao": 0.12,
+ "obs": "tiradas repetições ('E eu vim falar pra vocês o quê? Dois prêmios', 'Então corre lá participar', 'É isso') e pausas",
+ "segmentos": [
+  {
+   "arquivo": "bruto01.mp4",
+   "de": "Oi",
+   "ate": "bem?",
+   "de_i": 0,
+   "ate_i": 3,
+   "obs": ""
+  },
+  {
+   "arquivo": "bruto01.mp4",
+   "de": "Hoje",
+   "ate": "Divino",
+   "de_i": 4,
+   "ate_i": 21,
+   "obs": ""
+  },
+  {
+   "arquivo": "bruto01.mp4",
+   "de": "Se",
+   "ate": "agora",
+   "de_i": 22,
+   "ate_i": 37,
+   "obs": ""
+  },
+  {
+   "arquivo": "bruto01.mp4",
+   "de": "Ah,",
+   "ate": "funciona?",
+   "de_i": 38,
+   "ate_i": 43,
+   "obs": ""
+  },
+  {
+   "arquivo": "bruto01.mp4",
+   "de": "Você",
+   "ate": "disso",
+   "de_i": 44,
+   "ate_i": 55,
+   "obs": ""
+  },
+  {
+   "arquivo": "bruto01.mp4",
+   "de": "Totalmente",
+   "ate": "prêmios",
+   "de_i": 56,
+   "ate_i": 64,
+   "obs": ""
+  },
+  {
+   "arquivo": "bruto01.mp4",
+   "de": "Serão",
+   "ate": "prêmios",
+   "de_i": 65,
+   "ate_i": 70,
+   "obs": ""
+  },
+  {
+   "arquivo": "bruto01.mp4",
+   "de": "O",
+   "ate": "variático",
+   "de_i": 81,
+   "ate_i": 89,
+   "obs": ""
+  },
+  {
+   "arquivo": "bruto01.mp4",
+   "de": "Trouxe",
+   "ate": "vocês",
+   "de_i": 90,
+   "ate_i": 97,
+   "obs": ""
+  },
+  {
+   "arquivo": "bruto01.mp4",
+   "de": "Isso",
+   "ate": "real",
+   "de_i": 98,
+   "ate_i": 105,
+   "obs": ""
+  },
+  {
+   "arquivo": "bruto01.mp4",
+   "de": "O",
+   "ate": "felicidade",
+   "de_i": 106,
+   "ate_i": 113,
+   "obs": ""
+  },
+  {
+   "arquivo": "bruto01.mp4",
+   "de": "Trouxe",
+   "ate": "verem",
+   "de_i": 114,
+   "ate_i": 126,
+   "obs": ""
+  },
+  {
+   "arquivo": "bruto01.mp4",
+   "de": "E",
+   "ate": "sabor",
+   "de_i": 127,
+   "ate_i": 134,
+   "obs": ""
+  },
+  {
+   "arquivo": "bruto01.mp4",
+   "de": "E",
+   "ate": "gostos",
+   "de_i": 135,
+   "ate_i": 148,
+   "obs": ""
+  },
+  {
+   "arquivo": "bruto01.mp4",
+   "de": "Então",
+   "ate": "dia",
+   "de_i": 149,
+   "ate_i": 164,
+   "obs": ""
+  },
+  {
+   "arquivo": "bruto01.mp4",
+   "de": "E",
+   "ate": "sorteio",
+   "de_i": 165,
+   "ate_i": 172,
+   "obs": ""
+  },
+  {
+   "arquivo": "bruto01.mp4",
+   "de": "Lê",
+   "ate": "regras",
+   "de_i": 177,
+   "ate_i": 183,
+   "obs": ""
+  },
+  {
+   "arquivo": "bruto01.mp4",
+   "de": "Porque",
+   "ate": "hein?",
+   "de_i": 184,
+   "ate_i": 204,
+   "obs": ""
+  },
+  {
+   "arquivo": "bruto01.mp4",
+   "de": "Ah,",
+   "ate": "é,",
+   "de_i": 207,
+   "ate_i": 216,
+   "obs": ""
+  },
+  {
+   "arquivo": "bruto01.mp4",
+   "de": "Entra",
+   "ate": "publicações",
+   "de_i": 218,
+   "ate_i": 230,
+   "obs": ""
+  }
+ ]
+}

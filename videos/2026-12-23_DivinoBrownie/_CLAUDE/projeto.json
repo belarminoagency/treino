@@ -1,0 +1,2102 @@
+{
+ "projeto": "2026-12-23_DivinoBrownie",
+ "perfil": "principal",
+ "tipo": "apresentador",
+ "formato": "vertical",
+ "espelhar": false,
+ "cliente": "Divino Brownie (doceria)",
+ "brutos": [
+  {
+   "arquivo": "bruto01.mp4",
+   "original": "divino brownie.MOV (HEVC HLG 1080x1920, comprimido no PC para 19 MB)",
+   "espelhar": false,
+   "papel": "camera"
+  }
+ ],
+ "etapas": {
+  "iniciar": "concluido",
+  "preparar": "pendente",
+  "cortes": "pendente",
+  "legendas": "pendente",
+  "motion_mapa": "nao_precisa",
+  "motion_render": "nao_precisa",
+  "camera": "pendente",
+  "sfx": "nao_precisa",
+  "final": "pendente"
+ },
+ "pendencias": [],
+ "ferramentas": {
+  "hyperframes": "0.9.46"
+ },
+ "midia": {
+  "fps": 30,
+  "largura": 1080,
+  "altura": 1920,
+  "espelhado": false,
+  "itens": [
+   {
+    "arquivo": "bruto01.mp4",
+    "duracao": 80.903333,
+    "largura": 1080,
+    "altura": 1920,
+    "rotacao": 0,
+    "fps_medio": 30.0,
+    "vfr": false,
+    "audio": true,
+    "hdr": "arib-std-b67",
+    "trabalho": "_CLAUDE/midia/bruto01_trab.mp4",
+    "duracao_trab": 80.917
+   }
+  ],
+  "alertas": [],
+  "obs": "CFR"
+ },
+ "transcricao": {
+  "modelo": "faster-whisper large-v3-turbo cpu int8 word_timestamps",
+  "palavras": "_CLAUDE/transcricao/palavras.json",
+  "frases": "_CLAUDE/transcricao/frases.txt",
+  "avisos": [],
+  "segundos_gastos": 71
+ },
+ "silencios": {
+  "bruto01.mp4": [
+   [
+    0.0,
+    0.43
+   ],
+   [
+    1.39,
+    1.73
+   ],
+   [
+    13.99,
+    15.05
+   ],
+   [
+    24.29,
+    24.87
+   ],
+   [
+    28.17,
+    29.77
+   ],
+   [
+    32.45,
+    33.53
+   ],
+   [
+    40.97,
+    41.61
+   ],
+   [
+    60.01,
+    60.43
+   ],
+   [
+    70.71,
+    71.25
+   ],
+   [
+    74.25,
+    74.97
+   ],
+   [
+    79.23,
+    80.917
+   ]
+  ]
+ },
+ "cortes": {
+  "versao": 1,
+  "fps": 30,
+  "segmentos": [
+   {
+    "id": "s001",
+    "arquivo": "bruto01.mp4",
+    "ini": 0.2667,
+    "fim": 2.2667,
+    "frame_ini": 8,
+    "frame_fim": 68,
+    "texto": "Oi pessoal, tudo bem?",
+    "obs": ""
+   },
+   {
+    "id": "s002",
+    "arquivo": "bruto01.mp4",
+    "ini": 2.1667,
+    "fim": 5.9333,
+    "frame_ini": 65,
+    "frame_fim": 178,
+    "texto": "Hoje eu vim falar pra vocês de sorteio de Natal que tá rolando aqui no perfil do Divino",
+    "obs": ""
+   },
+   {
+    "id": "s003",
+    "arquivo": "bruto01.mp4",
+    "ini": 6.0,
+    "fim": 9.7333,
+    "frame_ini": 180,
+    "frame_fim": 292,
+    "texto": "Se tu ainda não viu, tu ainda não participou, eu te aconselhei lá a participar agora",
+    "obs": ""
+   },
+   {
+    "id": "s004",
+    "arquivo": "bruto01.mp4",
+    "ini": 9.8,
+    "fim": 11.3333,
+    "frame_ini": 294,
+    "frame_fim": 340,
+    "texto": "Ah, até como é que funciona?",
+    "obs": ""
+   },
+   {
+    "id": "s005",
+    "arquivo": "bruto01.mp4",
+    "ini": 11.2667,
+    "fim": 14.1667,
+    "frame_ini": 338,
+    "frame_fim": 425,
+    "texto": "Você não tem que comprar número, não é rifa nem nada disso",
+    "obs": ""
+   },
+   {
+    "id": "s006",
+    "arquivo": "bruto01.mp4",
+    "ini": 14.9,
+    "fim": 18.3333,
+    "frame_ini": 447,
+    "frame_fim": 550,
+    "texto": "Totalmente gratuito e você ainda concorre a dois prêmios",
+    "obs": ""
+   },
+   {
+    "id": "s007",
+    "arquivo": "bruto01.mp4",
+    "ini": 18.4,
+    "fim": 21.7,
+    "frame_ini": 552,
+    "frame_fim": 651,
+    "texto": "Serão dois ganhadores, portanto, dois prêmios",
+    "obs": ""
+   },
+   {
+    "id": "s008",
+    "arquivo": "bruto01.mp4",
+    "ini": 24.7333,
+    "fim": 28.3667,
+    "frame_ini": 742,
+    "frame_fim": 851,
+    "texto": "O prêmio do primeiro ganhador será um trio variático",
+    "obs": ""
+   },
+   {
+    "id": "s009",
+    "arquivo": "bruto01.mp4",
+    "ini": 29.6333,
+    "fim": 32.6333,
+    "frame_ini": 889,
+    "frame_fim": 979,
+    "texto": "Trouxe aqui as patinhas pra mostrar pra vocês",
+    "obs": ""
+   },
+   {
+    "id": "s010",
+    "arquivo": "bruto01.mp4",
+    "ini": 33.3667,
+    "fim": 38.2667,
+    "frame_ini": 1001,
+    "frame_fim": 1148,
+    "texto": "Isso aqui, gente, sensacional O sabor do real",
+    "obs": ""
+   },
+   {
+    "id": "s011",
+    "arquivo": "bruto01.mp4",
+    "ini": 38.3,
+    "fim": 43.4,
+    "frame_ini": 1149,
+    "frame_fim": 1302,
+    "texto": "O segundo ganhador era Dois copos da felicidade",
+    "obs": ""
+   },
+   {
+    "id": "s012",
+    "arquivo": "bruto01.mp4",
+    "ini": 43.4667,
+    "fim": 47.8333,
+    "frame_ini": 1304,
+    "frame_fim": 1435,
+    "texto": "Trouxe aqui esse modelo fera e o nosso copo Kinder Pra vocês verem",
+    "obs": ""
+   },
+   {
+    "id": "s013",
+    "arquivo": "bruto01.mp4",
+    "ini": 47.8667,
+    "fim": 50.7333,
+    "frame_ini": 1436,
+    "frame_fim": 1522,
+    "texto": "E lembrando que vocês podem escolher o sabor",
+    "obs": ""
+   },
+   {
+    "id": "s014",
+    "arquivo": "bruto01.mp4",
+    "ini": 50.7667,
+    "fim": 54.2667,
+    "frame_ini": 1523,
+    "frame_fim": 1628,
+    "texto": "E nós temos uma variedade muito legal Que se encaixa em todos os gostos",
+    "obs": ""
+   },
+   {
+    "id": "s015",
+    "arquivo": "bruto01.mp4",
+    "ini": 54.3,
+    "fim": 58.7,
+    "frame_ini": 1629,
+    "frame_fim": 1761,
+    "texto": "Então se você ainda não for participar Vai correndo participar, porque hoje é o último dia",
+    "obs": ""
+   },
+   {
+    "id": "s016",
+    "arquivo": "bruto01.mp4",
+    "ini": 58.7333,
+    "fim": 61.6,
+    "frame_ini": 1762,
+    "frame_fim": 1848,
+    "texto": "E amanhã, dia 24, será o nosso sorteio",
+    "obs": ""
+   },
+   {
+    "id": "s017",
+    "arquivo": "bruto01.mp4",
+    "ini": 62.9,
+    "fim": 65.7333,
+    "frame_ini": 1887,
+    "frame_fim": 1972,
+    "texto": "Lê a legenda Segue todas as regras",
+    "obs": ""
+   },
+   {
+    "id": "s018",
+    "arquivo": "bruto01.mp4",
+    "ini": 65.8,
+    "fim": 70.9333,
+    "frame_ini": 1974,
+    "frame_fim": 2128,
+    "texto": "Porque se você não seguir a regra e for sorteado, não vai valer Precisa seguir todas as regras à risca, hein?",
+    "obs": ""
+   },
+   {
+    "id": "s019",
+    "arquivo": "bruto01.mp4",
+    "ini": 71.6667,
+    "fim": 74.0,
+    "frame_ini": 2150,
+    "frame_fim": 2220,
+    "texto": "Ah, Estê, se você não souber como é que é,",
+    "obs": ""
+   },
+   {
+    "id": "s020",
+    "arquivo": "bruto01.mp4",
+    "ini": 74.8333,
+    "fim": 79.4333,
+    "frame_ini": 2245,
+    "frame_fim": 2383,
+    "texto": "Entra em Perfilha Divino É o post que tá fixado Nas nossas publicações",
+    "obs": ""
+   }
+  ],
+  "duracao": 70.2
+ },
+ "marcadores": [],
+ "legendas": {
+  "versao": 1,
+  "cortes_versao": 1,
+  "duracao": 70.2,
+  "blocos": [
+   {
+    "id": "lg01",
+    "palavras": [
+     {
+      "w": "Oi",
+      "t": "Oi",
+      "ini": 0.163,
+      "fim": 0.643
+     },
+     {
+      "w": "pessoal,",
+      "t": "pessoal",
+      "ini": 0.643,
+      "fim": 1.123
+     }
+    ]
+   },
+   {
+    "id": "lg02",
+    "palavras": [
+     {
+      "w": "tudo",
+      "t": "tudo",
+      "ini": 1.463,
+      "fim": 1.603
+     },
+     {
+      "w": "bem?",
+      "t": "bem?",
+      "ini": 1.603,
+      "fim": 1.883
+     }
+    ]
+   },
+   {
+    "id": "lg03",
+    "palavras": [
+     {
+      "w": "Hoje",
+      "t": "Hoje",
+      "ini": 2.103,
+      "fim": 2.263
+     },
+     {
+      "w": "eu",
+      "t": "eu",
+      "ini": 2.263,
+      "fim": 2.323
+     },
+     {
+      "w": "vim",
+      "t": "vim",
+      "ini": 2.323,
+      "fim": 2.403
+     }
+    ]
+   },
+   {
+    "id": "lg04",
+    "palavras": [
+     {
+      "w": "falar",
+      "t": "falar",
+      "ini": 2.403,
+      "fim": 2.643
+     },
+     {
+      "w": "pra",
+      "t": "pra",
+      "ini": 2.643,
+      "fim": 2.783
+     },
+     {
+      "w": "vocês",
+      "t": "vocês",
+      "ini": 2.783,
+      "fim": 3.083
+     }
+    ]
+   },
+   {
+    "id": "lg05",
+    "palavras": [
+     {
+      "w": "de",
+      "t": "de",
+      "ini": 3.083,
+      "fim": 3.243
+     },
+     {
+      "w": "sorteio",
+      "t": "sorteio",
+      "ini": 3.243,
+      "fim": 3.743
+     }
+    ],
+    "destaque": 1
+   },
+   {
+    "id": "lg06",
+    "palavras": [
+     {
+      "w": "de",
+      "t": "de",
+      "ini": 3.743,
+      "fim": 3.883
+     },
+     {
+      "w": "Natal",
+      "t": "Natal",
+      "ini": 3.883,
+      "fim": 4.243
+     }
+    ],
+    "destaque": 1
+   },
+   {
+    "id": "lg07",
+    "palavras": [
+     {
+      "w": "que",
+      "t": "que",
+      "ini": 4.243,
+      "fim": 4.383
+     },
+     {
+      "w": "tá",
+      "t": "tá",
+      "ini": 4.383,
+      "fim": 4.423
+     },
+     {
+      "w": "rolando",
+      "t": "rolando",
+      "ini": 4.423,
+      "fim": 4.703
+     }
+    ]
+   },
+   {
+    "id": "lg08",
+    "palavras": [
+     {
+      "w": "aqui",
+      "t": "aqui",
+      "ini": 4.703,
+      "fim": 4.943
+     },
+     {
+      "w": "no",
+      "t": "no",
+      "ini": 4.943,
+      "fim": 5.063
+     },
+     {
+      "w": "perfil",
+      "t": "perfil",
+      "ini": 5.063,
+      "fim": 5.383
+     }
+    ]
+   },
+   {
+    "id": "lg09",
+    "palavras": [
+     {
+      "w": "do",
+      "t": "do",
+      "ini": 5.383,
+      "fim": 5.443
+     },
+     {
+      "w": "Divino",
+      "t": "Divino",
+      "ini": 5.443,
+      "fim": 5.767
+     }
+    ],
+    "destaque": 1
+   },
+   {
+    "id": "lg10",
+    "palavras": [
+     {
+      "w": "Se",
+      "t": "Se",
+      "ini": 5.767,
+      "fim": 6.257
+     },
+     {
+      "w": "tu",
+      "t": "tu",
+      "ini": 6.257,
+      "fim": 6.377
+     },
+     {
+      "w": "ainda",
+      "t": "ainda",
+      "ini": 6.377,
+      "fim": 6.577
+     }
+    ]
+   },
+   {
+    "id": "lg11",
+    "palavras": [
+     {
+      "w": "não",
+      "t": "não",
+      "ini": 6.577,
+      "fim": 6.777
+     },
+     {
+      "w": "viu,",
+      "t": "viu",
+      "ini": 6.777,
+      "fim": 6.977
+     }
+    ]
+   },
+   {
+    "id": "lg12",
+    "palavras": [
+     {
+      "w": "tu",
+      "t": "tu",
+      "ini": 7.077,
+      "fim": 7.157
+     },
+     {
+      "w": "ainda",
+      "t": "ainda",
+      "ini": 7.157,
+      "fim": 7.337
+     },
+     {
+      "w": "não",
+      "t": "não",
+      "ini": 7.337,
+      "fim": 7.477
+     }
+    ]
+   },
+   {
+    "id": "lg13",
+    "palavras": [
+     {
+      "w": "participou,",
+      "t": "participou",
+      "ini": 7.477,
+      "fim": 7.977
+     }
+    ]
+   },
+   {
+    "id": "lg14",
+    "palavras": [
+     {
+      "w": "eu",
+      "t": "eu",
+      "ini": 8.057,
+      "fim": 8.117
+     },
+     {
+      "w": "te",
+      "t": "te",
+      "ini": 8.117,
+      "fim": 8.117
+     },
+     {
+      "w": "aconselhei",
+      "t": "aconselhei",
+      "ini": 8.117,
+      "fim": 8.517
+     }
+    ]
+   },
+   {
+    "id": "lg15",
+    "palavras": [
+     {
+      "w": "lá",
+      "t": "lá",
+      "ini": 8.517,
+      "fim": 8.677
+     },
+     {
+      "w": "a",
+      "t": "a",
+      "ini": 8.677,
+      "fim": 8.797
+     },
+     {
+      "w": "participar",
+      "t": "participar",
+      "ini": 8.797,
+      "fim": 9.097
+     }
+    ],
+    "destaque": 2
+   },
+   {
+    "id": "lg16",
+    "palavras": [
+     {
+      "w": "agora",
+      "t": "agora",
+      "ini": 9.097,
+      "fim": 9.5
+     }
+    ],
+    "destaque": 0
+   },
+   {
+    "id": "lg18",
+    "palavras": [
+     {
+      "w": "até",
+      "t": "E",
+      "ini": 10.19,
+      "fim": 10.23
+     },
+     {
+      "w": "como",
+      "t": "como",
+      "ini": 10.23,
+      "fim": 10.47
+     },
+     {
+      "w": "é",
+      "t": "é",
+      "ini": 10.47,
+      "fim": 10.53
+     }
+    ]
+   },
+   {
+    "id": "lg19",
+    "palavras": [
+     {
+      "w": "que",
+      "t": "que",
+      "ini": 10.53,
+      "fim": 10.61
+     },
+     {
+      "w": "funciona?",
+      "t": "funciona?",
+      "ini": 10.61,
+      "fim": 10.95
+     }
+    ],
+    "destaque": 1
+   },
+   {
+    "id": "lg20",
+    "palavras": [
+     {
+      "w": "Você",
+      "t": "Você",
+      "ini": 11.136,
+      "fim": 11.296
+     },
+     {
+      "w": "não",
+      "t": "não",
+      "ini": 11.296,
+      "fim": 11.477
+     },
+     {
+      "w": "tem",
+      "t": "tem",
+      "ini": 11.477,
+      "fim": 11.596
+     }
+    ]
+   },
+   {
+    "id": "lg21",
+    "palavras": [
+     {
+      "w": "que",
+      "t": "que",
+      "ini": 11.596,
+      "fim": 11.697
+     },
+     {
+      "w": "comprar",
+      "t": "comprar",
+      "ini": 11.697,
+      "fim": 11.956
+     },
+     {
+      "w": "número,",
+      "t": "número",
+      "ini": 11.956,
+      "fim": 12.356
+     }
+    ],
+    "destaque": 2
+   },
+   {
+    "id": "lg22",
+    "palavras": [
+     {
+      "w": "não",
+      "t": "não",
+      "ini": 12.477,
+      "fim": 12.576
+     },
+     {
+      "w": "é",
+      "t": "é",
+      "ini": 12.576,
+      "fim": 12.716
+     },
+     {
+      "w": "rifa",
+      "t": "rifa",
+      "ini": 12.716,
+      "fim": 12.996
+     }
+    ],
+    "destaque": 2
+   },
+   {
+    "id": "lg23",
+    "palavras": [
+     {
+      "w": "nem",
+      "t": "nem",
+      "ini": 12.996,
+      "fim": 13.136
+     },
+     {
+      "w": "nada",
+      "t": "nada",
+      "ini": 13.136,
+      "fim": 13.436
+     },
+     {
+      "w": "disso",
+      "t": "disso",
+      "ini": 13.436,
+      "fim": 13.756
+     }
+    ]
+   },
+   {
+    "id": "lg24",
+    "palavras": [
+     {
+      "w": "Totalmente",
+      "t": "Totalmente",
+      "ini": 14.083,
+      "fim": 14.523
+     },
+     {
+      "w": "gratuito",
+      "t": "gratuito",
+      "ini": 14.523,
+      "fim": 14.963
+     }
+    ],
+    "destaque": 1
+   },
+   {
+    "id": "lg25",
+    "palavras": [
+     {
+      "w": "e",
+      "t": "e",
+      "ini": 14.963,
+      "fim": 15.323
+     },
+     {
+      "w": "você",
+      "t": "você",
+      "ini": 15.323,
+      "fim": 15.543
+     },
+     {
+      "w": "ainda",
+      "t": "ainda",
+      "ini": 15.543,
+      "fim": 15.723
+     }
+    ]
+   },
+   {
+    "id": "lg26",
+    "palavras": [
+     {
+      "w": "concorre",
+      "t": "concorre",
+      "ini": 15.723,
+      "fim": 16.263
+     },
+     {
+      "w": "a",
+      "t": "a",
+      "ini": 16.263,
+      "fim": 16.423
+     },
+     {
+      "w": "dois",
+      "t": "dois",
+      "ini": 16.423,
+      "fim": 16.823
+     }
+    ],
+    "destaque": 2
+   },
+   {
+    "id": "lg27",
+    "palavras": [
+     {
+      "w": "prêmios",
+      "t": "prêmios",
+      "ini": 16.823,
+      "fim": 17.367
+     }
+    ],
+    "destaque": 0
+   },
+   {
+    "id": "lg28",
+    "palavras": [
+     {
+      "w": "Serão",
+      "t": "Serão",
+      "ini": 17.367,
+      "fim": 18.197
+     },
+     {
+      "w": "dois",
+      "t": "dois",
+      "ini": 18.197,
+      "fim": 18.456
+     },
+     {
+      "w": "ganhadores,",
+      "t": "ganhadores",
+      "ini": 18.456,
+      "fim": 19.017
+     }
+    ],
+    "destaque": 2
+   },
+   {
+    "id": "lg29",
+    "palavras": [
+     {
+      "w": "portanto,",
+      "t": "portanto",
+      "ini": 19.257,
+      "fim": 19.757
+     }
+    ]
+   },
+   {
+    "id": "lg30",
+    "palavras": [
+     {
+      "w": "dois",
+      "t": "dois",
+      "ini": 19.897,
+      "fim": 20.197
+     },
+     {
+      "w": "prêmios",
+      "t": "prêmios",
+      "ini": 20.197,
+      "fim": 20.667
+     }
+    ],
+    "destaque": 1
+   },
+   {
+    "id": "lg31",
+    "palavras": [
+     {
+      "w": "O",
+      "t": "O",
+      "ini": 20.803,
+      "fim": 21.243
+     },
+     {
+      "w": "prêmio",
+      "t": "prêmio",
+      "ini": 21.243,
+      "fim": 21.443
+     }
+    ]
+   },
+   {
+    "id": "lg32",
+    "palavras": [
+     {
+      "w": "do",
+      "t": "do",
+      "ini": 21.443,
+      "fim": 21.583
+     },
+     {
+      "w": "primeiro",
+      "t": "primeiro",
+      "ini": 21.583,
+      "fim": 21.863
+     },
+     {
+      "w": "ganhador",
+      "t": "ganhador",
+      "ini": 21.863,
+      "fim": 22.323
+     }
+    ],
+    "destaque": 1
+   },
+   {
+    "id": "lg33",
+    "palavras": [
+     {
+      "w": "será",
+      "t": "será",
+      "ini": 22.323,
+      "fim": 22.663
+     },
+     {
+      "w": "um",
+      "t": "um",
+      "ini": 22.663,
+      "fim": 22.943
+     },
+     {
+      "w": "trio",
+      "t": "trio",
+      "ini": 22.943,
+      "fim": 23.323
+     }
+    ],
+    "destaque": 2
+   },
+   {
+    "id": "lg35",
+    "palavras": [
+     {
+      "w": "Trouxe",
+      "t": "Trouxe",
+      "ini": 24.437,
+      "fim": 25.057
+     },
+     {
+      "w": "aqui",
+      "t": "aqui",
+      "ini": 25.057,
+      "fim": 25.277
+     }
+    ]
+   },
+   {
+    "id": "lg37",
+    "palavras": [
+     {
+      "w": "pra",
+      "t": "pra",
+      "ini": 25.857,
+      "fim": 26.097
+     },
+     {
+      "w": "mostrar",
+      "t": "mostrar",
+      "ini": 26.097,
+      "fim": 26.377
+     }
+    ]
+   },
+   {
+    "id": "lg38",
+    "palavras": [
+     {
+      "w": "pra",
+      "t": "pra",
+      "ini": 26.377,
+      "fim": 26.537
+     },
+     {
+      "w": "vocês",
+      "t": "vocês",
+      "ini": 26.537,
+      "fim": 27.117
+     }
+    ]
+   },
+   {
+    "id": "lg39",
+    "palavras": [
+     {
+      "w": "Isso",
+      "t": "Isso",
+      "ini": 27.463,
+      "fim": 28.083
+     },
+     {
+      "w": "aqui,",
+      "t": "aqui",
+      "ini": 28.083,
+      "fim": 28.323
+     }
+    ]
+   },
+   {
+    "id": "lg40",
+    "palavras": [
+     {
+      "w": "gente,",
+      "t": "gente",
+      "ini": 28.343,
+      "fim": 28.563
+     }
+    ]
+   },
+   {
+    "id": "lg41",
+    "palavras": [
+     {
+      "w": "sensacional",
+      "t": "sensacional",
+      "ini": 28.623,
+      "fim": 29.683
+     }
+    ],
+    "destaque": 0
+   },
+   {
+    "id": "lg42",
+    "palavras": [
+     {
+      "w": "O",
+      "t": "um",
+      "ini": 29.683,
+      "fim": 30.423
+     },
+     {
+      "w": "sabor",
+      "t": "sabor",
+      "ini": 30.423,
+      "fim": 30.923
+     },
+     {
+      "w": "real",
+      "t": "surreal",
+      "ini": 30.923,
+      "fim": 32.2
+     }
+    ],
+    "destaque": 2
+   },
+   {
+    "id": "lg43",
+    "palavras": [
+     {
+      "w": "O",
+      "t": "O",
+      "ini": 32.2,
+      "fim": 32.77
+     },
+     {
+      "w": "segundo",
+      "t": "segundo",
+      "ini": 32.77,
+      "fim": 33.19
+     },
+     {
+      "w": "ganhador",
+      "t": "ganhador",
+      "ini": 33.19,
+      "fim": 33.95
+     }
+    ],
+    "destaque": 1
+   },
+   {
+    "id": "lg44",
+    "palavras": [
+     {
+      "w": "era",
+      "t": "era",
+      "ini": 33.95,
+      "fim": 34.87
+     }
+    ]
+   },
+   {
+    "id": "lg45",
+    "palavras": [
+     {
+      "w": "Dois",
+      "t": "Dois",
+      "ini": 35.51,
+      "fim": 36.13
+     },
+     {
+      "w": "copos",
+      "t": "copos",
+      "ini": 36.13,
+      "fim": 36.55
+     }
+    ],
+    "destaque": 1
+   },
+   {
+    "id": "lg46",
+    "palavras": [
+     {
+      "w": "da",
+      "t": "da",
+      "ini": 36.55,
+      "fim": 36.71
+     },
+     {
+      "w": "felicidade",
+      "t": "felicidade",
+      "ini": 36.71,
+      "fim": 37.3
+     }
+    ],
+    "destaque": 1
+   },
+   {
+    "id": "lg47",
+    "palavras": [
+     {
+      "w": "Trouxe",
+      "t": "Trouxe",
+      "ini": 37.3,
+      "fim": 37.643
+     },
+     {
+      "w": "aqui",
+      "t": "aqui",
+      "ini": 37.643,
+      "fim": 37.843
+     },
+     {
+      "w": "esse",
+      "t": "esse",
+      "ini": 37.843,
+      "fim": 38.043
+     }
+    ]
+   },
+   {
+    "id": "lg48",
+    "palavras": [
+     {
+      "w": "modelo",
+      "t": "modelo",
+      "ini": 38.043,
+      "fim": 38.423
+     },
+     {
+      "w": "fera",
+      "t": "Ferrero",
+      "ini": 38.423,
+      "fim": 38.883
+     }
+    ],
+    "destaque": 1
+   },
+   {
+    "id": "lg49",
+    "palavras": [
+     {
+      "w": "e",
+      "t": "e",
+      "ini": 38.883,
+      "fim": 39.303
+     },
+     {
+      "w": "o",
+      "t": "o",
+      "ini": 39.303,
+      "fim": 39.603
+     },
+     {
+      "w": "nosso",
+      "t": "nosso",
+      "ini": 39.603,
+      "fim": 39.803
+     }
+    ]
+   },
+   {
+    "id": "lg50",
+    "palavras": [
+     {
+      "w": "copo",
+      "t": "copo",
+      "ini": 39.803,
+      "fim": 40.123
+     },
+     {
+      "w": "Kinder",
+      "t": "Kinder",
+      "ini": 40.123,
+      "fim": 40.403
+     }
+    ],
+    "destaque": 1
+   },
+   {
+    "id": "lg51",
+    "palavras": [
+     {
+      "w": "Pra",
+      "t": "Pra",
+      "ini": 40.403,
+      "fim": 40.903
+     },
+     {
+      "w": "vocês",
+      "t": "vocês",
+      "ini": 40.903,
+      "fim": 41.243
+     },
+     {
+      "w": "verem",
+      "t": "verem",
+      "ini": 41.243,
+      "fim": 41.666
+     }
+    ]
+   },
+   {
+    "id": "lg52",
+    "palavras": [
+     {
+      "w": "E",
+      "t": "E",
+      "ini": 41.666,
+      "fim": 42.35
+     },
+     {
+      "w": "lembrando",
+      "t": "lembrando",
+      "ini": 42.35,
+      "fim": 42.85
+     }
+    ]
+   },
+   {
+    "id": "lg53",
+    "palavras": [
+     {
+      "w": "que",
+      "t": "que",
+      "ini": 42.85,
+      "fim": 43.03
+     },
+     {
+      "w": "vocês",
+      "t": "vocês",
+      "ini": 43.03,
+      "fim": 43.35
+     },
+     {
+      "w": "podem",
+      "t": "podem",
+      "ini": 43.35,
+      "fim": 43.75
+     }
+    ]
+   },
+   {
+    "id": "lg54",
+    "palavras": [
+     {
+      "w": "escolher",
+      "t": "escolher",
+      "ini": 43.75,
+      "fim": 44.13
+     },
+     {
+      "w": "o",
+      "t": "o",
+      "ini": 44.13,
+      "fim": 44.25
+     },
+     {
+      "w": "sabor",
+      "t": "sabor",
+      "ini": 44.25,
+      "fim": 44.533
+     }
+    ],
+    "destaque": 2
+   },
+   {
+    "id": "lg55",
+    "palavras": [
+     {
+      "w": "E",
+      "t": "E",
+      "ini": 44.533,
+      "fim": 44.636
+     },
+     {
+      "w": "nós",
+      "t": "nós",
+      "ini": 44.636,
+      "fim": 44.776
+     },
+     {
+      "w": "temos",
+      "t": "temos",
+      "ini": 44.776,
+      "fim": 44.956
+     }
+    ]
+   },
+   {
+    "id": "lg56",
+    "palavras": [
+     {
+      "w": "uma",
+      "t": "uma",
+      "ini": 44.956,
+      "fim": 45.156
+     },
+     {
+      "w": "variedade",
+      "t": "variedade",
+      "ini": 45.156,
+      "fim": 45.736
+     },
+     {
+      "w": "muito",
+      "t": "muito",
+      "ini": 45.736,
+      "fim": 46.196
+     }
+    ],
+    "destaque": 1
+   },
+   {
+    "id": "lg57",
+    "palavras": [
+     {
+      "w": "legal",
+      "t": "legal",
+      "ini": 46.196,
+      "fim": 46.576
+     }
+    ]
+   },
+   {
+    "id": "lg58",
+    "palavras": [
+     {
+      "w": "se",
+      "t": "se",
+      "ini": 46.716,
+      "fim": 46.856
+     },
+     {
+      "w": "encaixa",
+      "t": "encaixa",
+      "ini": 46.856,
+      "fim": 47.136
+     }
+    ]
+   },
+   {
+    "id": "lg59",
+    "palavras": [
+     {
+      "w": "em",
+      "t": "em",
+      "ini": 47.136,
+      "fim": 47.216
+     },
+     {
+      "w": "todos",
+      "t": "todos",
+      "ini": 47.216,
+      "fim": 47.456
+     }
+    ]
+   },
+   {
+    "id": "lg60",
+    "palavras": [
+     {
+      "w": "os",
+      "t": "os",
+      "ini": 47.456,
+      "fim": 47.656
+     },
+     {
+      "w": "gostos",
+      "t": "gostos",
+      "ini": 47.656,
+      "fim": 48.033
+     }
+    ],
+    "destaque": 1
+   },
+   {
+    "id": "lg61",
+    "palavras": [
+     {
+      "w": "Então",
+      "t": "Então",
+      "ini": 48.033,
+      "fim": 48.423
+     },
+     {
+      "w": "se",
+      "t": "se",
+      "ini": 48.423,
+      "fim": 48.603
+     },
+     {
+      "w": "você",
+      "t": "você",
+      "ini": 48.603,
+      "fim": 48.743
+     }
+    ]
+   },
+   {
+    "id": "lg62",
+    "palavras": [
+     {
+      "w": "ainda",
+      "t": "ainda",
+      "ini": 48.743,
+      "fim": 48.943
+     },
+     {
+      "w": "não",
+      "t": "não",
+      "ini": 48.943,
+      "fim": 49.163
+     },
+     {
+      "w": "for",
+      "t": "for",
+      "ini": 49.163,
+      "fim": 49.363
+     }
+    ]
+   },
+   {
+    "id": "lg63",
+    "palavras": [
+     {
+      "w": "participar",
+      "t": "participar",
+      "ini": 49.363,
+      "fim": 49.843
+     },
+     {
+      "w": "Vai",
+      "t": "Vai",
+      "ini": 49.843,
+      "fim": 50.403
+     },
+     {
+      "w": "correndo",
+      "t": "correndo",
+      "ini": 50.403,
+      "fim": 50.703
+     }
+    ]
+   },
+   {
+    "id": "lg64",
+    "palavras": [
+     {
+      "w": "participar,",
+      "t": "participar",
+      "ini": 50.703,
+      "fim": 51.003
+     }
+    ],
+    "destaque": 0
+   },
+   {
+    "id": "lg65",
+    "palavras": [
+     {
+      "w": "porque",
+      "t": "porque",
+      "ini": 51.143,
+      "fim": 51.243
+     },
+     {
+      "w": "hoje",
+      "t": "hoje",
+      "ini": 51.243,
+      "fim": 51.683
+     },
+     {
+      "w": "é",
+      "t": "é",
+      "ini": 51.683,
+      "fim": 51.763
+     }
+    ]
+   },
+   {
+    "id": "lg66",
+    "palavras": [
+     {
+      "w": "o",
+      "t": "o",
+      "ini": 51.763,
+      "fim": 51.883
+     },
+     {
+      "w": "último",
+      "t": "último",
+      "ini": 51.883,
+      "fim": 52.143
+     },
+     {
+      "w": "dia",
+      "t": "dia",
+      "ini": 52.143,
+      "fim": 52.433
+     }
+    ],
+    "destaque": 1
+   },
+   {
+    "id": "lg67",
+    "palavras": [
+     {
+      "w": "E",
+      "t": "E",
+      "ini": 52.433,
+      "fim": 52.57
+     },
+     {
+      "w": "amanhã,",
+      "t": "amanhã",
+      "ini": 52.57,
+      "fim": 53.07
+     }
+    ]
+   },
+   {
+    "id": "lg68",
+    "palavras": [
+     {
+      "w": "dia",
+      "t": "dia",
+      "ini": 53.09,
+      "fim": 53.21
+     },
+     {
+      "w": "24,",
+      "t": "24",
+      "ini": 53.21,
+      "fim": 53.71
+     }
+    ],
+    "destaque": 1
+   },
+   {
+    "id": "lg69",
+    "palavras": [
+     {
+      "w": "será",
+      "t": "será",
+      "ini": 54.13,
+      "fim": 54.41
+     },
+     {
+      "w": "o",
+      "t": "o",
+      "ini": 54.41,
+      "fim": 54.59
+     },
+     {
+      "w": "nosso",
+      "t": "nosso",
+      "ini": 54.59,
+      "fim": 54.73
+     }
+    ]
+   },
+   {
+    "id": "lg70",
+    "palavras": [
+     {
+      "w": "sorteio",
+      "t": "sorteio",
+      "ini": 54.73,
+      "fim": 55.3
+     }
+    ],
+    "destaque": 0
+   },
+   {
+    "id": "lg71",
+    "palavras": [
+     {
+      "w": "Lê",
+      "t": "Lê",
+      "ini": 55.3,
+      "fim": 56.07
+     },
+     {
+      "w": "a",
+      "t": "a",
+      "ini": 56.07,
+      "fim": 56.21
+     },
+     {
+      "w": "legenda",
+      "t": "legenda",
+      "ini": 56.21,
+      "fim": 56.67
+     }
+    ],
+    "destaque": 2
+   },
+   {
+    "id": "lg72",
+    "palavras": [
+     {
+      "w": "Segue",
+      "t": "Segue",
+      "ini": 56.67,
+      "fim": 57.45
+     },
+     {
+      "w": "todas",
+      "t": "todas",
+      "ini": 57.45,
+      "fim": 57.67
+     }
+    ]
+   },
+   {
+    "id": "lg73",
+    "palavras": [
+     {
+      "w": "as",
+      "t": "as",
+      "ini": 57.67,
+      "fim": 57.85
+     },
+     {
+      "w": "regras",
+      "t": "regras",
+      "ini": 57.85,
+      "fim": 58.133
+     }
+    ],
+    "destaque": 1
+   },
+   {
+    "id": "lg74",
+    "palavras": [
+     {
+      "w": "Porque",
+      "t": "Porque",
+      "ini": 58.133,
+      "fim": 58.343
+     },
+     {
+      "w": "se",
+      "t": "se",
+      "ini": 58.343,
+      "fim": 58.603
+     },
+     {
+      "w": "você",
+      "t": "você",
+      "ini": 58.603,
+      "fim": 58.823
+     }
+    ]
+   },
+   {
+    "id": "lg75",
+    "palavras": [
+     {
+      "w": "não",
+      "t": "não",
+      "ini": 58.823,
+      "fim": 58.963
+     },
+     {
+      "w": "seguir",
+      "t": "seguir",
+      "ini": 58.963,
+      "fim": 59.203
+     }
+    ]
+   },
+   {
+    "id": "lg76",
+    "palavras": [
+     {
+      "w": "a",
+      "t": "a",
+      "ini": 59.203,
+      "fim": 59.303
+     },
+     {
+      "w": "regra",
+      "t": "regra",
+      "ini": 59.303,
+      "fim": 59.463
+     }
+    ]
+   },
+   {
+    "id": "lg77",
+    "palavras": [
+     {
+      "w": "e",
+      "t": "e",
+      "ini": 59.463,
+      "fim": 59.583
+     },
+     {
+      "w": "for",
+      "t": "for",
+      "ini": 59.583,
+      "fim": 59.623
+     },
+     {
+      "w": "sorteado,",
+      "t": "sorteado",
+      "ini": 59.623,
+      "fim": 60.163
+     }
+    ]
+   },
+   {
+    "id": "lg78",
+    "palavras": [
+     {
+      "w": "não",
+      "t": "não",
+      "ini": 60.263,
+      "fim": 60.523
+     },
+     {
+      "w": "vai",
+      "t": "vai",
+      "ini": 60.523,
+      "fim": 60.683
+     },
+     {
+      "w": "valer",
+      "t": "valer",
+      "ini": 60.683,
+      "fim": 60.963
+     }
+    ],
+    "destaque": 2
+   },
+   {
+    "id": "lg79",
+    "palavras": [
+     {
+      "w": "Precisa",
+      "t": "Precisa",
+      "ini": 60.963,
+      "fim": 61.243
+     },
+     {
+      "w": "seguir",
+      "t": "seguir",
+      "ini": 61.243,
+      "fim": 61.503
+     },
+     {
+      "w": "todas",
+      "t": "todas",
+      "ini": 61.503,
+      "fim": 61.843
+     }
+    ]
+   },
+   {
+    "id": "lg80",
+    "palavras": [
+     {
+      "w": "as",
+      "t": "as",
+      "ini": 61.843,
+      "fim": 62.023
+     },
+     {
+      "w": "regras",
+      "t": "regras",
+      "ini": 62.023,
+      "fim": 62.343
+     }
+    ]
+   },
+   {
+    "id": "lg81",
+    "palavras": [
+     {
+      "w": "à",
+      "t": "à",
+      "ini": 62.343,
+      "fim": 62.483
+     },
+     {
+      "w": "risca,",
+      "t": "risca",
+      "ini": 62.483,
+      "fim": 62.843
+     }
+    ],
+    "destaque": 1
+   },
+   {
+    "id": "lg82",
+    "palavras": [
+     {
+      "w": "hein?",
+      "t": "hein?",
+      "ini": 62.843,
+      "fim": 63.043
+     }
+    ]
+   },
+   {
+    "id": "lg84",
+    "palavras": [
+     {
+      "w": "Estê,",
+      "t": "e",
+      "ini": 63.91,
+      "fim": 64.01
+     }
+    ]
+   },
+   {
+    "id": "lg85",
+    "palavras": [
+     {
+      "w": "se",
+      "t": "se",
+      "ini": 64.03,
+      "fim": 64.15
+     },
+     {
+      "w": "você",
+      "t": "você",
+      "ini": 64.15,
+      "fim": 64.35
+     },
+     {
+      "w": "não",
+      "t": "não",
+      "ini": 64.35,
+      "fim": 64.77
+     }
+    ]
+   },
+   {
+    "id": "lg86",
+    "palavras": [
+     {
+      "w": "souber",
+      "t": "souber",
+      "ini": 64.77,
+      "fim": 65.05
+     },
+     {
+      "w": "como",
+      "t": "como",
+      "ini": 65.05,
+      "fim": 65.25
+     },
+     {
+      "w": "é",
+      "t": "é",
+      "ini": 65.25,
+      "fim": 65.37
+     }
+    ]
+   },
+   {
+    "id": "lg87",
+    "palavras": [
+     {
+      "w": "que",
+      "t": "que",
+      "ini": 65.37,
+      "fim": 65.41
+     },
+     {
+      "w": "é,",
+      "t": "é",
+      "ini": 65.41,
+      "fim": 65.55
+     }
+    ]
+   },
+   {
+    "id": "lg88",
+    "palavras": [
+     {
+      "w": "Entra",
+      "t": "Entra",
+      "ini": 65.736,
+      "fim": 66.216
+     },
+     {
+      "w": "em",
+      "t": "no",
+      "ini": 66.216,
+      "fim": 66.296
+     },
+     {
+      "w": "Perfilha",
+      "t": "perfil",
+      "ini": 66.296,
+      "fim": 66.636
+     }
+    ]
+   },
+   {
+    "id": "lg89",
+    "palavras": [
+     {
+      "w": "Divino",
+      "t": "do Divino",
+      "ini": 66.636,
+      "fim": 66.996
+     }
+    ],
+    "destaque": 0
+   },
+   {
+    "id": "lg90",
+    "palavras": [
+     {
+      "w": "o",
+      "t": "o",
+      "ini": 67.136,
+      "fim": 67.236
+     },
+     {
+      "w": "post",
+      "t": "post",
+      "ini": 67.236,
+      "fim": 67.496
+     }
+    ]
+   },
+   {
+    "id": "lg91",
+    "palavras": [
+     {
+      "w": "que",
+      "t": "que",
+      "ini": 67.496,
+      "fim": 67.636
+     },
+     {
+      "w": "tá",
+      "t": "tá",
+      "ini": 67.636,
+      "fim": 67.796
+     },
+     {
+      "w": "fixado",
+      "t": "fixado",
+      "ini": 67.796,
+      "fim": 68.436
+     }
+    ],
+    "destaque": 2
+   },
+   {
+    "id": "lg92",
+    "palavras": [
+     {
+      "w": "Nas",
+      "t": "Nas",
+      "ini": 68.436,
+      "fim": 69.136
+     },
+     {
+      "w": "nossas",
+      "t": "nossas",
+      "ini": 69.136,
+      "fim": 69.356
+     },
+     {
+      "w": "publicações",
+      "t": "publicações",
+      "ini": 69.356,
+      "fim": 69.996
+     }
+    ]
+   }
+  ]
+ },
+ "camera": {
+  "planos": {
+   "s001": "aberto",
+   "s002": "fechado",
+   "s003": "aberto",
+   "s004": "fechado",
+   "s005": "aberto",
+   "s006": "fechado",
+   "s007": "aberto",
+   "s008": "fechado",
+   "s009": "aberto",
+   "s010": "fechado",
+   "s011": "aberto",
+   "s012": "fechado",
+   "s013": "aberto",
+   "s014": "fechado",
+   "s015": "aberto",
+   "s016": "aberto",
+   "s017": "aberto",
+   "s018": "fechado",
+   "s019": "aberto",
+   "s020": "fechado"
+  },
+  "movimentos": [
+   {
+    "id": "cam01",
+    "tipo": "punch",
+    "t": 3.88,
+    "mais": 0.05,
+    "dur": 0.3,
+    "obs": "Natal"
+   },
+   {
+    "id": "cam02",
+    "tipo": "punch",
+    "t": 14.52,
+    "mais": 0.05,
+    "dur": 0.3,
+    "obs": "gratuito"
+   },
+   {
+    "id": "cam03",
+    "tipo": "punch",
+    "t": 51.88,
+    "mais": 0.05,
+    "dur": 0.3,
+    "obs": "último dia"
+   },
+   {
+    "id": "cam04",
+    "tipo": "punch",
+    "t": 54.73,
+    "mais": 0.05,
+    "dur": 0.3,
+    "obs": "sorteio"
+   }
+  ],
+  "fechado": 1.08,
+  "lenta": 0.03,
+  "keyframes": "_CLAUDE/camera/keyframes.json"
+ },
+ "final": {
+  "versao": 1,
+  "arquivo": "Renders/2026-12-23_DivinoBrownie_final_v01.mp4",
+  "quadros": 2106,
+  "segura": 1.0
+ }
+}
