@@ -315,7 +315,7 @@
  },
  "marcadores": [],
  "legendas": {
-  "versao": 1,
+  "versao": 2,
   "cortes_versao": 1,
   "duracao": 70.2,
   "blocos": [
@@ -1106,7 +1106,7 @@
     "palavras": [
      {
       "w": "era",
-      "t": "era",
+      "t": "ganhará",
       "ini": 33.95,
       "fim": 34.87
      }
@@ -1182,7 +1182,7 @@
      },
      {
       "w": "fera",
-      "t": "Ferrero",
+      "t": "Fera",
       "ini": 38.423,
       "fim": 38.883
      }
@@ -2030,7 +2030,10 @@
      }
     ]
    }
-  ]
+  ],
+  "cor": "#C8102E",
+  "css_extra": ".chave, .enfase { -webkit-text-stroke: 0.09em #FFF4E6; paint-order: stroke fill; text-shadow: 0 6px 20px rgba(60,25,10,.55); }",
+  "obs_cor": "vermelho da marca (gorro/post de Natal) com contorno creme do logo, pedido da pessoa"
  },
  "camera": {
   "planos": {
@@ -2094,8 +2097,8 @@
   "keyframes": "_CLAUDE/camera/keyframes.json"
  },
  "final": {
-  "versao": 1,
-  "arquivo": "Renders/2026-12-23_DivinoBrownie_final_v01.mp4",
+  "versao": 2,
+  "arquivo": "Renders/2026-12-23_DivinoBrownie_final_v02.mp4",
   "quadros": 2106,
   "segura": 1.0
  }

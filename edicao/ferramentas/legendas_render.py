@@ -26,6 +26,8 @@ def main(pasta, *args):
     html = (BASE / "template.html").read_text(encoding="utf-8")
     html = (html.replace("__DADOS__", json.dumps({"duracao": dur, "blocos": lg["blocos"]}, ensure_ascii=False))
                 .replace("__DUR__", f"{dur:.4f}").replace("__Y__", "1460" if vertical else "1500")
+                .replace("--azul: #2F5BFF;", f"--azul: {lg.get('cor', '#2F5BFF')};")
+                .replace("/*__EXTRA__*/", lg.get("css_extra", ""))
                 .replace("__APOIO__", "62").replace("__CHAVE__", "116").replace("__ENFASE__", "104"))
     (proj / "index.html").write_text(html, encoding="utf-8")
     (proj / "meta.json").write_text(json.dumps({"id": "legendas", "name": "legendas"}), encoding="utf-8")
