@@ -1,0 +1,111 @@
+{
+ "folga_ini": 0.12,
+ "folga_fim": 0.18,
+ "max_extensao": 0.12,
+ "segmentos": [
+  {
+   "arquivo": "bruto01.mp4",
+   "de": "Oi",
+   "ate": "aplicativo",
+   "de_i": 0,
+   "ate_i": 18,
+   "obs": ""
+  },
+  {
+   "arquivo": "bruto01.mp4",
+   "de": "vamos",
+   "ate": "sorteados",
+   "de_i": 20,
+   "ate_i": 27,
+   "obs": ""
+  },
+  {
+   "arquivo": "bruto01.mp4",
+   "de": "Vamos",
+   "ate": "tá?",
+   "de_i": 28,
+   "ate_i": 37,
+   "obs": ""
+  },
+  {
+   "arquivo": "bruto01.mp4",
+   "de": "Tô",
+   "ate": "Divina",
+   "de_i": 38,
+   "ate_i": 44,
+   "obs": ""
+  },
+  {
+   "arquivo": "bruto01.mp4",
+   "de": "marcou",
+   "ate": "pessoas",
+   "de_i": 46,
+   "ate_i": 48,
+   "obs": ""
+  },
+  {
+   "arquivo": "bruto01.mp4",
+   "de": "Vamos",
+   "ate": "Também,",
+   "de_i": 49,
+   "ate_i": 54,
+   "obs": ""
+  },
+  {
+   "arquivo": "bruto01.mp4",
+   "de": "marcou",
+   "ate": "pessoas",
+   "de_i": 56,
+   "ate_i": 58,
+   "obs": ""
+  },
+  {
+   "arquivo": "bruto01.mp4",
+   "de": "Vamos",
+   "ate": "curtidos",
+   "de_i": 59,
+   "ate_i": 64,
+   "obs": ""
+  },
+  {
+   "arquivo": "bruto01.mp4",
+   "de": "Bia",
+   "ate": "post",
+   "de_i": 68,
+   "ate_i": 71,
+   "obs": ""
+  },
+  {
+   "arquivo": "bruto01.mp4",
+   "de": "Kátia",
+   "ate": "post",
+   "de_i": 73,
+   "ate_i": 77,
+   "obs": ""
+  },
+  {
+   "arquivo": "bruto01.mp4",
+   "de": "Vou",
+   "ate": "stories",
+   "de_i": 78,
+   "ate_i": 84,
+   "obs": ""
+  },
+  {
+   "arquivo": "bruto01.mp4",
+   "de": "inspirou",
+   "ate": "tá?",
+   "de_i": 86,
+   "ate_i": 95,
+   "obs": ""
+  },
+  {
+   "arquivo": "bruto01.mp4",
+   "de": "parabéns",
+   "ate": "aqui",
+   "de_i": 97,
+   "ate_i": 137,
+   "obs": ""
+  }
+ ]
+}
