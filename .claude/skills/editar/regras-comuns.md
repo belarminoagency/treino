@@ -22,6 +22,8 @@ Vídeos: `videos/<AAAA-MM-DD_Nome>/` com `Brutos/`, `Assets/`, `Renders/` e `_CL
 - Português, frases curtas, sem jargão. Uma pergunta por vez, sempre com a sugestão.
 - **Preferência da pessoa (09/12/2026):** "Para de me perguntar, só edita". Ao receber um vídeo para editar, fazer todas as etapas em sequência sem pedir aprovação de cada uma e entregar o vídeo final pronto. Perguntar só se algo impedir a edição.
 - **Brilho:** celular grava em HDR (HLG). Converter com o tonemap do `inventario.py` (hable, npl 400) e conferir um quadro HDR ao lado de um SDR antes de entregar. A pessoa reclamou duas vezes de rosto claro demais.
+- **Zona segura do Reels (30/12/2026, pedido da pessoa):** todo texto (legenda, título, texto atrás da pessoa) fica dentro de x 60–1020 e y 250–1580 no quadro 1080x1920, para nenhum celular cortar. Conferir num quadro com a caixa desenhada antes de entregar.
+- **"Legenda" = o que a pessoa fala, palavra por palavra, no tempo da fala** (30/12/2026). Não trocar por uma frase-título fixa.
 - Nunca mover, renomear ou apagar os arquivos que a pessoa mandou. Tudo o que o Claude gera fica em `_CLAUDE/` ou `Renders/`.
 - Nunca sobrescrever um arquivo já entregue: versão nova (`_v01`, `_v02`…).
 
