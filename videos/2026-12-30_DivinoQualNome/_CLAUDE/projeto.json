@@ -1,0 +1,6 @@
+{"projeto":"2026-12-30_DivinoQualNome","perfil":"principal","tipo":"apresentador","formato":"vertical","espelhar":false,
+ "cliente":"Divino Brownie (doceria)",
+ "brutos":[{"arquivo":"bruto01.mp4","original":"1000573549.mp4 (já editado pela pessoa, 22.8 s)","papel":"camera"}],
+ "pedido":"só uma edição: frase 'Qual o nome dessa música?' atrás dela no começo (0.1–9.2 s, até o corte para o preto), paleta Divino",
+ "etapas":{"iniciar":"concluido","preparar":"nao_precisa","cortes":"nao_precisa","legendas":"nao_precisa","motion_mapa":"nao_precisa","motion_render":"concluido","camera":"nao_precisa","sfx":"nao_precisa","final":"concluido"},
+ "render":"base 1080x1920 + _CLAUDE/tras (HyperFrames) + recorte hyperframes remove-background dos 9.4 s iniciais; áudio original copiado"}
