@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="pt-BR" data-resolution="portrait">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=1080, height=1920" />
+<script src="vendor/gsap.min.js"></script>
+<style>
+  /* Legenda da fala, estilo da referência: branca, fina + negrito, por cima, na altura do peito (zona segura) */
+  @font-face { font-family: "Fina"; src: url("fonts/InterDisplay-Regular.otf"); font-weight: 400; }
+  @font-face { font-family: "Forte"; src: url("fonts/InterDisplay-Bold.otf"); font-weight: 700; }
+  * { margin:0; padding:0; box-sizing:border-box; }
+  html, body { width:1080px; height:1920px; overflow:hidden; background:transparent; }
+  #root { position:relative; width:1080px; height:1920px; overflow:hidden; color:#fff; }
+  .bl { position:absolute; left:60px; right:60px; top:1270px; display:flex; flex-direction:column; align-items:center; text-align:center; visibility:hidden; }
+  .fi { font-family:"Fina"; font-weight:400; font-size:74px; line-height:1.05; letter-spacing:-0.03em; }
+  .fo { font-family:"Forte"; font-weight:700; font-size:112px; line-height:.95; letter-spacing:-0.045em; }
+  .fi, .fo { text-shadow: 0 2px 10px rgba(0,0,0,.45), 0 0 28px rgba(0,0,0,.25); white-space:nowrap; }
+  .p { display:inline-block; opacity:0; }
+</style>
+</head>
+<body>
+<div id="root" class="clip" data-composition-id="main" data-start="0" data-duration="3.0" data-width="1080" data-height="1920">
+  <div class="bl" id="b1">
+    <div class="fi"><span class="p" data-t="0.00">Tá,</span> <span class="p" data-t="0.64">mas</span></div>
+    <div class="fo"><span class="p" data-t="0.82">como</span> <span class="p" data-t="1.00">é</span> <span class="p" data-t="1.08">que</span> <span class="p" data-t="1.16">é</span></div>
+  </div>
+  <div class="bl" id="b2">
+    <div class="fi"><span class="p" data-t="1.24">aquela</span></div>
+    <div class="fo"><span class="p" data-t="1.48">música</span> <span class="p" data-t="1.80">mesmo?</span></div>
+  </div>
+</div>
+<script>
+  window.__timelines = window.__timelines || {};
+  const tl = gsap.timeline({ paused: true });
+  window.__timelines["main"] = tl;
+  const F = (o) => Object.assign({ immediateRender: false, lazy: false }, o);
+  function montar() {
+    // blocos no tempo da fala (troca seca, sem quadro vazio)
+    tl.set("#b1", { visibility: "visible" }, 0); tl.set("#b1", { visibility: "hidden" }, 1.24);
+    tl.set("#b2", { visibility: "visible" }, 1.24);
+    document.querySelectorAll(".p").forEach((s) => {
+      const t = parseFloat(s.dataset.t);
+      tl.fromTo(s, { opacity: 0, y: 18, filter: "blur(10px)" }, F({ opacity: 1, y: 0, filter: "blur(0px)", duration: 0.18, ease: "power2.out" }), t);
+    });
+    tl.to("#b2", F({ opacity: 0, filter: "blur(8px)", duration: 0.2, ease: "power2.in" }), 2.55);
+    tl.set({}, {}, 3.0); tl.seek(0);
+  }
+  document.fonts.ready.then(montar);
+</script>
+</body>
+</html>

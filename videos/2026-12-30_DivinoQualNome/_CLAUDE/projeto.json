@@ -27,6 +27,7 @@
  "render": "base 1080x1920 + _CLAUDE/tras (HyperFrames) + recorte hyperframes remove-background dos 9.4 s iniciais; áudio original copiado",
  "versoes": {
   "v01": "frase fixa 'Qual o nome dessa música?' até 9 s (errado: a pessoa queria a legenda da fala)",
-  "v02": "legenda sincronizada com a fala"
+  "v02": "legenda sincronizada com a fala",
+  "v03": "legenda branca por cima, exatamente a fala ('Tá, mas como é que é aquela música mesmo?'), estilo da referência: Inter Display Regular + Bold, na altura do peito, blur-in por palavra"
  }
 }
