@@ -11,19 +11,19 @@
   * { margin:0; padding:0; box-sizing:border-box; }
   html, body { width:1080px; height:1920px; overflow:hidden; background:transparent; }
   #root { position:relative; width:1080px; height:1920px; overflow:hidden; }
-  #fr { position:absolute; left:0; right:0; top:150px; display:flex; flex-direction:column; align-items:center; text-align:center; }
-  .l1 { font-family:"Serifa"; font-style:italic; font-weight:800; font-size:128px; line-height:1; color:#4A2414; letter-spacing:-0.01em;
+  #fr { position:absolute; left:0; right:0; top:205px; display:flex; flex-direction:column; align-items:center; text-align:center; }
+  .l1 { font-family:"Serifa"; font-style:italic; font-weight:800; font-size:84px; line-height:1; color:#4A2414; letter-spacing:-0.01em;
         text-shadow:0 6px 24px rgba(255,244,230,.6); }
-  .l2 { font-family:"Chave"; font-weight:900; font-size:150px; line-height:.95; color:#C8102E; letter-spacing:-0.035em; text-transform:uppercase;
+  .l2 { font-family:"Chave"; font-weight:900; font-size:108px; line-height:.95; color:#C8102E; letter-spacing:-0.035em; text-transform:uppercase;
         -webkit-text-stroke: 0.05em #FFF4E6; paint-order: stroke fill; text-shadow:0 10px 30px rgba(74,36,20,.35); margin-top:6px; }
   .p { display:inline-block; opacity:0; white-space:pre; }
 </style>
 </head>
 <body>
-<div id="root" class="clip" data-composition-id="main" data-start="0" data-duration="9.3" data-width="1080" data-height="1920">
+<div id="root" class="clip" data-composition-id="main" data-start="0" data-duration="3.0" data-width="1080" data-height="1920">
   <div id="fr">
-    <div class="l1"><span class="p">Qual o nome</span></div>
-    <div class="l2"><span class="p">dessa</span> <span class="p">música?</span></div>
+    <div class="l1"><span class="p">Tá,</span> <span class="p">qual</span> <span class="p">o</span> <span class="p">nome</span> <span class="p">daquela</span></div>
+    <div class="l2"><span class="p">música</span> <span class="p">mesmo?</span></div>
   </div>
 </div>
 <script>
@@ -33,11 +33,12 @@
   const F = (o) => Object.assign({ immediateRender: false, lazy: false }, o);
   function montar() {
     const sp = document.querySelectorAll(".p");
-    [0.10, 0.40, 0.62].forEach((t, i) =>
-      tl.fromTo(sp[i], { opacity: 0, y: 50, scale: 0.75 }, F({ opacity: 1, y: 0, scale: 1, duration: 0.28, ease: "back.out(2)" }), t));
-    tl.fromTo("#fr", { scale: 1 }, F({ scale: 1.05, duration: 8.9, ease: "none" }), 0.1);
-    tl.to("#fr", F({ opacity: 0, duration: 0.25, ease: "power2.in" }), 8.95);
-    tl.set({}, {}, 9.3); tl.seek(0);
+    // cada palavra entra quando ela fala (tempos da transcrição)
+    [0.00, 0.64, 0.82, 0.95, 1.24, 1.48, 1.80].forEach((t, i) =>
+      tl.fromTo(sp[i], { opacity: 0, y: 40, scale: 0.75 }, F({ opacity: 1, y: 0, scale: 1, duration: 0.16, ease: "back.out(2)" }), t));
+    tl.fromTo("#fr", { scale: 1 }, F({ scale: 1.02, duration: 2.6, ease: "none" }), 0);
+    tl.to("#fr", F({ opacity: 0, y: -30, duration: 0.2, ease: "power2.in" }), 2.5);
+    tl.set({}, {}, 3.0); tl.seek(0);
   }
   document.fonts.ready.then(montar);
 </script>
